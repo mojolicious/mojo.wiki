@@ -6,3 +6,6 @@ Welcome to the mojo wiki!
 "Twitter":http://twitter.com/kraih
 "CPAN":http://search.cpan.org/dist/Mojo/
 "IRC":irc://irc.perl.org/#mojo
+
+**Documentation**
+"Handbook":http://github.com/kvorg/mojo-handbook/blob/master/Handbook.pod a temporary documentation resource for Mojolicious 
