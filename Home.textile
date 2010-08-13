@@ -1,1 +1,6 @@
 Welcome to the mojo wiki!
+
+**Support**
+"Homepage":http://mojolicious.org/
+"Mojolicious Mailing-List":http://groups.google.com/group/mojolicious?pli=1
+"Twitter":http://twitter.com/kraih
