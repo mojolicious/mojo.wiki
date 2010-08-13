@@ -4,3 +4,4 @@ Welcome to the mojo wiki!
 "Homepage":http://mojolicious.org/
 "Mojolicious Mailing-List":http://groups.google.com/group/mojolicious?pli=1
 "Twitter":http://twitter.com/kraih
+"CPAN":http://search.cpan.org/dist/Mojo/
