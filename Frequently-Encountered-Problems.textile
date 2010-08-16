@@ -14,13 +14,14 @@ generates "my_mojolicious_app"
 generates "hello world"
 
 You then find a directory structure with a preconfigured application.
-The first thing you will need is
+The first thing you will need is to start your mojolicious application:
     script/[your_app]
 where [your_app] is the name of your application.
 
     script/hello_world
 in the example above.
 
+Now follow the [[GUIDES|http://github.com/kraih/mojo/tree/master/lib/Mojolicious/Guides/]] on Github.
 
 h1. https://
 
