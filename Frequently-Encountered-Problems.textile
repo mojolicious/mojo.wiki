@@ -1,6 +1,25 @@
 h1. Getting Started
 
-Easily start your new Mojolicious project with 
+First of all, you need to install Mojolicious itself using cpan
+    * install Mojo
+
+Easily start your new Mojolicious project:
+    * mojolicious generate help
+gives you a list of options.
+
+    * mojolicious generate app
+generates "my_mojolicious_app"
+
+    * mojolicious generate app hello_world
+generates "hello world"
+
+You then find a directory structure with a preconfigured application.
+The first thing you will need is
+    script/[your_app]
+where [your_app] is the name of your application.
+
+    script/hello_world
+in the example above.
 
 
 h1. https://
