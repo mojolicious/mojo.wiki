@@ -8,5 +8,5 @@ h2. Support
     "IRC":irc://irc.perl.org/#mojo
 
 
-h2. Frequently Encountered Problems
+h2. [[Frequently Encountered Problems]]
 
