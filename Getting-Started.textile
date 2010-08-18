@@ -23,6 +23,13 @@ in the example above.
 
 Now follow the [[GUIDES|http://github.com/kraih/mojo/tree/master/lib/Mojolicious/Guides/]] on Github.
 
+h1. Examples
+
+h1. FAQ additions by vti
+
+[[http://github.com/vti/mojo-faq-addition]]
+
+
 h1. https://
 
 Because Perl comes without SSL support you need to install some libraries / modules manually.
