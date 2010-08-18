@@ -1,4 +1,6 @@
-h1. Getting Started
+h1. Getting Maettu Started
+
+This is what helped me to get started with mojo, perhaps it helps you, too. :-)
 
 First of all, you need to install Mojolicious
     * sudo -s 'curl -L cpanmin.us | perl - Mojo'
@@ -22,6 +24,14 @@ where [your_app] is the name of your application.
 in the example above.
 
 Now follow the [[GUIDES|http://github.com/kraih/mojo/tree/master/lib/Mojolicious/Guides/]] on Github.
+
+h1. Ah, wait: Debug Messages
+
+Bevor you head off to the Guides, turn on debug messages in the console where you run your script/hello_world..
+Normally they get logged in log/development.log
+Just delete (or rename, preferably) log/ and you get the messages displayed in your console.
+
+I love this one. Delete something and have more thereafter.
 
 h1. Examples
 
