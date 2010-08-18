@@ -1,7 +1,7 @@
 h1. Getting Started
 
-First of all, you need to install Mojolicious using cpan
-    * install Mojo
+First of all, you need to install Mojolicious
+    * sudo -s 'curl -L cpanmin.us | perl - Mojo'
 
 Easily start your new Mojolicious project:
     * mojolicious generate help
