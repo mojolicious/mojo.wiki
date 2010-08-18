@@ -1,6 +1,6 @@
 h1. Getting Started
 
-First of all, you need to install Mojolicious itself using cpan
+First of all, you need to install Mojolicious using cpan
     * install Mojo
 
 Easily start your new Mojolicious project:
@@ -24,6 +24,15 @@ in the example above.
 Now follow the [[GUIDES|http://github.com/kraih/mojo/tree/master/lib/Mojolicious/Guides/]] on Github.
 
 h1. Examples
+
+There are many real life examples to help you see what is possible.
+Perhaps have a look at
+[[http://github.com/vti/bootylicious]] a one line blog
+[[http://github.com/vti/pastelicious]] a paste service
+
+[[http://github.com/xantus/mojo-websocket-examples]] websocket examples
+
+
 
 h1. FAQ additions by vti
 
