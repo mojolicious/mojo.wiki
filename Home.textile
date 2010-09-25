@@ -1,12 +1,10 @@
 h1. Welcome to the mojo wiki!
 
+h2. Getting started with Mojolicious
+
 h2. Support
     "Homepage":http://mojolicious.org/
     "Mailing-List":http://groups.google.com/group/mojolicious?pli=1
     "Twitter":http://twitter.com/kraih
     "CPAN":http://search.cpan.org/dist/Mojo/
     "IRC":irc://irc.perl.org/#mojo
-
-
-h2. [[Getting Maettu Started]]
-
