@@ -1,6 +1,7 @@
 h1. Welcome to the mojo wiki!
 
-h2. Getting started with Mojolicious
+h2. Introduction
+* Installation
 
 h2. Support
     "Homepage":http://mojolicious.org/
