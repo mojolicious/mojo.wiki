@@ -1,0 +1,8 @@
+Because Perl comes without SSL support you need to install some libraries / modules manually.
+1. install OpenSSL
+    * debian / ubuntu: sudo apt-get install openssl
+
+2. install Perl-SSL binding
+    * debian / ubuntu: sudo apt-get install libio-socket-ssl-perl
+
+3. install IO::Socket::SSL with cpan (do we need to elaborate this further?)
