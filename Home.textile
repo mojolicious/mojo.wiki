@@ -2,10 +2,11 @@ h1. Welcome to the mojo wiki!
 
 h2. Introduction
 * [[Installation]]
+* [[Using https]]
 
 h2. Support
-    "Homepage":http://mojolicious.org/
-    "Mailing-List":http://groups.google.com/group/mojolicious?pli=1
-    "Twitter":http://twitter.com/kraih
-    "CPAN":http://search.cpan.org/dist/Mojo/
-    "IRC":irc://irc.perl.org/#mojo
+* "Homepage":http://mojolicious.org/
+* "Mailing-List":http://groups.google.com/group/mojolicious?pli=1
+* "Twitter":http://twitter.com/kraih
+* "CPAN":http://search.cpan.org/dist/Mojo/
+* "IRC":irc://irc.perl.org/#mojo
