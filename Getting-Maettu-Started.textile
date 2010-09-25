@@ -1,6 +1,6 @@
 h1. Getting Maettu Started
 
-This is what helped me to get started with mojo, perhaps it helps you, too. :-)
+This is what helped me to get started with mojo, perhaps it helps you, too. ;-)
 
 First of all, you need to install Mojolicious
     * sudo -s 'curl -L cpanmin.us | perl - Mojo'
