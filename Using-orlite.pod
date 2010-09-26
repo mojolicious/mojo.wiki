@@ -1,0 +1,85 @@
+=head1 Working with ORLite inside Mojolicious
+
+Working with ORLite as a lightweight object relational mapper is really joy. Basically what ORLite does for you is to map functions to tables. You can access the tables later by using the object and the function in old style Perl syntax.
+
+Let's have a short application - the explanation of the code is below the example code. 
+
+    #!/usr/bin/env perl
+     
+    package Model;
+    use strict;
+    use ORLite {
+        file   => 'sample.db',
+        create => sub {
+            my $dbh = shift;
+            $dbh->do(
+                'CREATE TABLE motorcycles ( type TEXT NOT NULL PRIMARY KEY, 
+                 brand TEXT NOT NULL,
+                 color TEXT)'
+            );
+     
+            # just use $dbh->do(...) if you need more
+            # tables
+            return 1;
+          }
+    };
+     
+    sub fetch_motorbikes {
+        my $type = shift;
+        return Model->selectall_hashref(
+            "SELECT type, brand, color
+                FROM motorcycles",
+            'type'
+        );
+    }
+    1;
+     
+    package main;
+     
+    use Mojolicious::Lite;
+     
+    get '/' => sub {
+        my $self = shift;
+        $self->stash(motorbikes => Model::fetch_motorbikes);
+    } => 'index';
+     
+    post '/' => sub {
+        my $self = shift;
+        Model::Motorcycles->create(
+            type  => $self->param('type'),
+            brand => $self->param('brand'),
+            color => $self->param('color')
+        );
+    } => 'thank_you';
+     
+    app->start;
+     
+    1;
+     
+    __DATA__
+     
+    @@ index.html.ep
+    <table border="1">
+    % foreach my $cycle ( keys %{$motorbikes} ) {
+        <tr>
+            <td><%= $cycle %></td>
+            <td><%= $motorbikes->{$cycle}->{'brand'} %></td>
+            <td><%= $motorbikes->{$cycle}->{'color'} %></td>
+        </tr>
+    % }
+    </table>
+     
+    <p>Enter a new motorcycle here</p>
+    <p>
+    <form action="/" method="POST">
+        TYPE: <input type="text" name="type" /><br />
+        BRAND: <input type="text" name="brand" /><br />
+        COLOR: <input type="text" name="color" /><br />
+        <input type="submit" value="Submit motorcycle" />
+    </form>
+    </p>
+     
+    @@ thank_you.html.ep
+    <p>Thanks for inserting some data</p>
+    <%= link_to index =>
+
