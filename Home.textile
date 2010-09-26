@@ -4,9 +4,14 @@ h2. Introduction
 * [[Installation]]
 * [[Using https]]
 
-h2. Templating
+h2. Mojolicious
+
+h3. Templating
 * [[Working with the templating system]]
 * [[Recipes]]
+
+h3. Porting legacy cgi
+* [[Porting CGI::Application]]
 
 h2. Support
 * "Homepage":http://mojolicious.org/
@@ -14,3 +19,4 @@ h2. Support
 * "Twitter":http://twitter.com/kraih
 * "CPAN":http://search.cpan.org/dist/Mojo/
 * "IRC":irc://irc.perl.org/#mojo
+
