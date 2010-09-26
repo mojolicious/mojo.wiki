@@ -4,6 +4,10 @@ h2. Introduction
 * [[Installation]]
 * [[Using https]]
 
+h2. Templating
+* [[Working with the templating system]]
+* [[Recipes]]
+
 h2. Support
 * "Homepage":http://mojolicious.org/
 * "Mailing-List":http://groups.google.com/group/mojolicious?pli=1
