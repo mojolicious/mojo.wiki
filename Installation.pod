@@ -21,7 +21,7 @@ where [your_app] is the name of your application.
     script/hello_world
 in the example above.
 
-Now follow the [[GUIDES|http://github.com/kraih/mojo/tree/master/lib/Mojolicious/Guides/]] on Github.
+Now follow the L<http://github.com/kraih/mojo/tree/master/lib/Mojolicious/Guides/> on Github.
 
 h1. Ah, wait: Debug Messages
 
