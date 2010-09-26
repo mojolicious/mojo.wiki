@@ -8,7 +8,7 @@ h2. Mojolicious
 
 h3. Templating
 * [[Working with the templating system]]
-* [[Recipes]]
+* [[Recipies for templates]]
 
 h3. Porting legacy cgi
 * [[Porting CGI::Application]]
