@@ -25,7 +25,7 @@ Now follow the [[GUIDES|http://github.com/kraih/mojo/tree/master/lib/Mojolicious
 
 h1. Ah, wait: Debug Messages
 
-Bevor you head off to the Guides, turn on debug messages in the console where you run your script/hello_world..
+Before you head off to the Guides, turn on debug messages in the console where you run your script/hello_world..
 Normally they get logged in log/development.log
 Just delete (or rename, preferably) log/ and you get the messages displayed in your console.
 
