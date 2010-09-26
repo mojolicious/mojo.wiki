@@ -22,6 +22,7 @@ h3. IDE/Editor support
 * [[Textmate support]]
 * [[VIM support]]
 * [[Padre support]]
+* [[Perl::Tidy]]
 
 h2. Support
 * "Homepage":http://mojolicious.org/
