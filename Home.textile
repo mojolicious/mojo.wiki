@@ -13,6 +13,16 @@ h3. Templating
 h3. Porting legacy cgi
 * [[Porting CGI::Application]]
 
+h3. Database
+* [[Database support]]
+* [[Using ORLite]]
+* [[Using CouchDB]]
+
+h3. IDE/Editor support
+* [[Textmate support]]
+* [[VIM support]]
+* [[Padre support]]
+
 h2. Support
 * "Homepage":http://mojolicious.org/
 * "Mailing-List":http://groups.google.com/group/mojolicious?pli=1
