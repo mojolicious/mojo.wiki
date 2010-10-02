@@ -1,1 +1,1 @@
-Vim support is available at [[http://www.vim.org/scripts/script.php?script_id=3168]].
+Vim support an be found at [[http://www.vim.org/scripts/script.php?script_id=3168]].
