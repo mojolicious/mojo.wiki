@@ -23,10 +23,8 @@ h3. Database
 * [[Using CouchDB]]
 
 h3. IDE/Editor support
-* [[Textmate support]]
-* [[VIM support]]
-* [[Padre support]]
-* [[Perl::Tidy]]
+* [[TextMate]]
+* [[VIM]]
 
 h2. Support
 * "Homepage":http://mojolicious.org/
