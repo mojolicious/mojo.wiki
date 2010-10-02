@@ -20,7 +20,6 @@ h3. Guides in progress
 h3. Database
 * [[Database support]]
 * [[Using ORLite]]
-* [[Using CouchDB]]
 
 h3. IDE/Editor support
 * [[TextMate]]
