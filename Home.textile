@@ -26,7 +26,7 @@ h3. IDE/Editor support
 * [[Vim]]
 
 h2. Support
-* "Homepage":http://mojolicious.org/
+* "Homepage":http://mojolicio.us/
 * "Mailing-List":http://groups.google.com/group/mojolicious?pli=1
 * "Twitter":http://twitter.com/kraih
 * "CPAN":http://search.cpan.org/dist/Mojo/
