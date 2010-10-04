@@ -30,5 +30,5 @@ h2. Support
 * "Mailing-List":http://groups.google.com/group/mojolicious?pli=1
 * "Twitter":http://twitter.com/kraih
 * "CPAN":http://search.cpan.org/dist/Mojo/
-* "IRC":irc://irc.perl.org/#mojo
+* "IRC (#mojo on irc.perl.org)":irc://irc.perl.org/#mojo
 
