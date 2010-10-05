@@ -30,6 +30,9 @@ h3. IDE/Editor support
 * [[TextMate]]
 * [[Vim]]
 
+h2. Documentation translation
+* "Japanese":http://wiki.livedoor.jp/mojolicious/
+
 h2. Contribution
 * [[Fork on github]]
 * [[Wiki and documentation]]
