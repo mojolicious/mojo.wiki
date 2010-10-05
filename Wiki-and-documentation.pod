@@ -1,3 +1,5 @@
+=encoding utf8
+
 =head1 Wiki and documentation
 
 The Mojolicious wiki has found its home at the github wiki next to the source code of L<Mojolicious>. This wiki is pretty basic and every github member can edit the pages. Whenever you want to contribute documentation, correct mistakes or want to work on the wiki feel free. However, here are a few basic rules.
