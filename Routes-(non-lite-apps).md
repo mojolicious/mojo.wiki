@@ -60,8 +60,7 @@ which should look like this:
     
     sub me {
         my $self = shift;
-    
-        # Render template "example/welcome.html.ep" with message
+
         $self->render_text('The me method from controller test is called!');
     }
 
