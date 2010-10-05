@@ -29,6 +29,7 @@ h3. IDE/Editor support
 
 h2. Contribution
 * [[Fork on github]]
+* [[Wiki and documentation]]
 
 h2. Support
 * "Homepage":http://mojolicio.us/
