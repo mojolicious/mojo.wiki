@@ -1,3 +1,5 @@
+=encoding utf8
+
 =head1 Passing variables to the stash
 
 Variables of all kinds can be easily accessed from templates. It's good design to pass the data from your application to the stash and access it from the templating system. 
