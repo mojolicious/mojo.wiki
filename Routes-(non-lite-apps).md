@@ -1,4 +1,4 @@
-TO DO: format
+Getting started with the built-in example**bold text**
 
 When you create a mojolicious (non lite) app through
 
