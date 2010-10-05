@@ -1,3 +1,5 @@
+=encoding utf8
+
 =head1 Database support for Mojolicious
 
 Mojolicious is a fast, lightweight framework without any dependencies to further modules except the core modules of your Perl distribution. Therefor it doesn't include any database storage methods except those which are inside the core modules already like dbfile. If you look for a more complex database engine you should keep the simplicity in mind. Pulling DBIx::Class for database operation inside your webapps is totally fine with Mojolicious, however, it has a pretty decent number of modules it depends on. If that's not an issue for you that's totally fine, go ahead. If you need to keep an eye on your dependencies and your environment (like shared webspaces) you should choose a different option.
