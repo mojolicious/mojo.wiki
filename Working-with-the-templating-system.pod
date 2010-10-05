@@ -1,3 +1,5 @@
+=encoding utf8
+
 =head1 A word about the templating system (or two)
 
 First thing which is really important: it's all just Perl! You can use Perl in your templates where ever you like! There are several options for the developer to render its content. Here is a simple rule: if you need output for the outside of an application stick it to the view. Don't use print to generate html output. The templating system which is being used by L<Mojolicious> is Embedded Perl.
