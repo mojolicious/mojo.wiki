@@ -1,3 +1,5 @@
+=encoding utf8
+
 =head1 Contribution to the project
 
 Contributions are an important part to every Open Source project. In order to take part of the development of the Mojolicious framework you should fork the original repository on github. 
