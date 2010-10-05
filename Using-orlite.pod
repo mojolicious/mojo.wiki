@@ -1,3 +1,5 @@
+=encoding utf8
+
 =head1 Working with ORLite inside Mojolicious
 
 Working with ORLite as a lightweight object relational mapper is really joy. Basically what ORLite does for you is to map functions to tables. You can access the tables later by using the object and the function in old style Perl syntax.
