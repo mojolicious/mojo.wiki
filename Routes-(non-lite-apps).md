@@ -119,7 +119,6 @@ To make things a bit more clear, we change the Test.pm controller a bit:
     sub me {
         my $self = shift;
     
-        # Render template "example/welcome.html.ep" with message
         $self->render_text('The me method from controller test is called, the passed id is:'.$self->stash('id') );
     }
 
