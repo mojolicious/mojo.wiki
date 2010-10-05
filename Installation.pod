@@ -1,32 +1,47 @@
+=encoding utf8
+
+=head1 Installation
+
 This is what helped me to get started with mojo, perhaps it helps you, too. ;-)
 
 First of all, you need to install Mojolicious
-    * sudo -s 'curl -L cpanmin.us | perl - Mojo'
+
+  sudo -s 'curl -L cpanmin.us | perl - Mojo'
 
 Easily start your new Mojolicious project:
-    * mojolicious generate help
+
+  mojolicious generate help
+
 gives you a list of options.
 
-    * mojolicious generate app
+  mojolicious generate app
+
 generates "my_mojolicious_app"
 
-    * mojolicious generate app hello_world
+  mojolicious generate app hello_world
+
 generates "hello world"
 
+
 You then find a directory structure with a preconfigured application.
+
 The first thing you will need is to start your mojolicious application:
-    script/[your_app]
+
+  script/[your_app]
+
 where [your_app] is the name of your application.
 
     script/hello_world
+
 in the example above.
 
 Now follow the [[Guides|http://github.com/kraih/mojo/tree/master/lib/Mojolicious/Guides/]] on Github.
 
-h1. Ah, wait: Debug Messages
+=head2  Ah, wait: Debug Messages
 
 Before you head off to the Guides, turn on debug messages in the console where you run your script/hello_world..
-Normally they get logged in log/development.log
+Normally they get logged in C<log/development.log>
+
 Just delete (or rename, preferably) log/ and you get the messages displayed in your console.
 
 I love this one. Delete something and have more thereafter.
