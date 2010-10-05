@@ -1,3 +1,5 @@
+=encoding utf8
+
 =head1 Porting from old CGIs to Mojolicious
 
 After you found Mojolicious you should think of porting your old cgi scripts to Mojolicious.
