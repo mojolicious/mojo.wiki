@@ -25,7 +25,7 @@ You can now start the server
 
     Server available at http://*:3000
 
-and start playing around. The reload option makes sure that changes in your files are recognized by the server without the need to restart the server.
+and start playing around. The reload option makes sure that changes in your files are recognized by the server eliminating the need to restart.
 
 
 Enter 
@@ -89,6 +89,13 @@ So when you enter
     http://localhost:3000/example/
 
 the default "welcome" method (as defined in to) will be called.
+
+"example#welcome" is just a shortcut for 
+
+    controller=>'example', action=>'welcome'
+
+so one could also write
+    $r->route('/:controller/:action/:id')->to(controller=>'example', action=>'welcome', id => 1);
 
 Or enter
 
