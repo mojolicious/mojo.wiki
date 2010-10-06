@@ -16,7 +16,7 @@ h3. Templating
 * [[Recipies for templates]]
 
 h3. Porting legacy cgi
-* [[Porting CGI::Application]]
+* [[Porting CGI-Application]]
 
 h3. Guides in progress
 
