@@ -6,12 +6,12 @@ A common one is the Perl module Perl::Tidy. Perl::Tidy let's you specify the way
 
 =over 2
 
-=item * Install Perl::Tidy (easiest way: cpan Perl::Tidy)
+=item * Install Perl::Tidy (easiest way: C<cpan Perl::Tidy>)
 
-=item * Download the perltidyrc file from the Mojolicious repo (curl -O http://github.com/kraih/mojo/raw/master/.perltidyrc)
+=item * Download the perltidyrc file from the Mojolicious repo (C<curl -O http://github.com/kraih/mojo/raw/master/.perltidyrc>)
 
-=item * Move the .perltidyrc to your home or use the -pro=<perltidyrc> option
+=item * Move the .perltidyrc to your home or use the C<-pro=<perltidyrc>> option
 
-=item * Format your sources (perltidy <sourcefile>)
+=item * Format your sources (C<perltidy <sourcefile>>)
 
 =back
