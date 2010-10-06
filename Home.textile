@@ -38,6 +38,7 @@ h2. Contribution
 * [[Wiki and documentation]]
 
 h2. Support
+* [[Example applications]]
 * "Homepage":http://mojolicio.us/
 * "Mailing-List":http://groups.google.com/group/mojolicious?pli=1
 * "Twitter":http://twitter.com/kraih
