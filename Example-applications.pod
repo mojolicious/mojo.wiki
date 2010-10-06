@@ -32,7 +32,7 @@ Tweetylicious is a Twitter-like microblogging app in just one file
 =back
 
 
-=head2 websocket applications
+=head2 Websocket applications
 
 
 =over 4
