@@ -4,16 +4,61 @@
 
 There are a number of applications which are powered by Mojolicious. This list will include some of them, if you know more examples, give us a hint or feel free to add them.
 
-=head2 Mojolicious::Lite based application
+=head2 Mojolicious::Lite based applications
+
 
 =over 4
 
+=item * L<http://github.com/vti/bootylicious>
+
+Bootylicious is a one-file weblog on Mojo steroids
+
+=item * L<http://github.com/memowe/contenticious>
+
+A simple file based content management system on Mojo steroids
+
+=item * L<http://github.com/shoorick/mojowka>
+
+Small wiki based on top of Mojolicious::Lite
+
 =item * L<http://github.com/vti/pastelicious>
 
-pastelicious is a paste service in Mojolicious::Lite.
+Pastelicious is a paste service in Mojolicious::Lite.
 
 =item * L<http://github.com/garu/tweetylicious>
 
-tweetylicious is a Twitter-like microblogging app in just one file 
+Tweetylicious is a Twitter-like microblogging app in just one file
+
+=back
+
+
+=head2 websocket applications
+
+
+=over 4
+
+=item * L<http://github.com/vti/mojomber>
+
+HTML5 canvas, websocket application - a bomberman clone
+
+=item * L<http://github.com/vti/showmethedesktop>
+
+Websocket application - vnc via websockets
+
+=item * L<http://github.com/vti/showmethedrawing>
+
+Websocket based collaboration drawing tool
+
+=item * L<http://github.com/vti/showmetheshell>
+
+HTML5 websocket shell on top of Mojolicious
+
+=item * L<http://github.com/vti/showmetheslides>
+
+Websocket slideshow presentation and chat server
+
+=item * L<http://github.com/vti/wsconsole>
+
+HTML5 websocket console
 
 =back
