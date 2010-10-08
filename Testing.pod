@@ -206,6 +206,15 @@ development.
 And for that reason, the only correct way to submit a bug report or a feature request for
 L<Mojolicious> is: submitting a new test.
 
+=head1 Useful Tips
+
+=head2 Avoiding lots of log output when running tests
+
+To make your tests less noisy you can also change the application log level
+directly in your test files.
+
+    $t->app->log->level('error');
+
 =head1 SEE ALSO
 
 L<Mojo::Test>, L<Test::More>, examples under C<t/> in the L<Mojolicious> distribution.
