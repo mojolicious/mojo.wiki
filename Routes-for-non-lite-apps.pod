@@ -425,7 +425,7 @@ extensions, like xml, jpeg and so on!
 Mojolicious is smart: depending on what extension you request, it renders the
 correct template file!
 
-=head2 Routes request methods (via)
+=head2 Routes and request methods (via)
 
 We will now not only display existing data, but create new data, of course with
 a tight focus on routes.
