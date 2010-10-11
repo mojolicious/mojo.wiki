@@ -146,3 +146,230 @@ results in
 
     "The me method from controller test is called, the passed id is:2"
 
+
+
+
+**Routes and file extensions**
+
+Let's create an app that provides you with information on the worlds biggest cities.
+
+First, create a route
+
+    $r->route('/city/:name/')->to('city#info');
+
+As explained in the previous example, routes for the "hello" sample app are defined in
+
+    /hello/lib/hello.pm
+
+Also delete the routes created in the previous example, to avoid any conflicts, as we start with a fresh new example!
+
+Now add a controller that can handle the route (at /hello/lib/hello/City.pm):
+
+    package hello::City;
+    
+    use strict;
+    use warnings;
+    
+    use base 'Mojolicious::Controller';
+    
+    sub info {
+        my $self = shift;
+    
+        my $city_info = $self->param('name');
+
+        $self->render_text($city_info);
+    }
+    
+    1;
+
+Note: make sure that the second part of the package name starts with a capital letter:
+
+    package hello::City
+    not: package hello::city.
+
+as the controller filename "City.pm" also starts with a capital letter.
+
+Now enter
+
+    http://localhost:3000/city/paris
+
+and the word "paris" should appear on your screen!
+
+The route
+
+    $r->route('/city/:name/')->to('city#info');
+
+dispatches all requests to the "city" controller and the "info" method as defined in the "to" part of the route.
+
+In contrast to :controller and :action (used earlier directly in the route), :name is NOT a reserved word and as a result, has also no effect on which action or controller is called and also has no other side effects.
+
+The :name placeholder in the route is saved in the so called stash, and can be used in the "info" method of the "city" controller:
+
+    my $city_info = $self->param('name');
+
+    $self->render_text($city_info);
+
+In our example, the value contained in :name is just saved in $city_info and than printed via render_text.
+
+Enter
+
+    http://localhost:3000/city/newyork
+
+and the string "newyork" is delivered to your browser!
+
+Lets modify the request a bit, add .html (dot html) to the end of the URL.
+
+Reload or enter
+
+    http://localhost:3000/city/newyork.html
+
+again.
+
+Surprise, the request still works and "newyork" is printed on the screen again.
+
+Mojolicious is able to detect file extensions like .html and .txt at the end of a route automatically. Even better, the file extension is also saved in the stash and can be accessed in the controller methods.
+
+For testing purposes, we modify the "info" method in the "cities" controller 
+
+        my $city_info = $self->param('name');
+        my $format    = $self->param('format') || 'no special format';
+        $self->render_text($city_info.' format:'.$format);
+
+Now the name of the city and the format should be displayed on your screen: 
+
+    http://localhost:3000/city/newyork.html
+
+outputs: newyork format:html
+
+    http://localhost:3000/city/newyork.txt
+
+outputs: newyork format:txt
+
+    http://localhost:3000/city/berlin
+
+outputs: berlin format:no special format
+
+Now we want to display information on each city. As we do not want to deal with real databases like MySQL at this point, we save all data in a Perl hash. Our controller should look like this now:
+
+    package hello::City;
+    
+    use strict;
+    use warnings;
+    
+    use base 'Mojolicious::Controller';
+
+    my %cities = (
+        new_york => 'New York is famous for its Statue of Liberty.',
+        paris    => 'Paris is famous for its Eiffel Tower.'
+    );
+    
+    sub info {
+        my $self = shift;
+
+        my $city_info = $cities{ $self->param('name') };
+
+        if ( $city_info ){
+            $self->render_text($city_info);
+        }
+        else {
+            $self->render_text('City not found!');
+        }
+    }
+    
+    1;
+
+A bit offtopic:
+
+What are we doing here? We just use $self->param('name') (e.g. paris) as the hash key to get a corresponding hash value from the %cities hash. If the hash key exists and contains a true value, the hash value with information on the city is returned and rendered. It only works if the cities hash is defined as a "class hash". So after the "City" controller has been compiled and as long as the "City" controller exists in memory, the data is save :). All this won't work if you define the cities hash directly in one of the methods (e.g. the "info" method), as the hash would only be alive for the time the method is executed. In real live, you should use a database, of course, to save data permenantly!
+
+Enter:
+
+    http://localhost:3000/city/new_york.html
+
+and "New York is famous for its Statue of Liberty." should appear on your screen!
+
+As the render_text method is really "boring", we will set up templates first, before we learn more about routes.
+
+We will modify our City controller file once again, now it looks like this:
+
+    package hello::City;
+    
+    use strict;
+    use warnings;
+    
+    use base 'Mojolicious::Controller';
+
+    my %cities = (
+        new_york => 'New York is famous for its Statue of Liberty.',
+        paris    => 'Paris is famous for its Eiffel Tower.'
+    );
+    
+    sub info {
+        my $self = shift;
+
+        my $city_info = $cities{ $self->param('name') };
+
+        $self->stash( our_data => $city_info );
+
+    }
+    
+    1;
+
+Instead of using the render_text method, we now just put our $city_info into the stash (as a hash value, hash key is "our_data", hash value is $city_info). Do not try to load the URL right now! To get the whole thing working, we first have to create a template file.
+
+So switch to the /hello/templates folder and create a new sub folder called "city" (the name of our controller).
+
+Now create a template file called
+
+    info.html.ep
+
+Full path is /hello/templates/city/info.html.ep
+
+"info" is the name of our action, "html" is the desired format, and "ep" is the templating language, in this case embedded perl (mojolious default templating language).
+
+The template file should look like this:
+
+    <%= $our_data %>
+    (Called from our HTML template!)
+
+Earlier, we have saved $cities_info to the stash, using "our_data" as the hash key. Now we can access the stash from templates via
+
+    $our_data
+
+We put this variable between <%=  %> tags to tell Mojolicious to print this perl var to the screen!
+
+Thats it! Now reload or enter 
+
+    http://localhost:3000/city/new_york.html
+
+You should see: "New York is famous for its Statue of Liberty. (Called from our HTML template!)"
+
+But Mojolicous is smart. Enter:
+
+    http://localhost:3000/city/new_york.txt
+
+now we add .txt instead of .html to the end!
+
+Reloading the page results in a 404 error. This is because we have only created a template for the "html" format, but not for the "text" format!
+
+Create a template for "txt" format, full path is
+
+    /hello/templates/city/info.txt.ep
+
+with similar content:
+
+    <%= $our_data %>
+    (Called from our TXT template!)
+
+Enter
+
+    http://localhost:3000/city/new_york.txt
+
+again and the displayed message should like this:
+
+    New York is famous for its Statue of Liberty.
+    (Called from our TXT template!)
+
+You can enter a URL with a specific file extension (like txt or html) and the format is automatically detected! Even more important, the template name is automatically detected as well, based on the names of the controller and the action and the format! If you add the html extension, an html template is deliverd (if it exitst), and if you add the txt extension, than the txt template is delivered, if it exists, and this also works with all kind of file extensions, like xml, jpeg and so on!
+
+Mojolicious is smart: depending on what extension you request, it renders the correct template file!
