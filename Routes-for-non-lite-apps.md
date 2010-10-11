@@ -373,3 +373,166 @@ again and the displayed message should like this:
 You can enter a URL with a specific file extension (like txt or html) and the format is automatically detected! Even more important, the template name is automatically detected as well, based on the names of the controller and the action and the format! If you add the html extension, an html template is deliverd (if it exitst), and if you add the txt extension, than the txt template is delivered, if it exists, and this also works with all kind of file extensions, like xml, jpeg and so on!
 
 Mojolicious is smart: depending on what extension you request, it renders the correct template file!
+
+
+
+## Routes request methods (via)
+
+We will now not only display existing data, but create new data, of course with a tight focus on routes.
+
+As we not only want to display information, but also create some, we create another route:
+
+    $r->route('/city/create')->to('city#create_form');
+
+This route has to appear before
+
+    $r->route('/city/:name/')->to('city#info');
+
+otherwise it would never match. The URL
+
+    http://localhost:3000/city/create/
+
+would (if done in wrong order) look for a city with the name "create", which is not what we want! So the order of routes is extremly important.
+
+Now lets define a "create_form" method in our "City" Controller:
+
+    sub create_form {
+        my $self = shift;
+    }
+
+and a template file, full path is:
+
+    /hello/templates/city/create_form.html.ep
+
+Put
+
+    Create a new city:
+
+in this file.
+
+Enter
+
+    http://localhost:3000/city/create/
+
+in your browser and "Create a new city:" should appear on your screen.
+
+Actually, the create_form method does nothing! So the question is: does all this still works if we remove the "create_form" method completely from our "City" controller? Let's do that. Remove the "create_form" method!
+
+Enter
+
+    http://localhost:3000/city/create/
+
+in your browser and an exeption is thrown! Oh no.
+
+So it doesn't work? It works. However, because of certain Perl limitations, the --reload option of our build-in server does not support this.
+
+Second trial: restart the development server manually, that means stop the server via CRTL+C, than
+
+    perl hello/script/hello daemon --reload
+
+again.
+
+Now
+
+    http://localhost:3000/city/create/
+
+and "Create a new city:" should appear on your screen again.
+
+So basically, it's enough to define a route and a template, a controller method is only required if you want to change something!
+
+Our goal is to display a form that allows us to enter the name of a new city as well as additional information on the city.
+
+The data of the new city than should be send back to the same path, i.e.
+
+    http://localhost:3000/city/create/
+
+and saved to our database (in our case, actually to our hash, see chapter before)!
+
+So how is it possible to use the same URL for just showing a form and for modifying data at the same time?
+
+Answer: by implementing different behaviour based on the request method!
+
+If you enter
+
+    http://localhost:3000/city/create
+
+a so called "get request" is processed. In this case, we just want to display a form. Get requests are useful if you do NOT want to change the state of your data (RESTful behaviour).
+
+So let's modifiy the route:
+
+    $r->route('/city/create')->via('get')->to('city#create_form');
+
+The route will only match if http://localhost:3000/city/create is requested via GET, e.g. by just typing in your browser:
+
+    http://localhost:3000/city/create
+
+The route will not match, if http://localhost:3000/city/create is requested via POST (which will be the case when we submit a form)
+
+Try it out, everything should still work.
+
+Now let's change the "create_form" template a bit. We want to add two input fields and a submit button, and in order to do this, we use the Mojolicious tag helper. The create_form template should now look like this:
+
+    Create a new city:
+    <%= form_for '/city/create' => (method => 'post') => {%>
+        Name: <%= input 'name' %>
+        Info: <%= input 'info' %>
+        <input type="submit" value="Submit!" />
+    <%}%>
+
+"form_for" creates a HTML form tag, submitted data is send to 'http://localhost:3000/city/create', and the information is send via "POST" method (method => 'post').
+
+Enter http://localhost:3000/city/create and you should see two input fields and a submit button!
+
+Press the submit button and you will see "(Called from our HTML template!)".
+
+This is because so far we do not have a route that matched our post request correctly.
+
+So let's create one:
+
+    $r->route('/city/create')->via('post')->to('city#create');
+
+From now on, all post requests are dispatched to controller city and method create.
+
+Now, we finally need a create method in the city controller, otherwise, we would have a route, but still get a 404 not found error:
+
+    sub create {
+        my $self = shift;
+
+        my $new_city_name = $self->param('name');
+        my $new_city_info = $self->param('info');
+
+        $cities{$new_city_name} = $new_city_info;
+
+        $self->redirect_to('/city/'.$self->param('name'));
+
+    }
+
+Enter
+
+    http://localhost:3000/city/create
+
+and enter
+
+in the name field: berlin
+in the info field: Berlin is famous for its Brandenburg Gate 
+
+press the Submit button!
+
+In the create method, we use the submitted "name" (berlin) as the hash key, and the submitted info ("Berlin is famous for its Brandenburg Gate") as the hash value for the %cities hash. That way, new data is added.
+
+You should then be redirected to
+
+    http://localhost:3000/city/berlin
+
+and "Berlin is famous for its Brandenburg Gate" should appear on your screen!
+
+So, first of all, info on berlin has been saved to our %cities hash, and a request for
+
+    http://localhost:3000/city/berlin
+
+prints this info to our screen!
+
+The value "berlin" has been saved into the cities hash successfully. However, it will only be there as long as your server is running. If you restart your server, the cities hash will be set to it's initial state (containing just paris and new_york)!
+
+
+The via method allows to dispatch requests based on the request method (get and post are most common).
