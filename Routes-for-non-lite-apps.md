@@ -422,7 +422,7 @@ Enter
 
     http://localhost:3000/city/create/
 
-in your browser and an exeption is thrown! Oh no.
+in your browser and an exception is thrown! Oh no.
 
 So it doesn't work? It works. However, because of certain Perl limitations, the --reload option of our build-in server does not support this.
 
@@ -513,8 +513,9 @@ Enter
 
 and enter
 
-in the name field: berlin
-in the info field: Berlin is famous for its Brandenburg Gate 
+    in the name field: berlin
+
+    in the info field: Berlin is famous for its Brandenburg Gate 
 
 press the Submit button!
 
