@@ -485,7 +485,7 @@ Enter http://localhost:3000/city/create and you should see two input fields and 
 
 Press the submit button and you will see "(Called from our HTML template!)".
 
-This is because so far we do not have a route that matched our post request correctly.
+This is because so far we do not have a route that matched our post request correctly. Instead, the info method is looking for a city called "create", which is not intended.
 
 So let's create one:
 
