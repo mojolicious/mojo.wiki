@@ -332,17 +332,17 @@ The template file should look like this:
     <%= $our_data %>
     (Called from our HTML template!)
 
-Earlier, we have saved $cities_info to the stash, using "our_data" as the hash key. Now we can access the stash from templates via
-
-    $our_data
-
-We put this variable between <%=  %> tags to tell Mojolicious to print this perl var to the screen!
-
 Thats it! Now reload or enter 
 
     http://localhost:3000/city/new_york.html
 
 You should see: "New York is famous for its Statue of Liberty. (Called from our HTML template!)"
+
+Earlier, we have saved $cities_info to the stash, using "our_data" as the hash key. Now we can access this data from our templates via
+
+    $our_data
+
+We put this variable between <%=  %> tags to tell Mojolicious to print this perl var to the screen!
 
 But Mojolicous is smart. Enter:
 
