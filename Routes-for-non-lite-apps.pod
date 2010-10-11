@@ -343,6 +343,8 @@ We will modify our City controller file once again, now it looks like this:
 
         my $city_info = $cities{ $self->param('name') };
 
+        $self->render_text('City not found') unless $city_info;
+
         $self->stash( our_data => $city_info );
 
     }
@@ -552,11 +554,11 @@ method (method => 'post').
 Enter http://localhost:3000/city/create and you should see two input fields and
 a submit button!
 
-Press the submit button and you will see "(Called from our HTML template!)".
+Press the submit button and you will see "City not found".
 
 This is because so far we do not have a route that matches our post request
 correctly. Instead, the info method is looking for a city called "create", which
-is not intended.
+can not be found.
 
 So let's create a third route:
 
