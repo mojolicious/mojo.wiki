@@ -613,7 +613,9 @@ prints this info to our screen!
 The value "berlin" has been saved into the cities hash successfully. However, it
 will only be there as long as your server is running. If you restart your
 server, the cities hash will be set to it's initial state (containing just paris
-and new_york)! Use a real database to save data permanently.
+and new_york)! If you modify the "City" controller and the mojolicious daemon
+is started with the --reload option, the data is lost as well.
+Use a real database to save data permanently.
 
 
 The via method allows to dispatch requests based on the request method. Get and
