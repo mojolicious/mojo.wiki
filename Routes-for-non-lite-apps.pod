@@ -97,7 +97,8 @@ the default "welcome" method (as defined in to) will be called.
 
 so one could also write
 
-    $r->route('/:controller/:action/:id')->to(controller=>'example', action=>'welcome', id => 1);
+    $r->route('/:controller/:action/:id')
+      ->to(controller=>'example', action=>'welcome', id => 1);
 
 Or enter
 
@@ -133,7 +134,10 @@ To make things a bit more clear, we change the Test.pm controller a bit:
     sub me {
         my $self = shift;
     
-        $self->render_text('The me method from controller test is called, the passed id is:'.$self->stash('id') );
+        $self->render_text(
+            'The me method from controller test is called, '.
+            'the passed id is:'.$self->stash('id')
+        );
     }
 
 Now
@@ -191,7 +195,8 @@ Now add a controller that can handle the route (at /hello/lib/hello/City.pm):
     
     1;
 
-Note: make sure that the second part of the package name starts with a capital letter:
+Note: make sure that the second part of the package name starts with a capital
+letter:
 
     package hello::City
     not: package hello::city.
@@ -374,8 +379,8 @@ Thats it! Now reload or enter
 You should see: "New York is famous for its Statue of Liberty. (Called from our
 HTML template!)"
 
-Earlier, we have saved C<$cities_info> to the stash, using "our_data" as the hash
-key. Now we can access this data from our templates via
+Earlier, we have saved C<$cities_info> to the stash, using "our_data" as the
+hash key. Now we can access this data from our templates via
 
     $our_data
 
@@ -476,7 +481,8 @@ in your browser and an exception is thrown! Oh no.
 So it doesn't work? It works. However, because of certain Perl limitations, the
 --reload option of our build-in server does not support this.
 
-Second trial: restart the development server manually, that means stop the server via CRTL+C, than
+Second trial: restart the development server manually, that means stop the
+server via CRTL+C, than
 
     perl hello/script/hello daemon --reload
 
