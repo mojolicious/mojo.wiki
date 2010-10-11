@@ -485,9 +485,9 @@ Enter http://localhost:3000/city/create and you should see two input fields and 
 
 Press the submit button and you will see "(Called from our HTML template!)".
 
-This is because so far we do not have a route that matched our post request correctly. Instead, the info method is looking for a city called "create", which is not intended.
+This is because so far we do not have a route that matches our post request correctly. Instead, the info method is looking for a city called "create", which is not intended.
 
-So let's create one:
+So let's create a third route:
 
     $r->route('/city/create')->via('post')->to('city#create');
 
@@ -511,13 +511,13 @@ Enter
 
     http://localhost:3000/city/create
 
-and enter
+and
 
     in the name field: berlin
 
     in the info field: Berlin is famous for its Brandenburg Gate 
 
-press the Submit button!
+and press the Submit button!
 
 In the create method, we use the submitted "name" (berlin) as the hash key, and the submitted info ("Berlin is famous for its Brandenburg Gate") as the hash value for the %cities hash. That way, new data is added.
 
@@ -533,7 +533,7 @@ So, first of all, info on berlin has been saved to our %cities hash, and a reque
 
 prints this info to our screen!
 
-The value "berlin" has been saved into the cities hash successfully. However, it will only be there as long as your server is running. If you restart your server, the cities hash will be set to it's initial state (containing just paris and new_york)!
+The value "berlin" has been saved into the cities hash successfully. However, it will only be there as long as your server is running. If you restart your server, the cities hash will be set to it's initial state (containing just paris and new_york)! Use a real database to save data permanently.
 
 
-The via method allows to dispatch requests based on the request method (get and post are most common).
+The via method allows to dispatch requests based on the request method. Get and Post are most common. Use get, if you just want to retrieve data, use Post if you want to modifiy data on the server (in your database).
