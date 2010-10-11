@@ -539,11 +539,11 @@ fields and a submit button, and in order to do this, we use the Mojolicious tag
 helper. The create_form template should now look like this:
 
     Create a new city:
-    <%= form_for '/city/create' => (method => 'post') => {%>
+    <%= form_for '/city/create' => (method => 'post') => begin %>
         Name: <%= input 'name' %>
         Info: <%= input 'info' %>
-        <input type="submit" value="Submit!" />
-    <%}%>
+        <%= submit_button 'Submit' %>
+    <% end %>
 
 "form_for" creates a HTML form tag, submitted data is send to
 'http://localhost:3000/city/create', and the information is send via "POST"
