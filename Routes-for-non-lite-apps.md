@@ -1,6 +1,6 @@
 TO DO: format
 
-**Getting started with the built-in example**
+## Getting started with the built-in example
 
 When you create a mojolicious (non lite) app through
 
@@ -149,7 +149,7 @@ results in
 
 
 
-**Routes and file extensions**
+## Routes and file extensions
 
 Let's create an app that provides you with information on the worlds biggest cities.
 
