@@ -94,3 +94,14 @@ Solution: Restart the development server manually, that means stop the server vi
     perl hello/script/hello daemon --reload
 
 again. Everything should work fine than.
+
+
+## Windows specific errors
+
+Under windows vista, when starting the server, a common error message is:
+
+    Can't unlink PID file "C:\Users\USERNAME\AppData\Local\Temp\appname.pid"
+
+Right now, the only way to fix this is to delete the ".pid" file , e.g. "test.pid" manually.
+
+This problem will probably be solved in a future release.
