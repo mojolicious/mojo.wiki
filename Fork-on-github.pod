@@ -2,57 +2,90 @@
 
 =head1 Contribution to the project
 
-Contributions are an important part to every Open Source project. In order to take part of the development of the Mojolicious framework you should fork the original repository on github. 
+Contributions are an important part to every Open Source project. In order to
+take part of the development of the Mojolicious framework you should fork the
+original repository on github. 
 
 =head2 Working with github
 
-As Mojolicious is a young framework things are changing rapidly. Here is a small workflow which will help you to follow the development of mojo.
+As Mojolicious is a young framework things are changing rapidly. Here is a small
+workflow which will help you to follow the development of mojo.
 
 =over 4
 
-=item * Register your github account, it's free L<https://github.com/signup/free>
+=item *
 
-=item * Fork the project at L<http://github.com/kraih/mojo>
+Register your github account, it's free L<https://github.com/signup/free>
 
-=item * Clone your own git repository which was forked from kraih/mojo
+=item *
+
+Fork the project at L<http://github.com/kraih/mojo>
+
+=item *
+
+Clone your own git repository which was forked from kraih/mojo
 
   git clone http://github.com/<username>/mojo
 
 =back
 
-Basically, that's it - now you have a fresh copy of the repository. You should add the the upstream repository to your git repository. This will make merges from the original Mojolicious repository much easier. There is a small section about this inside the github help (L<http://help.github.com/forking/>.
+Basically, that's it - now you have a fresh copy of the repository. You should
+add the the upstream repository to your git repository. This will make merges
+from the original Mojolicious repository much easier. There is a small section
+about this inside the github help (L<http://help.github.com/forking/>.
 
 
 Here is a basic workflow:
 
 =over 4
 
-=item * Hack some code on your master branch
+=item *
 
-=item * Commit your changes locally C<git commit -a>
+Hack some code on your master branch
 
-=item * Combine multiple commits into one if needed C<git rebase>
+=item *
 
-=item * Push your local changes to the github repo C<git push origin master>
+Commit your changes locally C<git commit -a>
 
-=item * Send a pull request to the project (button labeled "Pull Request")
+=item *
+
+Combine multiple commits into one if needed C<git rebase>
+
+=item *
+
+Push your local changes to the github repo C<git push origin master>
+
+=item *
+
+Send a pull request to the project (button labeled "Pull Request")
 
 =back
 
-After they've pulled the changes you should rebase your repository. This will layer your changes on top of the upstream changes.
+After they've pulled the changes you should rebase your repository. This will
+layer your changes on top of the upstream changes.
 
 =over 4
 
-=item * Fetch the kraih/mojo aka upstream C<git fetch upstream>
+=item *
 
-=item * Rebase your master branch to upstream C<git rebase upstream/master> 
+Fetch the kraih/mojo aka upstream C<git fetch upstream>
 
-=item * Resolve any conflicts
+=item *
 
-=item * Update your copy of the github repo C<git push -f origin master>
+Rebase your master branch to upstream C<git rebase upstream/master> 
+
+=item *
+
+Resolve any conflicts
+
+=item *
+
+Update your copy of the github repo C<git push -f origin master>
 
 =back
 
 This cycle will continue to run forever :)
 
-Please note: it's very helpful for the project owner to see pull request with only few commits in them. You should use the rebase command to combine several commits of yourself into a single one before sending a pull request.
+Please note: it's very helpful for the project owner to see pull request with
+only few commits in them. You should use the rebase command to combine several
+commits of yourself into a single one before sending a pull request.
