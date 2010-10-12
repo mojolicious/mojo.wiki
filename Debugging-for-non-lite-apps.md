@@ -57,12 +57,12 @@ could also not be found.
 
 In order to get the log messages displayed in your console, just delete the /test/log folder.
 
-Enter
+
+So first stop the server via CRTL+C, delete the log folder, start the server again and enter
 
     http://localhost:3000/
 
 and debug log messages should immediately appear in the console window.
-
 
 
 ## Syntax errors
