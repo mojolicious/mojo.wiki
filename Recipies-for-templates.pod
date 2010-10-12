@@ -2,7 +2,9 @@
 
 =head1 Passing variables to the stash
 
-Variables of all kinds can be easily accessed from templates. It's good design to pass the data from your application to the stash and access it from the templating system. 
+Variables of all kinds can be easily accessed from templates. It's good design
+to pass the data from your application to the stash and access it from the
+templating system. 
 
 =head2 Passing a scalar to the stash
 
@@ -68,7 +70,9 @@ Here is a small code snippet about passing variables to the stash.
 
 =head2 Passing a hashref to the stash
 
-Now to some more advanced stuff. Passing a hashref is a useful thing as this might be the result of a database query from one of the DBI modules. See selectall_hashref for more information on how to do it. 
+Now to some more advanced stuff. Passing a hashref is a useful thing as this
+might be the result of a database query from one of the DBI modules. See
+selectall_hashref for more information on how to do it. 
 
     #!/usr/bin/env perl
      
@@ -120,7 +124,8 @@ Now to some more advanced stuff. Passing a hashref is a useful thing as this mig
 
 =head2 Passing a arrayref to the stash
 
-The following code snippet completes the template code demo session. Voila, working with arrayref inside the stash. 
+The following code snippet completes the template code demo session. Voila,
+working with arrayref inside the stash. 
 
     #!/usr/bin/env perl
      
