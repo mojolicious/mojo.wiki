@@ -564,7 +564,8 @@ So let's create a third route:
 
     $r->route('/city/create')->via('post')->to('city#create');
 
-From now on, all post requests are dispatched to controller city and method create.
+From now on, all post requests are dispatched to controller city and method
+create.
 
 Now, we finally need a create method in the city controller, otherwise, we would
 have a route, but still get a 404 not found error:
@@ -634,12 +635,16 @@ Our route file contains the following routes:
     
 Now, we give every route a name:
 
-    $r->route('/city/create')->name('city_create_form')->via('get')->to('city#create_form');
-    $r->route('/city/create')->name('city_create')->via('post')->to('city#create');
-    $r->route('/city/:name/')->name('city_info')->name('info')->to('city#info');
+    $r->route('/city/create')->name('city_create_form')
+      ->via('get')->to('city#create_form');
+    $r->route('/city/create')->name('city_create')
+      ->via('post')->to('city#create');
+    $r->route('/city/:name/')->name('city_info')
+      ->name('info')->to('city#info');
 
 
-One of the main advantages of routes is that they are easily reversible, so with the help of a route, placeholders can be turned back into a path at any time.
+One of the main advantages of routes is that they are easily reversible, so with
+the help of a route, placeholders can be turned back into a path at any time.
 
 Let's look at our create_form template:
 
@@ -650,7 +655,9 @@ Let's look at our create_form template:
         <%= submit_button 'Submit' %>
     <% end %>
 
-Now that we have a name for our route (that matches the path "/city/create"), we include it in the form_for helper (replacing the path /city/create ) and our template file looks like this:
+Now that we have a name for our route (that matches the path "/city/create"), we
+include it in the form_for helper (replacing the path /city/create ) and our
+template file looks like this:
 
     Create a new city:
     <%= form_for 'city_create' => (method => 'post') => begin %>
@@ -673,48 +680,60 @@ Also look at the "create" method in the "City" controller:
 
     }
 
-The redirect_to method makes sure that we are redirected to "/city/new_town" after the data has been saved.
+The redirect_to method makes sure that we are redirected to "/city/new_town"
+after the data has been saved.
 
 Lets modify the method a bit:
 
     $self->redirect_to('city_info', name => $self->param('name') );
 
-So instead of passing a path, we now pass the name of the route along with a value for the :name placeholder (that is part of that route).
+So instead of passing a path, we now pass the name of the route along with
+a value for the :name placeholder (that is part of that route).
 
 Still everything works fine!
 
-Suddenly, you decide that you no longer want your data to be located under the "/city" path, but under "/towns" !
+Suddenly, you decide that you no longer want your data to be located under the
+"/city" path, but under "/towns" !
 
 Now, change all the routes:
 
-    $r->route('/towns/create')->name('city_create_form')->via('get')->to('city#create_form');
-    $r->route('/towns/create')->name('city_create')->via('post')->to('city#create');
+    $r->route('/towns/create')->name('city_create_form')
+      ->via('get')->to('city#create_form');
+    $r->route('/towns/create')->name('city_create')
+      ->via('post')->to('city#create');
     $r->route('/towns/:name/')->name('city_info')->to('city#info');
 
 and check out if everything still works fine, e.g. enter
 
     http://localhost:3000/towns/create
 
-and save some data, e.g. name: hamburg info: Hamburg is famous for its harbour promenade!
-
-press "Submit" and watch at the output and the paths...
+and save some data, e.g. name: hamburg info: Hamburg is famous for its harbour
+promenade! Press "Submit" and watch at the output and the paths...
 
 Everything still works fine! You should get redirected to
 
     http://localhost:3000/towns/hamburg
 
-So by just changing the routes, the whole app is now available under http://localhost:3000/towns.
+So by just changing the routes, the whole app is now available under
+http://localhost:3000/towns.
 
 Without changing the create_form template, data is send to the correct path.
 
-Without changing the "create" method in our "City" controller, we are still redirected to the correct path (/towns/new_city).
+Without changing the "create" method in our "City" controller, we are still
+redirected to the correct path (/towns/new_city).
 
 So avoiding absolute paths, and giving your routes names, makes a lot of sense!
 
 But be careful: route names have to be unique (per application).
 
-So if you give names to routes, they have to be individual enough to not get in conflict with route names within the same application that might be added in the future.
+So if you give names to routes, they have to be individual enough to not get in
+conflict with route names within the same application that might be added in the
+future.
 
-E.g.  if you start to give names to routes, "create_form" could be too general as there might be lots of forms in the future that allow to create something, so city_form_create might be more appropriate!
+E.g.  if you start to give names to routes, "create_form" could be too general
+as there might be lots of forms in the future that allow to create something, so
+city_form_create might be more appropriate!
 
-Also keep in mind: routes don't have anything to do with controllers per se. For example, one route can have multiple controllers (when using :controller as a placeholder).
+Also keep in mind: routes don't have anything to do with controllers per se. For
+example, one route can have multiple controllers (when using :controller as
+a placeholder).
