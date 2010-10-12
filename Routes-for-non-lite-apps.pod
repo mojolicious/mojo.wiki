@@ -1,3 +1,46 @@
+=head2 The advantage of routes
+
+Instead of letting a web server like Apache decide which files to serve based on the provided URL, the whole work can be done by a Mojolicious application.
+
+For example, a URL like
+
+    http://www.example.com/cities/paris.html
+
+can provide content that has been retrieved from a database, or also content that has been fetched from another website in "real-time", or even continuously updating content retrieved from other users sitting in front of their computers.
+
+So, Mojolicious allows you to display dynamic content in a search engine friendly way!
+
+In order to achieve this, Mojolicious decides on it's own how to handle URLs and what to deliver as a result.
+
+This is where routes come into play. Routes are kind of "rules" how to handle URLs. Mojolicious checks whether a specific URL matches a certain pattern (as defined in the route), and determines what happens if a match occurs (as also defined in the route).
+
+For example, you can define Apache to handle all URLs, except requests for http://yourdomain.com/myapp, so that URLs like
+
+    http://yourdomain.com/myapp/users.html
+    http://yourdomain.com/myapp/data.html
+
+are handled by Mojolicious.
+
+Routes themselves are very dynamic (think of them as kind of simplified regular expressions), so another advantage of routes is that an infinite amount of URLs can be handled, without the need to place a file for each URL on your server .
+
+For example, a route in the form
+
+    /:cities/
+
+could be responsible to deliver content if a user requests
+
+    http://yourdomain.com/myapp/new_york.html
+    http://yourdomain.com/myapp/paris.html or
+    http://yourdomain.com/myapp/any_other_city.html
+
+Finally, routes are reversible. Instead of hard copying URLs in your templates, you can use route names in templates, forms and redirects. If you decide to relocate the content (provide content under a different URL), you just need to modifiy the route, not the templates, forms etc.
+
+The following guide is kind of a step by step introduction to Mojolicious not-lite apps, with an emphasis on routes.
+It is recommended that you understand Mojolicious lite-applications first, before starting with none-lite Mojolicious applications!
+
+For a more complete guide that demonstrates the full power of routes, also read the official Mojolicious Routing Guide!
+
+
 =head2 Getting started with the built-in example
 
 When you create a mojolicious (non lite) app through
