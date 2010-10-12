@@ -58,7 +58,7 @@ making it ideal for testing the interface of your application.
 
 Mojo::DOM uses the same CSS selectors as jQuery to target your 
 javascript actions. The implementation is so similar we recommend you 
-refer to their documentation at L<< http://api.jquery.org/category/selectors/ >> for 
+refer to their documentation at L<http://api.jquery.org/category/selectors/> for 
 a better understanding of the syntax.
 
 Of course, being a server side implementation, there are some things that
@@ -156,7 +156,8 @@ Then use normal L<Test::More> methods to test your C<< $tx->res >>.
 =head2 Testing Web Sockets
     
 Testing web sockets can be accomplished fairly easily using the built-in
-L<Mojo::Client>. Load your web socket using C<app> and pass it to a L<Mojo::Client>:
+L<Mojo::Client>. Load your web socket using C<app> and pass it to
+a L<Mojo::Client>:
 
     my $client = Mojo::Client->new->app($app);
 
@@ -182,29 +183,31 @@ L<Mojo::Test>. Here's a simple example of how to test an interaction:
                 $req_number++;
             });
 
-This technique can also be combined with a set of C<< $self->send_message >> method
-calls to simulate a full conversation. Notice the C<< $self->finish >> at the end of
-the last message to end the conversation.
+This technique can also be combined with a set of C<< $self->send_message >>
+method calls to simulate a full conversation. Notice the C<< $self->finish >> at
+the end of the last message to end the conversation.
 
 =head1 Developing with Test Driven Development in Mind
 
-If you have an existing application and you are planning to add some tests before deployment
-or introduction of modifications, you should plan to find a number of bugs. Good tests test for
-all the common use-cases, but also for the less common or the weird: the corner cases.
-Therefore writing a good test suite for an existing application can be a long process, but it
-should allow to fix many difficult-to find bugs and to create a safety net for future development.
--In fact, once a testing suite exists, it becomes a very important part of your development and
-maintenance process. Modification and refactoring of the code can be more rapid since the tests
-make sure no part of the functionality has been broken by the changes.
+If you have an existing application and you are planning to add some tests
+before deployment or introduction of modifications, you should plan to find
+a number of bugs. Good tests test for all the common use-cases, but also for the
+less common or the weird: the corner cases.  Therefore writing a good test suite
+for an existing application can be a long process, but it should allow to fix
+many difficult-to find bugs and to create a safety net for future development.
+-In fact, once a testing suite exists, it becomes a very important part of your
+development and maintenance process. Modification and refactoring of the code
+can be more rapid since the tests make sure no part of the functionality has
+been broken by the changes.
 
-In fact, if you truly use Test Driven Development, every bug found and every feature planned
-should start with appropriate tests. Once the test pass, the bug is solved or the feature
-implemented. In this way, your test suite will not be only a quality assurance tool and
-safety net against new bugs, it will become the experiment and testing ground for your
-development.
+In fact, if you truly use Test Driven Development, every bug found and every
+feature planned should start with appropriate tests. Once the test pass, the bug
+is solved or the feature implemented. In this way, your test suite will not be
+only a quality assurance tool and safety net against new bugs, it will become
+the experiment and testing ground for your development.
 
-And for that reason, the only correct way to submit a bug report or a feature request for
-L<Mojolicious> is: submitting a new test.
+And for that reason, the only correct way to submit a bug report or a feature
+request for L<Mojolicious> is: submitting a new test.
 
 =head1 Useful Tips
 
@@ -217,6 +220,7 @@ directly in your test files.
 
 =head1 SEE ALSO
 
-L<Mojo::Test>, L<Test::More>, examples under C<t/> in the L<Mojolicious> distribution.
+L<Mojo::Test>, L<Test::More>, examples under C<t/> in the L<Mojolicious>
+distribution.
 
 =cut
