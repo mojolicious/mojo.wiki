@@ -38,14 +38,3 @@ in the example above.
 Now follow the
 [[Guides|http://github.com/kraih/mojo/tree/master/lib/Mojolicious/Guides/]]
 on Github.
-
-=head2  Ah, wait: Debug Messages
-
-Before you head off to the Guides, turn on debug messages in the console where
-you run your script/hello_world.pl Normally they get logged in
-C<log/development.log>
-
-Just delete (or rename, preferably) log/ and you get the messages displayed in
-your console.
-
-I love this one. Delete something and have more thereafter.
