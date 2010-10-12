@@ -25,6 +25,10 @@ h3. Guides in progress
 
 * [[Testing]]
 
+h3. Websocket examples
+
+* [[Websocket chat|Writing websocket chat using Mojolicious Lite]]
+
 h3. Database
 * [[Database support]]
 * [[Using ORLite]]
