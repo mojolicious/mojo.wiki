@@ -2,142 +2,110 @@
 
 =head1 Creating a chat using WebSocket with Mojolicious::Lite
 
-I read an article called [[An eye on WebSocket "The Realtime Web" - @IT|http://www.atmarkit.co.jp/fcoding/articles/websocket/01/websocket01a.html]]. The article showed how you can easily write an event-driven server using a server-side JavaScript framework making use of V8 called [[node.js|http://nodejs.org/]], and how you can implement a WebSocket server with node.js using [[node-websocket-server.js|http://github.com/miksago/node-websocket-server]]. It then compared polling and Long Polling via AJAX and WebSocket's architecture.
+I read an article called
+[[An eye on WebSocket "The Realtime Web" - @IT|http://www.atmarkit.co.jp/fcoding/articles/websocket/01/websocket01a.html]].
+The article showed how you can easily write an event-driven server using
+a server-side JavaScript framework making use of V8 called
+[[node.js|http://nodejs.org/]], and how you can implement a WebSocket server
+with node.js using
+[[node-websocket-server.js|http://github.com/miksago/node-websocket-server]]. It
+then compared polling and Long Polling via AJAX and WebSocket's architecture.
 
 =head1 A WebSocket server in Perl... Mojolicious::Lite
 
-So, my interest having been piqued by that article, I thought it would be nice to write the server side in Perl rather than JavaScript, so I tried making a sample using Mojolicious::Lite. Mojolicious includes an implementation of a server that can handle WebSocket, so I wrote:
+So, my interest having been piqued by that article, I thought it would be nice
+to write the server side in Perl rather than JavaScript, so I tried making
+a sample using Mojolicious::Lite. Mojolicious includes an implementation of
+a server that can handle WebSocket, so I wrote:
 
-	use Mojolicious::Lite;
+    use Mojolicious::Lite;
 
-	websocket '/echo' => sub {
-		my $self = shift;
-		$self->receive_message(sub {
-			my ($self, $message) = @_;
-			$self->send_message("echo: $message");
-		});
-	};
+    websocket '/echo' => sub {
+        my $self = shift;
+        $self->receive_message(sub {
+            my ($self, $message) = @_;
+            $self->send_message("echo: $message");
+        });
+    };
 
-	app->start;
+    app->start;
 
-Using <pre>% perl app.pl --daemon</pre>, the server starts up. ws://localhost:3000/echo becomes the WebSocket endpoint. The callback handed to recieve_message() is kicked off upon receipt of each message from the client. Mojo deals with the handshake and so on as appropriate. It's that simple.
+Using <pre>% perl app.pl --daemon</pre>, the server starts up.
+ws://localhost:3000/echo becomes the WebSocket endpoint. The callback handed to
+recieve_message() is kicked off upon receipt of each message from the client.
+Mojo deals with the handshake and so on as appropriate. It's that simple.
 
 =head1 The code of the WebSocket sample
 
-The following is the chat I made as a sample. / returns the chat screen as HTML. /echo is the WebSocket endpoint. When it recieves a message, it sends the time and the recieved message to all connected clients.
+The following is the chat I made as a sample. / returns the chat screen as HTML.
+/echo is the WebSocket endpoint. When it recieves a message, it sends the time
+and the recieved message to all connected clients.
 
-	#!/usr/bin/env perl
-	use utf8;
-	use Mojolicious::Lite;
-	use DateTime;
-	use Mojo::JSON;
+    #!/usr/bin/env perl
+    use utf8;
+    use Mojolicious::Lite;
+    use DateTime;
+    use Mojo::JSON;
 
-	get '/' => 'index';
+    get '/' => 'index';
 
-	my $clients = {};
+    my $clients = {};
 
-	websocket '/echo' => sub {
-		my $self = shift;
+    websocket '/echo' => sub {
+        my $self = shift;
 
-		app->log->debug(sprintf 'Client connected: %s', $self->tx);
-		my $id = sprintf "%s", $self->tx;
-		$clients->{$id} = $self->tx;
+        app->log->debug(sprintf 'Client connected: %s', $self->tx);
+        my $id = sprintf "%s", $self->tx;
+        $clients->{$id} = $self->tx;
 
-		$self->receive_message(
-			sub {
-				my ($self, $msg) = @_;
+        $self->receive_message(
+            sub {
+                my ($self, $msg) = @_;
 
-				my $json = Mojo::JSON->new;
-				my $dt   = DateTime->now( time_zone => 'Asia/Tokyo');
+                my $json = Mojo::JSON->new;
+                my $dt   = DateTime->now( time_zone => 'Asia/Tokyo');
 
-				for (keys %$clients) {
-					$clients->{$_}->send_message(
-						$json->encode({
-							hms  => $dt->hms,
-							text => $msg,
-						})
-					);
-				}
-			}
-		);
+                for (keys %$clients) {
+                    $clients->{$_}->send_message(
+                        $json->encode({
+                                hms  => $dt->hms,
+                                text => $msg,
+                        })
+                    );
+                }
+            }
+        );
 
-		$self->finished(
-			sub {
-				app->log->debug('Client disconnected');
-				delete $clients->{$id};
-			}
-		);
-	};
+        $self->finished(
+                sub {
+                        app->log->debug('Client disconnected');
+                        delete $clients->{$id};
+                }
+        );
+    };
 
-	app->start;
+    app->start;
 
-	__DATA__
-	@@ index.html.ep
-	<html>
-	  <head>
-		<title>WebSocket Client</title>
-		<script type="text/javascript" src="http://ajax.googleapis.com/ajax/libs/jquery/1.4.2/jquery.min.js" ></script>
-		<script type="text/javascript" src="/js/ws.js"></script>
-		<style type="text/css">
-		  textarea {
-			  width: 40em;
-			  height:10em;
-		  }
-		</style>
-	  </head>
-	<body>
+    __DATA__
+    @@ index.html.ep
+    <html>
+        <head>
+        <title>WebSocket Client</title>
+            <script
+                type="text/javascript"
+                src="http://ajax.googleapis.com/ajax/libs/jquery/1.4.2/jquery.min.js"
+            ></script>
+            <script type="text/javascript" src="/js/ws.js"></script>
+            <style type="text/css">
+              textarea {
+                  width: 40em;
+                  height:10em;
+              }
+            </style>
+        </head>
+    <body>
 
-	<h1>Mojolicious + WebSocket</h1>
+    <h1>Mojolicious + WebSocket</h1>
 
-	<p><input type="text" id="msg" /></p>
-	<textarea id="log" readonly></textarea>
-
-	</body>
-	</html>
-
-This is the client js. It connects to /echo using the WebSocket API and deals with input as appropriate.
-
-	$(function () {
-	  $('#msg').focus();
-
-	  var log = function (text) {
-		$('#log').val( $('#log').val() + text + "\n");
-	  };
-	  
-	  var ws = new WebSocket('ws://localhost:3000/echo');
-	  ws.onopen = function () {
-		log('Connection opened');
-	  };
-	  
-	  ws.onmessage = function (msg) {
-		var res = JSON.parse(msg.data);
-		log('[' + res.hms + '] ' + res.text); 
-	  };
-
-	  $('#msg').keydown(function (e) {
-		if (e.keyCode == 13 && $('#msg').val()) {
-			ws.send($('#msg').val());
-			$('#msg').val('');
-		}
-	  });
-	});
-
-Connecting to localhost:3000 with Google Chrome, it works perfectly.
-
-[[http://f.hatena.ne.jp/images/fotolife/n/naoya/20101011/20101011153308.png]]
-
-In this way you can implement a WebSocket server with Perl. As I end on that, there is a wealth of existing information to make use of which give rise to a number of different ideas. Such as implementing on a server in Perl something like the Activity Monitor that article mentioned. I'm never out of ideas, such as displaying a remote server's status graphically.
-
-=head1 Other
-
-=over 2
-
-=item * Going to [[More Mojolicious WebSocket examples / No time to wait|http://vti.showmetheco.de/articles/2010/05/more-mojolicious-websocket-examples.html]] you can see more wonderful samples of Mojolicious + WebSocket.
-
-=item * Wondering if there were any other examples of server-side WebSocket in Perl, I searched and found a sample based on Twiggy (AnyEvent + PSGI) here: [[http://cpansearch.perl.org/src/MIYAGAWA/Twiggy-0.1007/eg/chat-websocket/chat.psgi|http://cpansearch.perl.org/src/MIYAGAWA/Twiggy-0.1007/eg/chat-websocket/chat.psgi]]. It's nice to know that you can process WebSocket with Plack/PSGI, isn't it?
-
-=back
-
-=head1 Credit
-
-This is a translation of [[this blog post|http://d.hatena.ne.jp/naoya/20101011/1286778922]].
+    <p><input type="text" id="msg" /></p>
+    <textarea id="log" readonly>
