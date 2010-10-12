@@ -9,7 +9,7 @@ The article says, you can easily write event driven web server when you use
 Javascript framework, which is using V8 and named node.js. Additionally, using
 node-websocket-server.js, you can easily implement websocket server with
 node.js. The article compares architecture of websocket, polling with Ajax and
-long polling.
+long polling. 
 
 Websocket enables us to write server-pushing application easily. But the problem
 is how to prepare the HTTP server which processing websocket. It is interesting
@@ -22,7 +22,7 @@ Javascript. I wrote a sample using Mojolicious::Lite. Mojolicious has a server,
 which processes websocket. So you can write it like below.
 
     use Mojolicious::Lite;
-
+    
     websocket '/echo' => sub {
         my $self = shift;
             $self->receive_message(sub {
@@ -30,10 +30,10 @@ which processes websocket. So you can write it like below.
             $self->send_message("echo: $message");
         });
     };
-
+    
     app->start;
 
-Then, starting the server,
+Then, starting the server, 
 
     % perl app.pl --daemon
 
@@ -53,22 +53,22 @@ message to all connected clients.
     use Mojolicious::Lite;
     use DateTime;
     use Mojo::JSON;
-
+    
     get '/' => 'index';
-
+    
     my $clients = {};
-
+    
     websocket '/echo' => sub {
         my $self = shift;
-
+    
         app->log->debug(sprintf 'Client connected: %s', $self->tx);
         my $id = sprintf "%s", $self->tx;
         $clients->{$id} = $self->tx;
-
+    
         $self->receive_message(
             sub {
                 my ($self, $msg) = @_;
-
+    
                 my $json = Mojo::JSON->new;
                 my $dt   = DateTime->now( time_zone => 'Asia/Tokyo');
 
@@ -115,4 +115,74 @@ message to all connected clients.
     <h1>Mojolicious + WebSocket</h1>
 
     <p><input type="text" id="msg" /></p>
-    <textarea id="log" readonly>
+    <textarea id="log" readonly></textarea>
+
+    </body>
+    </html>
+
+Client side js code is below. Connecting to C</echo> with websocket API,
+processes input and output appropriately.
+
+    $(function () {
+      $('#msg').focus();
+
+      var log = function (text) {
+        $('#log').val( $('#log').val() + text + "\n");
+      };
+  
+      var ws = new WebSocket('ws://localhost:3000/echo');
+      ws.onopen = function () {
+        log('Connection opened');
+      };
+  
+      ws.onmessage = function (msg) {
+        var res = JSON.parse(msg.data);
+        log('[' + res.hms + '] ' + res.text); 
+      };
+
+    $('#msg').keydown(function (e) {
+        if (e.keyCode == 13 && $('#msg').val()) {
+            ws.send($('#msg').val());
+            $('#msg').val('');
+        }
+      });
+    });
+
+Access to L<localhost:3000> with Google Chrome. It works fine.
+
+=begin html
+
+<img
+  src="http://img.f.hatena.ne.jp/images/fotolife/n/naoya/20101011/20101011153308.png"
+  alt="Screenshot"
+  width="465"
+  height="232"
+>
+
+=end html
+
+Screenshot: L<http://f.hatena.ne.jp/naoya/20101011153308>
+
+You has just find it out the way of writing server-side websocket in Perl. So
+many plans are hit using existing assets. Ideas are not used up. For instance,
+implementing the Activity Monitor like above article in Perl, then shows
+graphical server status of remote machine.
+
+=head2 Other articles
+
+=over 4
+
+=item More Mojolicious WebSocket example / No time to wait
+
+L<http://vti.showmetheco.de/articles/2010/05/more-mojolicious-websocket-examples.html>
+
+You can find more gorgeous samples using Mojolicious + websocket.
+
+=item Twiggy sample
+
+L<http://cpansearch.perl.org/src/MIYAGAWA/Twiggy-0.1007/eg/chat-websocket/chat.psgi>
+
+When I search another server-side example, I found Twiggy (AnyEvent + PSGI
+based) sample. It's happy to process websocket with Plack/PSGI.
+
+=back
