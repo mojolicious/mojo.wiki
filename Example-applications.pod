@@ -2,7 +2,9 @@
 
 =head1 Example applications
 
-There are a number of applications which are powered by Mojolicious. This list will include some of them, if you know more examples, give us a hint or feel free to add them.
+There are a number of applications which are powered by Mojolicious. This list
+will include some of them, if you know more examples, give us a hint or feel
+free to add them.
 
 =head2 Mojolicious::Lite based applications
 
