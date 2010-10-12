@@ -15,6 +15,9 @@ h3. Templating
 * [[Working with the templating system]]
 * [[Recipies for templates]]
 
+h3. Debugging
+* [[Debugging for non lite apps]]
+
 h3. Porting legacy cgi
 * [[Porting CGI-Application]]
 
