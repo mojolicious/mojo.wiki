@@ -10,8 +10,8 @@ Several folders will be created, including
 
 You can now start the server
 
-   perl test/script/test daemon --reload
-   Server available at http://*:3000
+    perl test/script/test daemon --reload
+    Server available at http://*:3000
 
 Enter
 
