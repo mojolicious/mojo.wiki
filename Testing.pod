@@ -58,7 +58,7 @@ making it ideal for testing the interface of your application.
 
 Mojo::DOM uses the same CSS selectors as jQuery to target your 
 javascript actions. The implementation is so similar we recommend you 
-refer to their documentation at L<http://api.jquery.org/category/selectors/> for 
+refer to their documentation at L<http://api.jquery.com/category/selectors/> for 
 a better understanding of the syntax.
 
 Of course, being a server side implementation, there are some things that
