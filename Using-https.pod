@@ -9,7 +9,9 @@ libraries / modules manually.
 
 =item Install OpenSSL
 
-- debian / ubuntu: sudo apt-get install openssl
+- debian / ubuntu:
+
+    sudo apt-get install openssl
 
 =item Install Perl-SSL binding
 
