@@ -1,0 +1,31 @@
+=encoding utf8
+
+=head1 Installing https support
+
+Because Perl comes without SSL support you need to install some
+libraries / modules manually.
+
+=over 4
+
+=item Install OpenSSL
+
+- debian / ubuntu: sudo apt-get install openssl
+
+=item Install Perl-SSL binding
+
+- debian / ubuntu:
+
+    sudo apt-get install libio-socket-ssl-perl
+
+If you're installing the Net::SSLeay module manually, make sure to add
+openssl development libraries and header files.
+
+- debian / ubuntu:
+
+    sudo apt-get install libssl-dev
+
+=item install IO::Socket::SSL
+
+debian / ubuntu:
+
+    sudo apt-get install libio-socket-ssl-perl

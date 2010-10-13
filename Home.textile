@@ -28,7 +28,7 @@ h3. Guides in progress
 h3. Websocket examples
 
 * [[Websocket chat|Writing websocket chat using Mojolicious Lite]]
-(Please note: we have a conflict in 2 translations, I am merging them, --rhaen)
+
 
 h3. Database
 * [[Database support]]
