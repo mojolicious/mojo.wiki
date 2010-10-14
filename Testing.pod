@@ -1,6 +1,6 @@
 =encoding utf8
 
-=head1 NAME
+=head1 Testing Mojolicious applications
 
 Mojolicious::Guides::Testing - TDD gives you Mojo.
 
