@@ -226,7 +226,7 @@ cities.
 
 First, create a route
 
-    $r->route('/city/:name/')->to('city#info');
+    $r->route('/cities/:id/')->to('cities#show');
 
 As explained in the previous example, routes for the "hello" sample app are
 defined in
@@ -236,19 +236,19 @@ defined in
 Also delete the routes created in the previous example, to avoid any conflicts,
 as we start with a fresh new example!
 
-Now add a controller that can handle the route (at /hello/lib/hello/City.pm):
+Now add a controller that can handle the route (at /hello/lib/hello/Cities.pm):
 
-    package hello::City;
+    package hello::Cities;
     
     use strict;
     use warnings;
-    
+
     use base 'Mojolicious::Controller';
     
-    sub info {
+    sub show {
         my $self = shift;
     
-        my $city_info = $self->param('name');
+        my $city_info = $self->stash('id');
 
         $self->render_text($city_info);
     }
@@ -258,41 +258,41 @@ Now add a controller that can handle the route (at /hello/lib/hello/City.pm):
 Note: make sure that the second part of the package name starts with a capital
 letter:
 
-    package hello::City
-    not: package hello::city.
+    package hello::Cities
+    not: package hello::cities.
 
-as the controller filename "City.pm" also starts with a capital letter.
+as the controller file name "Cities.pm" also starts with a capital letter.
 
 Now enter
 
-    http://localhost:3000/city/paris
+    http://localhost:3000/cities/paris
 
 and the word "paris" should appear on your screen!
 
 The route
 
-    $r->route('/city/:name/')->to('city#info');
+    $r->route('/cities/:id/')->to('cities#show');
 
-dispatches all requests to the "city" controller and the "info" method as
+dispatches all requests to the "show" method in the "Cities" controller as
 defined in the "to" part of the route.
 
 In contrast to :controller and :action (used earlier directly in the route),
-:name is NOT a reserved word and as a result, has also no effect on which action
-or controller is called and also has no other side effects.
+:id is NOT a reserved word and as a result, has no effect
+on which action or controller is called and also has no other side effects.
 
-The :name placeholder in the route is saved in the so called stash, and can be
-used in the "info" method of the "city" controller:
+The :id placeholder in the route is saved in the so called stash and can be
+used in the "show" method of the "Cities" controller:
 
-    my $city_info = $self->param('name');
+    my $city_info = $self->stash('id');
 
     $self->render_text($city_info);
 
-In our example, the value contained in :name is just saved in C<$city_info> and
+In our example, the value contained in :id is just saved in C<$city_info> and
 than printed via render_text.
 
 Enter
 
-    http://localhost:3000/city/newyork
+    http://localhost:3000/cities/newyork
 
 and the string "newyork" is delivered to your browser!
 
@@ -300,7 +300,7 @@ Lets modify the request a bit, add .html (dot html) to the end of the URL.
 
 Reload or enter
 
-    http://localhost:3000/city/newyork.html
+    http://localhost:3000/cities/newyork.html
 
 again.
 
@@ -310,23 +310,23 @@ Mojolicious is able to detect file extensions like .html and .txt at the end of
 a route automatically. Even better, the file extension is also saved in the
 stash and can be accessed in the controller methods.
 
-For testing purposes, we modify the "info" method in the "cities" controller 
+For testing purposes, we modify the "show" method in the "Cities" controller 
 
-        my $city_info = $self->param('name');
-        my $format    = $self->param('format') || 'no special format';
+        my $city_info = $self->stash('id');
+        my $format    = $self->stash('format') || 'no special format';
         $self->render_text($city_info.' format:'.$format);
 
 Now the name of the city and the format should be displayed on your screen: 
 
-    http://localhost:3000/city/newyork.html
+    http://localhost:3000/cities/newyork.html
 
 outputs: newyork format:html
 
-    http://localhost:3000/city/newyork.txt
+    http://localhost:3000/cities/newyork.txt
 
 outputs: newyork format:txt
 
-    http://localhost:3000/city/berlin
+    http://localhost:3000/cities/berlin
 
 outputs: berlin format:no special format
 
@@ -334,7 +334,7 @@ Now we want to display information on each city. As we do not want to deal with
 real databases like MySQL at this point, we save all data in a Perl hash. Our
 controller should look like this now:
 
-    package hello::City;
+    package hello::Cities;
     
     use strict;
     use warnings;
@@ -346,10 +346,10 @@ controller should look like this now:
         paris    => 'Paris is famous for its Eiffel Tower.'
     );
     
-    sub info {
+    sub show {
         my $self = shift;
 
-        my $city_info = $cities{ $self->param('name') };
+        my $city_info = $cities{ $self->stash('id') };
 
         if ( $city_info ){
             $self->render_text($city_info);
@@ -363,30 +363,31 @@ controller should look like this now:
 
 A bit offtopic:
 
-What are we doing here? We just use C<$self-E<gt>param('name')> (e.g. paris) as
+What are we doing here? We just use C<$self-E<gt>stash('id')> (e.g. paris) as
 the hash key to get a corresponding hash value from the C<%cities> hash. If the
 hash key exists and contains a true value, the hash value with information on
 the city is returned and rendered. It only works if the cities hash is defined
-as a "class hash". So after the "City" controller has been compiled and as long
-as the "City" controller exists in memory, the data is save :). All this won't
+as a "class hash". So after the "Cities" controller has been compiled and as long
+as the "Cities" controller exists in memory, the data is save. All this won't
 work if you define the cities hash directly in one of the methods (e.g. the
-"info" method), as the hash would only be alive for the time the method is
+"show" method), as the hash would only be alive for the time the method is
 executed. In real live, you should use a database, of course, to save data
 permenantly!
 
 Enter:
 
-    http://localhost:3000/city/new_york.html
+    http://localhost:3000/cities/new_york.html
 
 and "New York is famous for its Statue of Liberty." should appear on your
 screen!
 
+
 As the render_text method is really "boring", we will set up templates first,
 before we learn more about routes.
 
-We will modify our City controller file once again, now it looks like this:
+We will modify our "Cities" controller file once again, now it looks like this:
 
-    package hello::City;
+    package hello::Cities;
     
     use strict;
     use warnings;
@@ -398,10 +399,10 @@ We will modify our City controller file once again, now it looks like this:
         paris    => 'Paris is famous for its Eiffel Tower.'
     );
     
-    sub info {
+    sub show {
         my $self = shift;
 
-        my $city_info = $cities{ $self->param('name') };
+        my $city_info = $cities{ $self->stash('id') };
 
         $self->render_text('City not found') unless $city_info;
 
@@ -411,21 +412,22 @@ We will modify our City controller file once again, now it looks like this:
     
     1;
 
-Instead of using the render_text method, we now just put our C<$city_info> into
-the stash (as a hash value, hash key is "our_data", hash value is
+Instead of using the render_text method (in case that city information exists),
+we now just put our C<$city_info>  as
+a hash into the stash (hash key is "our_data", hash value is
 C<$city_info>). Do not try to load the URL right now! To get the whole thing
 working, we first have to create a template file.
 
 So switch to the /hello/templates folder and create a new sub folder called
-"city" (the name of our controller).
+"cities" (the name of our controller, but all lowercase).
 
 Now create a template file called
 
-    info.html.ep
+    show.html.ep
 
-Full path is /hello/templates/city/info.html.ep
+Full path is /hello/templates/cities/show.html.ep
 
-"info" is the name of our action, "html" is the desired format, and "ep" is the
+"show" is the name of our action, "html" is the desired format, and "ep" is the
 templating language, in this case embedded perl (mojolious default templating
 language).
 
@@ -436,7 +438,7 @@ The template file should look like this:
 
 Thats it! Now reload or enter 
 
-    http://localhost:3000/city/new_york.html
+    http://localhost:3000/cities/new_york.html
 
 You should see: "New York is famous for its Statue of Liberty. (Called from our
 HTML template!)"
@@ -449,18 +451,16 @@ hash key. Now we can access this data from our templates via
 We put this variable between C<E<lt>%=  %E<gt>> tags to tell Mojolicious to
 print this perl var to the screen!
 
-But Mojolicous is smart. Enter:
+But Mojolicous is smart. We now add .txt instead of .html to the end!
 
-    http://localhost:3000/city/new_york.txt
+    http://localhost:3000/cities/new_york.txt
 
-now we add .txt instead of .html to the end!
-
-Reloading the page results in a 404 error. This is because we have only created
+Loading the page results in a 404 error. This is because we have only created
 a template for the "html" format, but not for the "text" format!
 
 Create a template for "txt" format, full path is
 
-    /hello/templates/city/info.txt.ep
+    /hello/templates/cities/show.txt.ep
 
 with similar content:
 
@@ -469,16 +469,16 @@ with similar content:
 
 Enter
 
-    http://localhost:3000/city/new_york.txt
+    http://localhost:3000/cities/new_york.txt
 
-again and the displayed message should like this:
+again and the displayed message should look like this:
 
     New York is famous for its Statue of Liberty.
     (Called from our TXT template!)
 
 You can enter a URL with a specific file extension (like txt or html) and the
 format is automatically detected! Even more important, the template name is
-automatically detected as well, based on the names of the controller and the
+automatically detected as well, based on the names of the controller, the
 action and the format! If you add the html extension, an html template is
 deliverd (if it exitst), and if you add the txt extension, than the txt template
 is delivered, if it exists, and this also works with all kind of file
@@ -486,6 +486,43 @@ extensions, like xml, jpeg and so on!
 
 Mojolicious is smart: depending on what extension you request, it renders the
 correct template file!
+
+
+Finally, let's add another route:
+
+    $r->route('/cities')->to('cities#index');
+
+as well as a new "Cities" controller method called "index"
+
+    sub index {
+        my $self = shift;
+
+        $self->stash(cities => \%cities );
+    }
+
+and another template:
+
+    /hello/templates/cities/index.html.ep
+
+with the content:
+
+    List of all city IDs (names)<br />
+    % foreach my $key (keys %$cities) {
+        <%= link_to "/cities/$key" %><br />
+    % }
+
+
+Now enter
+
+    http://localhost:3000/cities
+
+or
+
+    http://localhost:3000/cities.html
+
+and you should see a list of all cities with links to detailed information
+on the city.
+
 
 =head2 Routes and request methods (via)
 
@@ -495,20 +532,20 @@ a tight focus on routes.
 As we not only want to display information, but also create some, we create
 another route:
 
-    $r->route('/city/create')->to('city#create_form');
+    $r->route('/cities/new')->to('cities#create_form');
 
 This route has to appear before
 
-    $r->route('/city/:name/')->to('city#info');
+    $r->route('/cities/:id/')->to('cities#show');
 
 otherwise it would never match. The URL
 
-    http://localhost:3000/city/create/
+    http://localhost:3000/cities/new/
 
 would (if done in wrong order) look for a city with the name "create", which is
 not what we want! So the order of routes is extremly important.
 
-Now lets define a "create_form" method in our "City" Controller:
+Now lets define a "create_form" method in our "Cities" controller:
 
     sub create_form {
         my $self = shift;
@@ -516,7 +553,7 @@ Now lets define a "create_form" method in our "City" Controller:
 
 and a template file, full path is:
 
-    /hello/templates/city/create_form.html.ep
+    /hello/templates/cities/create_form.html.ep
 
 Put
 
@@ -526,17 +563,17 @@ in this file.
 
 Enter
 
-    http://localhost:3000/city/create/
+    http://localhost:3000/cities/new
 
 in your browser and "Create a new city:" should appear on your screen.
 
 Actually, the create_form method does nothing! So the question is: does all this
-still works if we remove the "create_form" method completely from our "City"
+still works if we remove the "create_form" method completely from our "Cities"
 controller? Let's do that. Remove the "create_form" method!
 
 Enter
 
-    http://localhost:3000/city/create/
+    http://localhost:3000/cities/new
 
 in your browser and an exception is thrown! Oh no.
 
@@ -552,7 +589,7 @@ again.
 
 Now
 
-    http://localhost:3000/city/create/
+    http://localhost:3000/cities/new
 
 and "Create a new city:" should appear on your screen again.
 
@@ -562,73 +599,90 @@ is only required if you want to change something!
 Our goal is to display a form that allows us to enter the name of a new city as
 well as additional information on the city.
 
-The data of the new city than should be send back to the same path, i.e.
+The data of the new city than should be send back to the path
 
-    http://localhost:3000/city/create/
+    http://localhost:3000/cities
 
 and saved to our database (in our case, actually to our hash, see chapter
 before)!
 
-So how is it possible to use the same URL for just showing a form and for
-modifying data at the same time?
+However, there is a problem: the path
+
+    http://localhost:3000/cities
+
+is already used to show a list of all cities (dispatched to the "index" method
+in our Cities controller)!
+
+So how is it possible to use the same URL for just showing a list of cities
+and for adding a new city at the same time?
 
 Answer: by implementing different behaviour based on the request method!
 
 If you enter
 
-    http://localhost:3000/city/create
+    http://localhost:3000/cities
 
 a so called "get request" is processed. In this case, we just want to display
-a form. Get requests are useful if you do NOT want to change the state of your
-data (RESTful behaviour).
+a list of cities. Get requests are useful if you do NOT want to change the
+state of your data (RESTful behaviour).
 
 So let's modifiy the route:
 
-    $r->route('/city/create')->via('get')->to('city#create_form');
+    $r->route('/cities')->via('get')->to('cities#index');
 
-The route will only match if http://localhost:3000/city/create is requested via
+The route will only match if http://localhost:3000/cities is requested via
 GET, e.g. by just typing in your browser:
 
-    http://localhost:3000/city/create
+    http://localhost:3000/cities
 
-The route will not match, if http://localhost:3000/city/create is requested via
-POST (which will be the case when we submit a form)
+The route will not match, if http://localhost:3000/cities is requested via
+POST (which will be the case when we submit our form data).
 
 Try it out, everything should still work.
 
 Now let's change the "create_form" template a bit. We want to add two input
 fields and a submit button, and in order to do this, we use the Mojolicious tag
-helper. The create_form template should now look like this:
+helper. The create_form template located at
+
+    /hello/templates/cities/create_form.html.ep
+
+should now look like this:
 
     Create a new city:
-    <%= form_for '/city/create' => (method => 'post') => begin %>
+    <%= form_for '/cities' => (method => 'post') => begin %>
         Name: <%= input 'name' %>
         Info: <%= input 'info' %>
         <%= submit_button 'Submit' %>
     <% end %>
 
 "form_for" creates a HTML form tag, submitted data is send to
-'http://localhost:3000/city/create', and the information is send via "POST"
-method (method => 'post').
+'http://localhost:3000/cities', and the information is send via the "POST"
+method.
 
-Enter http://localhost:3000/city/create and you should see two input fields and
-a submit button!
+Enter
 
-Press the submit button and you will see "City not found".
+    http://localhost:3000/cities/new
 
-This is because so far we do not have a route that matches our post request
-correctly. Instead, the info method is looking for a city called "create", which
-can not be found.
+and you should see two input fields and a submit button!
 
-So let's create a third route:
+Press the submit button and you will see a 404 not found error, even though the URL
 
-    $r->route('/city/create')->via('post')->to('city#create');
+    http://localhost:3000/cities
 
-From now on, all post requests are dispatched to controller city and method
-create.
+is requested by your browser.
 
-Now, we finally need a create method in the city controller, otherwise, we would
-have a route, but still get a 404 not found error:
+This is because so far we do not have a route that matches our POST request
+for http://localhost:3000/cities correctly (just for get requests).
+
+So let's create a fourth route:
+
+    $r->route('/cities')->via('post')->to('cities#create');
+
+From now on, all post requests are dispatched to controller "Cities" and method
+"create".
+
+Now, we finally need a "create" method in the "Cities" controller, otherwise
+we would have a route, but still get a 404 not found error:
 
     sub create {
         my $self = shift;
@@ -638,50 +692,49 @@ have a route, but still get a 404 not found error:
 
         $cities{$new_city_name} = $new_city_info;
 
-        $self->redirect_to('/city/'.$self->param('name'));
+        $self->redirect_to('/cities/'.$self->param('name'));
 
     }
 
 Enter
 
-    http://localhost:3000/city/create
+    http://localhost:3000/cities/new
 
-and
+and enter
 
-    in the name field: berlin
+    "berlin" (in the name field),
 
-    in the info field: Berlin is famous for its Brandenburg Gate 
+    "Berlin is famous for its Brandenburg Gate" (in the info field),
 
-and press the Submit button!
-
-In the create method, we use the submitted "name" (berlin) as the hash key, and
-the submitted info ("Berlin is famous for its Brandenburg Gate") as the hash
-value for the %cities hash. That way, new data is added.
+and press the "Submit" button!
 
 You should then be redirected to
 
-    http://localhost:3000/city/berlin
+    http://localhost:3000/cities/berlin
 
 and "Berlin is famous for its Brandenburg Gate" should appear on your screen!
 
-So, first of all, info on berlin has been saved to our %cities hash, and
-a request for
+In the create method, we use the submitted value from the first form field "name"
+as the hash key ("berlin"), and the value from the second form field
+"info" ("Berlin is famous for its Brandenburg Gate") as the hash
+value for the %cities hash. That way, new data is added. Finally, a user is
+redirected to http://localhost:3000/cities/berlin after the data has been saved.
 
-    http://localhost:3000/city/berlin
-
-prints this info to our screen!
+So, first of all, information on berlin has been saved to our %cities hash, the
+user is than redirected and a second request prints this information to our screen!
 
 The value "berlin" has been saved into the cities hash successfully. However, it
-will only be there as long as your server is running. If you restart your
+will only be there as long as your server is running and as long as files are not
+reloaded. If you restart your
 server, the cities hash will be set to it's initial state (containing just paris
-and new_york)! If you modify the "City" controller and the mojolicious daemon
+and new_york)! If you modify the "Cities" controller and the mojolicious daemon
 is started with the --reload option, the data is lost as well.
 Use a real database to save data permanently.
 
-
-The via method allows to dispatch requests based on the request method. Get and
-Post are most common. Use get, if you just want to retrieve data, use Post if
-you want to modifiy data on the server (in your database).
+The via method allows to dispatch requests based on the request method. "GET" and
+"POST" are most common and supported by virtually all browsers. Use GET, if you
+just want to retrieve data (without changing it on the server side), use POST if
+you want to add data on the server (to your database).
 
 =head2 Routes and names
 
@@ -689,19 +742,24 @@ Each route can be assigned a name via the "name" method.
 
 Our route file contains the following routes:
 
-    $r->route('/city/create')->via('get')->to('city#create_form');
-    $r->route('/city/create')->via('post')->to('city#create');
-    $r->route('/city/:name/')->to('city#info');
+    $r->route('/cities')->via('get')->to('cities#index');
+    $r->route('/cities')->via('post')->to('cities#create');
+    $r->route('/cities/new')->to('cities#create_form');
+    $r->route('/cities/:id/')->to('cities#show');
     
 Now, we give every route a name:
 
-    $r->route('/city/create')->name('city_create_form')
-      ->via('get')->to('city#create_form');
-    $r->route('/city/create')->name('city_create')
-      ->via('post')->to('city#create');
-    $r->route('/city/:name/')->name('city_info')
-      ->name('info')->to('city#info');
+    $r->route('/cities')->name('cities_index')
+      ->via('get')->to('cities#index');
 
+    $r->route('/cities')->name('cities_create')
+      ->via('post')->to('cities#create');
+
+    $r->route('/cities/new')->name('cities_create_form')
+      ->to('cities#create_form');
+
+    $r->route('/cities/:id/')->name('cities_show')
+      ->to('cities#show');
 
 One of the main advantages of routes is that they are easily reversible, so with
 the help of a route, placeholders can be turned back into a path at any time.
@@ -709,24 +767,24 @@ the help of a route, placeholders can be turned back into a path at any time.
 Let's look at our create_form template:
 
     Create a new city:
-    <%= form_for '/city/create' => (method => 'post') => begin %>
+    <%= form_for '/cities' => (method => 'post') => begin %>
         Name: <%= input 'name' %>
         Info: <%= input 'info' %>
         <%= submit_button 'Submit' %>
     <% end %>
 
-Now that we have a name for our route (that matches the path "/city/create"), we
-include it in the form_for helper (replacing the path /city/create ) and our
+Now that we have a name for our route (that matches the path "/cities"), we
+include it in the form_for helper (replacing the path /cities/create ) and our
 template file looks like this:
 
     Create a new city:
-    <%= form_for 'city_create' => (method => 'post') => begin %>
+    <%= form_for 'cities_create' => (method => 'post') => begin %>
         Name: <%= input 'name' %>
         Info: <%= input 'info' %>
         <%= submit_button 'Submit' %>
     <% end %>
 
-Also look at the "create" method in the "City" controller:
+Also look at the "create" method in the "Cities" controller:
 
     sub create {
         my $self = shift;
@@ -736,39 +794,59 @@ Also look at the "create" method in the "City" controller:
 
         $cities{$new_city_name} = $new_city_info;
 
-        $self->redirect_to('/city/'.$self->param('name'));
+        $self->redirect_to('/cities/'.$self->param('name'));
 
     }
 
-The redirect_to method makes sure that we are redirected to "/city/new_town"
+The redirect_to method makes sure that we are redirected to "/cities/new_town"
 after the data has been saved.
 
 Lets modify the method a bit:
 
-    $self->redirect_to('city_info', name => $self->param('name') );
+    $self->redirect_to('cities_show', id => $self->param('name') );
 
 So instead of passing a path, we now pass the name of the route along with
-a value for the :name placeholder (that is part of that route).
+a value for the :id placeholder (that is part of that route).
 
-Still everything works fine!
+Finally, lets look at the index.html.ep template:
+
+    List of all city IDs (names)<br />
+    % foreach my $key (keys %$cities) {
+        <%= link_to "/cities/$key" %><br />
+    % }
+
+Just replace the part after the link_to helper:
+
+    List of all city IDs (names)<br />
+    % foreach my $key (keys %$cities) {
+        <%= link_to "cities_show" => { id => $key } => begin %>$key<% end %><br />
+    % }
+
+Still everything works fine! Try it!
 
 Suddenly, you decide that you no longer want your data to be located under the
-"/city" path, but under "/towns" !
+"/cities" path, but under "/towns" !
 
 Now, change all the routes:
 
-    $r->route('/towns/create')->name('city_create_form')
-      ->via('get')->to('city#create_form');
-    $r->route('/towns/create')->name('city_create')
-      ->via('post')->to('city#create');
-    $r->route('/towns/:name/')->name('city_info')->to('city#info');
+    $r->route('/towns')->name('cities_index')
+      ->via('get')->to('cities#index');
+
+    $r->route('/towns')->name('cities_create')
+      ->via('post')->to('cities#create');
+
+    $r->route('/towns/new')->name('cities_create_form')
+      ->to('cities#create_form');
+
+    $r->route('/towns/:id/')->name('cities_show')
+      ->to('cities#show');
 
 and check out if everything still works fine, e.g. enter
 
-    http://localhost:3000/towns/create
+    http://localhost:3000/towns/new
 
-and save some data, e.g. name: hamburg info: Hamburg is famous for its harbour
-promenade! Press "Submit" and watch at the output and the paths...
+and save some data, e.g. name: "hamburg", info: "Hamburg is famous for its harbour
+promenade!" Press "Submit" and watch at the output and the paths...
 
 Everything still works fine! You should get redirected to
 
@@ -779,7 +857,7 @@ http://localhost:3000/towns.
 
 Without changing the create_form template, data is send to the correct path.
 
-Without changing the "create" method in our "City" controller, we are still
+Without changing the "create" method in our "Cities" controller, we are still
 redirected to the correct path (/towns/new_city).
 
 So avoiding absolute paths, and giving your routes names, makes a lot of sense!
@@ -792,7 +870,7 @@ future.
 
 E.g.  if you start to give names to routes, "create_form" could be too general
 as there might be lots of forms in the future that allow to create something, so
-city_form_create might be more appropriate!
+cities_create_form might be more appropriate!
 
 Also keep in mind: routes don't have anything to do with controllers per se. For
 example, one route can have multiple controllers (when using :controller as
