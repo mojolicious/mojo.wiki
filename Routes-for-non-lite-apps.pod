@@ -508,9 +508,11 @@ with the content:
 
     List of all city IDs (names)<br />
     % foreach my $key (keys %$cities) {
-        <%= link_to "/cities/$key" %><br />
+        %= link_to "cities_show" => { id => $key } => begin
+          %= $key
+        % end
+        <br />
     % }
-
 
 Now enter
 
