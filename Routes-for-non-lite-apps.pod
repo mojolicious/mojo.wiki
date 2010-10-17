@@ -479,9 +479,9 @@ again and the displayed message should look like this:
 You can enter a URL with a specific file extension (like txt or html) and the
 format is automatically detected! Even more important, the template name is
 automatically detected as well, based on the names of the controller, the
-action and the format! If you add the html extension, an html template is
-deliverd (if it exitst), and if you add the txt extension, than the txt template
-is delivered, if it exists, and this also works with all kind of file
+action and the format! If you add the "html" extension, an html template is
+delivered (if it exists), and if you add the "txt" extension, than the text
+template is delivered, if it exists, and this also works with all kind of file
 extensions, like xml, jpeg and so on!
 
 Mojolicious is smart: depending on what extension you request, it renders the
