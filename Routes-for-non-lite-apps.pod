@@ -508,10 +508,7 @@ with the content:
 
     List of all city IDs (names)<br />
     % foreach my $key (keys %$cities) {
-        %= link_to "cities_show" => { id => $key } => begin
-          %= $key
-        % end
-        <br />
+      <%= link_to "/cities/$key" %><br />
     % }
 
 Now enter
@@ -821,7 +818,10 @@ Just replace the part after the link_to helper:
 
     List of all city IDs (names)<br />
     % foreach my $key (keys %$cities) {
-        <%= link_to "cities_show" => { id => $key } => begin %>$key<% end %><br />
+        %= link_to "cities_show" => { id => $key } => begin
+          %= $key
+        % end
+        <br />
     % }
 
 Still everything works fine! Try it!
