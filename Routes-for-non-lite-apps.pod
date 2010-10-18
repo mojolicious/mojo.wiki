@@ -883,3 +883,246 @@ cities_create_form might be more appropriate!
 Also keep in mind: routes don't have anything to do with controllers per se. For
 example, one route can have multiple controllers (when using :controller as
 a placeholder).
+
+
+=head2 ResourcefulRoutes Plugin
+
+WARNING: the ResourcefulRoutes plugin is experimental, the API might
+change in the future. Looking at the ResourcefulRoutes plugin source code
+can give you a deeper understanding of how plugins and helpers work in
+Mojolicious and it also provides you with a suggestion how to create a bunch
+of RESTful routes with a single command.
+
+In many cases, you have to create the same route structures again and again.
+Refering to the "cities" example above, you need routes
+- to list all cities,
+- to display information on a single city,
+- to display a form that allows you to create new cities
+- and another form to edit existing cities and finally, routes to
+- create,
+- update and
+- delete cities. This is a total of 7 routes.
+
+Now lets say you also want to create a database of users. That would require
+the creation of even more routes, which would be very similar to the "cities"
+routes created earlier.
+
+So to simplify the annoying task of route creation, we use the
+ResourcefulRoutes plugin.
+
+The ResourcefulRoutes plugin allows you to create a bunch of routes by just
+passing the name of a resource.
+
+Staying with our example, the resource would be called "cities".
+
+So first of all, install the ResourcefulRoutes plugin
+[[http://github.com/forwardever/mojolicious-plugin-resourceful_routes]].
+
+Using cpanminus, it's just:
+
+    cpanm http://github.com/forwardever/mojolicious-plugin-resourceful_routes/tarball/master
+
+As it's just a single file, you could even just copy the ResourcefulRoutes.pm file
+into the Mojolicious Plugin folder (not recommended).
+
+After that, remove all the routes from
+
+    /hello/lib/hello.pm
+
+and as a replacement, just add these 2 lines to the "startup" method:
+
+    $self->plugin('resourceful_routes');
+    $self->resources('cities');
+
+Our file should look like this now:
+
+    package hello;
+    
+    use strict;
+    use warnings;
+    
+    use base 'Mojolicious';
+    
+    # This method will run once at server start
+    sub startup {
+        my $self = shift;
+    
+        $self->plugin('resourceful_routes');
+        $self->resources('cities');
+    
+    }
+    
+    1;
+
+Now checkout if everything still works a expected, e.g. enter
+
+    http://localhost:3000/cities
+
+to get a list of cities, or enter
+
+    http://localhost:3000/cities/new
+
+to create a new city.
+
+Everything still works fine! Our plugin has created a bunch of routes using
+certain naming conventions. The following routes are generated
+by $self->resources('cities'); :
+
+        # GET /cities/new - form to create a city
+        $r->route('/cities/new')->via('get')
+          ->to(controller => 'cities', action => 'create_form')
+          ->name('cities_create_form');
+
+        # GET /cities/123 - show city with id 123
+        $r->route('/cities/:id')->via('get')
+          ->to(controller => 'cities', action => 'show')->name('cities_show');
+
+        # GET /cities/123/edit - form to update a city
+        $r->route('/cities/:id/edit')->via('get')
+          ->to(controller => 'cities', action => 'update_form')
+          ->name('cities_update_form');
+
+        # GET /cities - list of all cities
+        $r->route('/cities')->via('get')
+          ->to(controller => 'cities', action => 'index')
+          ->name('cities_index');
+
+        # POST /cities - create new city
+        $r->route('/cities')->via('post')
+          ->to(controller => 'cities', action => 'create')
+          ->name('cities_create');
+
+        # PUT /cities/123 - update a city
+        $r->route('/cities/:id')->via('put')
+          ->to(controller => 'cities', action => 'update')
+          ->name('cities_update');
+
+        # DELETE /cities/123 - delete a city
+        $r->route('/cities/:id')->via('delete')
+          ->to(controller => 'cities', action => 'delete')
+          ->name('cities_delete');
+
+As you can see, several assumptions are made.
+
+All requests, e.g.
+
+    http://localhost:3000/cities or
+
+    http://localhost:3000/cities/paris
+
+are dispatched to a controller called "Cities".
+
+Furthermore, each request is dispatched to a certain method in the
+"Cities" controller. For example, 
+
+    http://localhost:3000/cities/paris
+
+is dispatched to the Cities controller's "show" method. As a result,
+the content is finally displayed in the template with the name:
+show.html.ep
+
+In order to make things work, you have to create a temlate following the
+naming convention so that the route works correctly (and in addition to that,
+a show "method" in the "Cities" controller if you want to change data before
+it is passed to the template). All this has already be done in previous
+examples.
+
+
+Here is an overview:
+
+    HTTP     URL (not including      Contoller   Method          Route Name
+    request  http://localhost:3000)
+    method          
+
+    GET      /cities/new             cities      create_form     cities_create_form
+    GET      /cities/paris           cities      show            cities_show
+    GET      /cities/paris/edit      cities      update_form     cities_update_form
+    GET      /cities                 cities      index           cities_index
+    POST     /cities                 cities      create          cities_create
+    PUT      /cities                 cities      update          cities_update
+    DELETE   /cities                 cities      delete          cities_delete
+
+
+Now, you don't have to make the same decisions again and again when it comes
+to defining routes. With a simple command like $self->resources('cities'); you
+can create a bunch of routes, making the creation of routes fun.
+All routes are RESTful, by the way, meaning that e.g.
+updates or done via PUT requests only, while the creation of new requests is
+done via POST.
+
+As you can see above, the "/cities" path behaves differently depending on the
+http request method. E.g., if you request "/cities" via GET, the "index" method
+is called (which usually will show you a list of all cities). If you request
+"/cities" via POST, the create method is called, which is responsible to create
+a new city (the missing data like the name of the missing city has to be submitted
+by a http request parameter, which has to be included in the html form).
+
+There are also two request methods (PUT and DELETE) which are not supported by the
+old HTML standard. In order to make these methods work, a workaround is necessary!
+You have to include a "_method" parameter in the HTML form. As a result, data is
+actually send via POST, but internally transformed to PUT and DELETE requests by
+the ResourcefulRoutes plugin.
+
+To make things a bit clearer, we now finalize our "hello" application.
+
+The routes are already working, so let's create a template to display a form
+that allows us to edit the data of a city, which should be located at
+
+    /hello/templates/cities/update_form.html.ep
+
+Now let's add some code to the template:
+
+    Update city:
+    <%= form_for 'cities_update' => (method => 'post') => begin %>
+        Name: <%= input 'name', value => stash->{id} %>
+        Info: <%= input 'info' %>
+        <%= hidden_field _method => 'put' %>
+        <%= submit_button 'Submit' %>
+    <% end %>
+
+As you can see, we still submit data via POST (instead of PUT), however,
+there is a hidden form parameter that allows our plugin to transform the POST
+request to a PUT request before the data is finally dispatched by Mojolicious!
+
+In order to remain "RESTful", updates have to be done via PUT.
+
+Now enter
+
+    http://localhost:3000/cities/paris/edit
+
+and you should see "Update city:", two input forms and a submit button!
+
+Before pressing the submit button, we have to create an "update" method in our
+"Cities" controller, so that our app knows what to do!
+
+    sub update {
+        my $self = shift;
+
+        my $new_city_name = $self->param('name');
+        my $new_city_info = $self->param('info');
+
+        if ( $cities{$new_city_name} ){
+            $cities{$new_city_name} = $new_city_info;
+    
+            $self->redirect_to('cities_show', id => $self->param('name') );
+        }
+        else {
+            $self->render_text('city not found');
+        }
+    }
+
+So in case that our city already exists in our city hash, we just update the
+value, otherwise, a "city not found" message should be displayed!
+
+Now enter
+
+    http://localhost:3000/cities/paris/edit
+
+and put some stuff in the second form field (info), e.g. "Paris is cool!").
+
+Press the submit button, and you should be redirected to
+
+    http://localhost:3000/cities/paris
+
+and see "Paris is cool! (Called from our HTML template!)" on your screen.
+The content has been updated.
