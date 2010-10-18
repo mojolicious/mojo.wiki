@@ -895,13 +895,20 @@ of RESTful routes with a single command.
 
 In many cases, you have to create the same route structures again and again.
 Refering to the "cities" example above, you need routes
-- to list all cities,
-- to display information on a single city,
-- to display a form that allows you to create new cities
-- and another form to edit existing cities and finally, routes to
-- create,
-- update and
-- delete cities. This is a total of 7 routes.
+
+    - to list all cities,
+    
+    - to display information on a single city,
+    
+    - to display a form that allows you to create new cities
+    
+    - and another form to edit existing cities and finally, routes to
+    
+    - create,
+    
+    - update and
+    ^
+    - delete cities. This is a total of 7 routes.
 
 Now lets say you also want to create a database of users. That would require
 the creation of even more routes, which would be very similar to the "cities"
@@ -1126,3 +1133,4 @@ Press the submit button, and you should be redirected to
 
 and see "Paris is cool! (Called from our HTML template!)" on your screen.
 The content has been updated.
+
