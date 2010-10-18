@@ -1072,18 +1072,29 @@ the ResourcefulRoutes plugin.
 
 To make things a bit clearer, we now finalize our "hello" application.
 
-The routes are already working, so let's create a template to display a form
-that allows us to edit the data of a city, which should be located at
+The routes are already working, so let's create an "update_form" method in our
+"Cities" controller to read the existing data from our database (actually from
+our cities hash) and save that data in the stash to make it accessable from our
+template:
+
+    sub update_form {
+        my $self = shift;
+        my $city_info = $cities{ $self->stash('id') };
+        $self->stash(info => $city_info);
+    }
+
+Now we still need a template to display a form that allows us to edit the data
+of a city. The template should be located at
 
     /hello/templates/cities/update_form.html.ep
 
-Now let's add some code to the template:
+and contain:
 
     Update city:
     <%= form_for 'cities_update' => (method => 'post') => begin %>
-        Name: <%= input 'name', value => stash->{id} %>
-        Info: <%= input 'info' %>
-        <%= hidden_field _method => 'put' %>
+        Name: <%= input 'name', value => $id %>
+        Info: <%= input 'info', value => $info %>
+        <%= hidden_field '_method' => 'put' %>
         <%= submit_button 'Submit' %>
     <% end %>
 
@@ -1097,10 +1108,11 @@ Now enter
 
     http://localhost:3000/cities/paris/edit
 
-and you should see "Update city:", two input forms and a submit button!
+and you should see "Update city:", two input forms with the existing data
+on Paris and a submit button.
 
-Before pressing the submit button, we have to create an "update" method in our
-"Cities" controller, so that our app knows what to do!
+Before hitting the submit button, we also have to create an "update" method in
+our "Cities" controller, so that our app knows what to do!
 
     sub update {
         my $self = shift;
