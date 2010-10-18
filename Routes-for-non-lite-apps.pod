@@ -508,9 +508,7 @@ with the content:
 
     List of all city IDs (names)<br />
     % foreach my $key (keys %$cities) {
-      %= link_to "/cities/$key" => begin
-        %= $key
-      % end
+      %= link_to $key => "/cities/$key"
       <br />
     % }
 
@@ -814,9 +812,7 @@ Finally, lets look at the index.html.ep template:
 
     List of all city IDs (names)<br />
     % foreach my $key (keys %$cities) {
-      %= link_to "/cities/$key" => begin
-        %= $key
-      % end
+      %= link_to $key => "/cities/$key"
       <br />
     % }
 
@@ -824,9 +820,7 @@ Just replace the part after the link_to helper:
 
     List of all city IDs (names)<br />
     % foreach my $key (keys %$cities) {
-        %= link_to "cities_show" => { id => $key } => begin
-          %= $key
-        % end
+        %= link_to $key => "cities_show", { id => $key }
         <br />
     % }
 
