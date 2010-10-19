@@ -23,9 +23,9 @@ tests directly against your application. This works well with the
 standard Test::More suite used in most perl distributions:
 
     use Test::More tests=>3;
-    use Mojo::Test;
+    use Test::Mojo;
     
-    my $t=Mojo::Test->new(app => 'MyApp');
+    my $t=Test::Mojo->new(app => 'MyApp');
     
     $t->get_ok('/')
       ->status_is(200)
@@ -42,11 +42,28 @@ the methods you can use to test your application.
 Since a L<Mojolicious::Lite> application is a script rather than a package, we
 need to do a little extra work to load it in our t/ files:
 
+   use Test::More;
+   use Test::Mojo;
+
    use FindBin;
    $ENV{MOJO_HOME} = "$FindBin::Bin/../";
    require "$ENV{MOJO_HOME}/myapp.pl";
 
    my $t = Test::Mojo->new;
+   $t->get_ok('/myaction');
+   done_testing;
+
+=head2 Test config.
+
+When doing integration tests for your app, it can be useful to override parts of the config.
+For instance, you might want your tests to use a testing database.
+
+You can easily do this by setting the app mode to testing.
+
+    $ENV{MOJO_MODE} = "testing";
+
+Then simply provide a config with the mode name. For instance, if your config file is
+myapp.json, you provide a myapp.testing.json.
 
 =head1 Testing the Parts
 
@@ -73,7 +90,7 @@ testing your forms. You can even do things like ':checked[value="foo"]'.
 Mojo also includes support for selector groups and ':first-child' and 
 even ':nth-child'.
 
-Mojo::Test has some testing methods which let you leverage L<Mojo::DOM>
+Test::Mojo has some testing methods which let you leverage L<Mojo::DOM>
 in your unit tests, including C<< $t->element_exists >>, C<< $t->text_is >>  
 and C<< $t->text_like >>,
 
@@ -165,7 +182,7 @@ a L<Mojo::Client>:
     my $client = Mojo::Client->new->app($app);
 
 Since a web socket doesn't really follow a request-response model, we can't use
-L<Mojo::Test>. Here's a simple example of how to test an interaction:
+L<Test::Mojo>. Here's a simple example of how to test an interaction:
 
     my $req_number = 0;
     $client->websocket(
@@ -223,7 +240,7 @@ directly in your test files.
 
 =head1 SEE ALSO
 
-L<Mojo::Test>, L<Test::More>, examples under C<t/> in the L<Mojolicious>
+L<Test::Mojo>, L<Test::More>, examples under C<t/> in the L<Mojolicious>
 distribution.
 
 =cut
