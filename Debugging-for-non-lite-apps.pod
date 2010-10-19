@@ -9,9 +9,13 @@ Several folders will be created, including
     /test/log
     /test/lib/test # where the controllers are located
 
+Switch to the app folder
+
+    cd test
+
 You can now start the server
 
-    perl test/script/test daemon --reload
+    perl script/test daemon --reload
     Server available at http://*:3000
 
 Enter
