@@ -113,7 +113,7 @@ Also, if you are writing a RESTful web service, remember to test your
 status codes and the different verbs (GET, PUT etc.) as well.
 
     $t->delete_ok('/foo/bar')
-        ->status_is(200);
+      ->status_is(200);
 
 =head2 Testing your Model
 
