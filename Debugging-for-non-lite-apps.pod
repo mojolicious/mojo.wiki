@@ -58,6 +58,35 @@ does not exist and that a template
 
 could also not be found.
 
+=head2  Debugging Routes
+
+When writing your Mojolicious App, you sometimes request a URL that should
+provide content, but instead deliveres a 404 not found error.
+
+In case that there is no debug message in the log file (e.g. missing template),
+it's most likely that none of the routes actually matched.
+
+To get a list of routes, just switch to your app folder,
+
+    cd test
+
+and enter
+
+    perl script/test routes
+
+The output might look like this:
+
+    /:controller/:action/:id   (?-xism:^(?:/([^\/\.]+)?)?(?:/([^\/\.]+)?)?(?:/([^\/\.]+)?)?)
+
+Having installed more routes, output might look like this:
+
+    /admin/users/new        (?-xism:^/admin/users/new)
+    /admin/users/:id        (?-xism:^/admin/users/([^\/\.]+))
+    /admin/users/:id/edit   (?-xism:^/admin/users/([^\/\.]+)/edit)
+    /admin/users            (?-xism:^/admin/users)
+    /admin/users            (?-xism:^/admin/users)
+    /admin/users/:id        (?-xism:^/admin/users/([^\/\.]+))
+    /admin/users/:id        (?-xism:^/admin/users/([^\/\.]+))
 
 =head2 Get log output displayed in your console
 
