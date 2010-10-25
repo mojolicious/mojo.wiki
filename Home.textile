@@ -13,7 +13,7 @@ h3. Routing
 
 h3. Templating
 * [[Working with the templating system]]
-* [[Recipies for templates]]
+* [[Recipes for templates]]
 
 h3. Debugging
 * [[Debugging for non lite apps]]
