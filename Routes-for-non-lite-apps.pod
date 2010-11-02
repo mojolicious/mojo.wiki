@@ -917,7 +917,7 @@ passing the name of a resource.
 Staying with our example, the resource would be called "cities".
 
 So first of all, install the ResourcefulRoutes plugin
-[[http://github.com/forwardever/mojolicious-plugin-resourceful_routes]].
+[[http://github.com/forwardever/mojox-scaffold]].
 
 Using cpanminus, it's just:
 
