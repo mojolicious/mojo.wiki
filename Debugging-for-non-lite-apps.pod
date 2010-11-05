@@ -114,26 +114,7 @@ If you start the Mojolicious server with the reload option
 files are usually updated if you make any changes (e.g. in template or
 controller files).
 
-However, because of certain Perl limitations, there might be problems if you
-accidentially create a syntax error in one of the the controller files.
-
-For example, let's modifiy the controller file located at
-
-    /test/lib/test/Example.pm
-
-by just removing the C<my> ahead of $self. Than enter
-
-    http://localhost:3000/
-
-and an exception is thrown:
-
-    Global symbol $self requires explicit package name
-
-Now hit reload and a misleading error message is displayed on your screen:
-"Helper welcome not found"!
-
-Now, just add the C<my> again and hit reload again. There is still an exception
-thrown, with the misleading output.
+However, because of certain Perl limitations, there might be problems Mojolicious can't recover from.
 
 Solution: Restart the development server manually, that means stop the server
 via CRTL+C, than
