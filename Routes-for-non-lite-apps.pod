@@ -532,7 +532,7 @@ a tight focus on routes.
 As we not only want to display information, but also create some, we create
 another route:
 
-    $r->route('/cities/new')->to('cities#create_form');
+    $r->route('/cities/new')->to('cities#new_form');
 
 This route has to appear before
 
@@ -545,15 +545,15 @@ otherwise it would never match. The URL
 would (if done in wrong order) look for a city with the name "create", which is
 not what we want! So the order of routes is extremly important.
 
-Now lets define a "create_form" method in our "Cities" controller:
+Now lets define a "new_form" method in our "Cities" controller:
 
-    sub create_form {
+    sub new_form {
         my $self = shift;
     }
 
 and a template file, full path is:
 
-    /hello/templates/cities/create_form.html.ep
+    /hello/templates/cities/new_form.html.ep
 
 Put
 
@@ -567,9 +567,9 @@ Enter
 
 in your browser and "Create a new city:" should appear on your screen.
 
-Actually, the create_form method does nothing! So the question is: does all this
-still works if we remove the "create_form" method completely from our "Cities"
-controller? Let's do that. Remove the "create_form" method!
+Actually, the new_form method does nothing! So the question is: does all this
+still works if we remove the "new_form" method completely from our "Cities"
+controller? Let's do that. Remove the "new_form" method!
 
 Enter
 
@@ -640,11 +640,11 @@ POST (which will be the case when we submit our form data).
 
 Try it out, everything should still work.
 
-Now let's change the "create_form" template a bit. We want to add two input
+Now let's change the "new_form" template a bit. We want to add two input
 fields and a submit button, and in order to do this, we use the Mojolicious tag
-helper. The create_form template located at
+helper. The new_form template located at
 
-    /hello/templates/cities/create_form.html.ep
+    /hello/templates/cities/new_form.html.ep
 
 should now look like this:
 
@@ -744,7 +744,7 @@ Our route file contains the following routes:
 
     $r->route('/cities')->via('get')->to('cities#index');
     $r->route('/cities')->via('post')->to('cities#create');
-    $r->route('/cities/new')->to('cities#create_form');
+    $r->route('/cities/new')->to('cities#new_form');
     $r->route('/cities/:id/')->to('cities#show');
     
 Now, we give every route a name:
@@ -755,8 +755,8 @@ Now, we give every route a name:
     $r->route('/cities')->name('cities_create')
       ->via('post')->to('cities#create');
 
-    $r->route('/cities/new')->name('cities_create_form')
-      ->to('cities#create_form');
+    $r->route('/cities/new')->name('cities_new_form')
+      ->to('cities#new_form');
 
     $r->route('/cities/:id/')->name('cities_show')
       ->to('cities#show');
@@ -764,7 +764,7 @@ Now, we give every route a name:
 One of the main advantages of routes is that they are easily reversible, so with
 the help of a route, placeholders can be turned back into a path at any time.
 
-Let's look at our create_form template:
+Let's look at our new_form template:
 
     Create a new city:
     <%= form_for '/cities' => (method => 'post') => begin %>
@@ -837,8 +837,8 @@ Now, change all the routes:
     $r->route('/towns')->name('cities_create')
       ->via('post')->to('cities#create');
 
-    $r->route('/towns/new')->name('cities_create_form')
-      ->to('cities#create_form');
+    $r->route('/towns/new')->name('cities_new_form')
+      ->to('cities#new_form');
 
     $r->route('/towns/:id/')->name('cities_show')
       ->to('cities#show');
@@ -857,7 +857,7 @@ Everything still works fine! You should get redirected to
 So by just changing the routes, the whole app is now available under
 http://localhost:3000/towns.
 
-Without changing the create_form template, data is send to the correct path.
+Without changing the new_form template, data is send to the correct path.
 
 Without changing the "create" method in our "Cities" controller, we are still
 redirected to the correct path (/towns/new_city).
@@ -870,9 +870,9 @@ So if you give names to routes, they have to be individual enough to not get in
 conflict with route names within the same application that might be added in the
 future.
 
-E.g.  if you start to give names to routes, "create_form" could be too general
+E.g.  if you start to give names to routes, "new_form" could be too general
 as there might be lots of forms in the future that allow to create something, so
-cities_create_form might be more appropriate!
+cities_new_form might be more appropriate!
 
 Also keep in mind: routes don't have anything to do with controllers per se. For
 example, one route can have multiple controllers (when using :controller as
@@ -971,8 +971,8 @@ by $self->resources('cities'); :
 
         # GET /cities/new - form to create a city
         $r->route('/cities/new')->via('get')
-          ->to(controller => 'cities', action => 'create_form')
-          ->name('cities_create_form');
+          ->to(controller => 'cities', action => 'new_form')
+          ->name('cities_new_form');
 
         # GET /cities/123 - show city with id 123
         $r->route('/cities/:id')->via('get')
@@ -980,8 +980,8 @@ by $self->resources('cities'); :
 
         # GET /cities/123/edit - form to update a city
         $r->route('/cities/:id/edit')->via('get')
-          ->to(controller => 'cities', action => 'update_form')
-          ->name('cities_update_form');
+          ->to(controller => 'cities', action => 'edit_form')
+          ->name('cities_edit_form');
 
         # GET /cities - list of all cities
         $r->route('/cities')->via('get')
@@ -1035,9 +1035,9 @@ Here is an overview:
     request  http://localhost:3000)
     method          
 
-    GET      /cities/new             cities      create_form     cities_create_form
+    GET      /cities/new             cities      new_form        cities_new_form
     GET      /cities/paris           cities      show            cities_show
-    GET      /cities/paris/edit      cities      update_form     cities_update_form
+    GET      /cities/paris/edit      cities      edit_form       cities_edit_form
     GET      /cities                 cities      index           cities_index
     POST     /cities                 cities      create          cities_create
     PUT      /cities                 cities      update          cities_update
@@ -1066,12 +1066,12 @@ the ResourcefulRoutes plugin.
 
 To make things a bit clearer, we now finalize our "hello" application.
 
-The routes are already working, so let's create an "update_form" method in our
+The routes are already working, so let's create an "edit_form" method in our
 "Cities" controller to read the existing data from our database (actually from
 our cities hash) and save that data in the stash to make it accessable from our
 template:
 
-    sub update_form {
+    sub edit_form {
         my $self = shift;
         my $city_info = $cities{ $self->stash('id') };
         $self->stash(info => $city_info);
@@ -1080,7 +1080,7 @@ template:
 Now we still need a template to display a form that allows us to edit the data
 of a city. The template should be located at
 
-    /hello/templates/cities/update_form.html.ep
+    /hello/templates/cities/edit_form.html.ep
 
 and contain:
 
