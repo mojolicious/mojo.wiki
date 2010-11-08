@@ -24,7 +24,7 @@ The Mojo parts are the box for the Mojolicious webframework. Mojo is a full feat
 
 =item * L<Mojo::Server::FastCGI> - Transparent FastCGI support
 
-=item * L<Mojo::Server::PSGII> - Transparent PSGI support
+=item * L<Mojo::Server::PSGI> - Transparent PSGI support
 
 =item * L<Mojo::Template> - Perlish Templates!
 
