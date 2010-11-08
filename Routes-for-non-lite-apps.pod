@@ -881,12 +881,6 @@ a placeholder).
 
 =head2 ResourcefulRoutes Plugin
 
-WARNING: the ResourcefulRoutes plugin is experimental, the API might
-change in the future. Looking at the ResourcefulRoutes plugin source code
-can give you a deeper understanding of how plugins and helpers work in
-Mojolicious and it also provides you with a suggestion how to create a bunch
-of RESTful routes with a single command.
-
 In many cases, you have to create the same route structures again and again.
 Refering to the "cities" example above, you need routes
 
@@ -894,22 +888,20 @@ Refering to the "cities" example above, you need routes
     
     - to display information on a single city,
     
-    - to display a form that allows you to create new cities
-    
-    - and another form to edit existing cities and finally, routes to
-    
+    - to display forms that allow you to create, update and delete cities and routes to
+   
     - create,
     
     - update and
-    ^
-    - delete cities. This is a total of 7 routes.
+
+    - delete cities. This is a total of 8 routes.
 
 Now lets say you also want to create a database of users. That would require
 the creation of even more routes, which would be very similar to the "cities"
 routes created earlier.
 
 So to simplify the annoying task of route creation, we use the
-ResourcefulRoutes plugin.
+ResourcefulRoutes plugin, which is part of MojoX-Scaffold.
 
 The ResourcefulRoutes plugin allows you to create a bunch of routes by just
 passing the name of a resource.
@@ -918,13 +910,6 @@ Staying with our example, the resource would be called "cities".
 
 So first of all, install the ResourcefulRoutes plugin
 [[http://github.com/forwardever/mojox-scaffold]].
-
-Using cpanminus, it's just:
-
-    cpanm http://github.com/forwardever/mojolicious-plugin-resourceful_routes/tarball/master
-
-As it's just a single file, you could even just copy the ResourcefulRoutes.pm file
-into the Mojolicious Plugin folder (not recommended).
 
 After that, remove all the routes from
 
@@ -955,7 +940,7 @@ Our file should look like this now:
     
     1;
 
-Now checkout if everything still works a expected, e.g. enter
+Now check if everything still works a expected, e.g. enter
 
     http://localhost:3000/cities
 
@@ -970,36 +955,44 @@ certain naming conventions. The following routes are generated
 by $self->resources('cities'); :
 
         # GET /cities/new - form to create a city
-        $r->route('/cities/new')->via('get')
+        $r->route('/cities/new')
+          ->via('get')
           ->to(controller => 'cities', action => 'new_form')
           ->name('cities_new_form');
 
         # GET /cities/123 - show city with id 123
-        $r->route('/cities/:id')->via('get')
-          ->to(controller => 'cities', action => 'show')->name('cities_show');
+        $r->route('/cities/:id')
+          ->via('get')
+          ->to(controller => 'cities', action => 'show')
+          ->name('cities_show');
 
         # GET /cities/123/edit - form to update a city
-        $r->route('/cities/:id/edit')->via('get')
+        $r->route('/cities/:id/edit')
+          ->via('get')
           ->to(controller => 'cities', action => 'edit_form')
           ->name('cities_edit_form');
 
         # GET /cities - list of all cities
-        $r->route('/cities')->via('get')
+        $r->route('/cities')
+          ->via('get')
           ->to(controller => 'cities', action => 'index')
           ->name('cities_index');
 
         # POST /cities - create new city
-        $r->route('/cities')->via('post')
+        $r->route('/cities')
+          ->via('post')
           ->to(controller => 'cities', action => 'create')
           ->name('cities_create');
 
         # PUT /cities/123 - update a city
-        $r->route('/cities/:id')->via('put')
+        $r->route('/cities/:id')
+          ->via('put')
           ->to(controller => 'cities', action => 'update')
           ->name('cities_update');
 
         # DELETE /cities/123 - delete a city
-        $r->route('/cities/:id')->via('delete')
+        $r->route('/cities/:id')
+          ->via('delete')
           ->to(controller => 'cities', action => 'delete')
           ->name('cities_delete');
 
@@ -1085,7 +1078,7 @@ of a city. The template should be located at
 and contain:
 
     Update city:
-    <%= form_for 'cities_update' => (method => 'post') => begin %>
+    <%= form_for 'cities_update', {id => $id}, method => 'post' => begin %>
         Name: <%= text_field 'name', value => $id %>
         Info: <%= text_field 'info', value => $info %>
         <%= hidden_field '_method' => 'put' %>
