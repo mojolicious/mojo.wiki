@@ -10,21 +10,26 @@ The Mojo parts are the box for the Mojolicious webframework. Mojo is a full feat
 
 =over 4
 
+=item * L<Mojolicious::Lite> - Micro Framework for prototypes and small applications
+
 =item * L<Mojo::Client> - Async IO HTTP 1.1 And WebSocket Client
 
 =item * L<Mojo::DOM> - Minimalistic XML/HTML5 DOM Parser With CSS3 Selectors
 
 =item * L<Mojo::JSON> - Minimalistic JSON implementation
 
-=item * L<Mojo::Server> - HTTP Server Base Class
+=item * L<Mojo::Server::Daemon> - Async IO HTTP 1.1 And WebSocket Server
+
+=item * L<Mojo::Server::CGI> - Transparent CGI support
+
+=item * L<Mojo::Server::FastCGI> - Transparent FastCGI support
+
+=item * L<Mojo::Server::PSGII> - Transparent PSGI support
 
 =item * L<Mojo::Template> - Perlish Templates!
 
-=item * L<Mojo::ByteStream> - bytestream utilities for Mojo (like encoding functions)
+=item * L<Mojo::ByteStream> - Bytestream manipulation for Mojo (like encoding functions)
 
+=item * L<ojo> - Mojolicious oneliners
 
 =back
-
-=head2 Mojolicious
-
-=head2 MojoX
