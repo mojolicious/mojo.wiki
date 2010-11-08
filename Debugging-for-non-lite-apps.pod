@@ -114,7 +114,9 @@ If you start the Mojolicious server with the reload option
 files are usually updated if you make any changes (e.g. in template or
 controller files).
 
-However, because of certain Perl limitations, there might be problems Mojolicious can't recover from.
+However, because of certain Perl limitations, there might be problems Mojolicious can't recover from, e.g.
+- removing methods from the controller (error occurs when Mojolicious tries to dispatch to the missing (and
+no longer needed) controller method instead of delivering the corresponding template)
 
 Solution: Restart the development server manually, that means stop the server
 via CRTL+C, than
