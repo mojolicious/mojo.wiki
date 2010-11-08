@@ -30,6 +30,8 @@ The Mojo parts are the box for the Mojolicious webframework. Mojo is a full feat
 
 =item * L<Mojo::ByteStream> - Bytestream manipulation for Mojo (like encoding functions)
 
+=item * L<Test::Mojo> - Test driven development Mojo
+
 =item * L<ojo> - Mojolicious oneliners
 
 =back
