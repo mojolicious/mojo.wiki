@@ -4,6 +4,7 @@ Welcome to the project wiki of Mojolicious - the web in a box framework written 
 
 h2. Introduction
 * [[Installation]]
+* [[A general overview on Mojolicious|Mojolicious overview]]
 * [[Using https]]
 
 h2. Mojolicious
