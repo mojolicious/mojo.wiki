@@ -2,45 +2,26 @@
 
 =head1 Mojolicious overview
 
+Mojolicious is a webframework built on top of the flexible runtime framework Mojo. This documentation index will give you all the informations needed to get started. It will only mention the most important parts - feel free to give us feedback about.
+
 =head2 Mojo
 
 The Mojo parts are the box for the Mojolicious webframework. Mojo is a full featured HTTP 1.1 server and client stack. The following parts are building the Mojo part.
 
 =over 4
 
-=item * L<Mojo::Asset> - Mojo Asset Base Class
-
-=item * L<Mojo::Base> - Minimal Base Class For Mojo Projects
-
-=item * L<Mojo::ByteStream> - ByteStream
-
 =item * L<Mojo::Client> - Async IO HTTP 1.1 And WebSocket Client
-
-=item * L<Mojo::Cookie> - HTTP 1.1 Cookie Base Class
-
-=item * L<Mojo::CookieJar> - Cookie Jar For HTTP 1.1 User Agents
 
 =item * L<Mojo::DOM> - Minimalistic XML/HTML5 DOM Parser With CSS3 Selectors
 
-=item * L<Mojo::Date> - HTTP 1.1 Date Container
-
-=item * L<Mojo::Home> - Detect And Access The Project Root Directory In Mojo
-
-=item * L<Mojo::IOLoop> - Minimalistic Reactor For Non-Blocking TCP Clients And Servers
-
-=item * L<Mojo::JSON> - Minimalistic JSON
-
-=item * L<Mojo::Log> - Simple Logger For Mojo
+=item * L<Mojo::JSON> - Minimalistic JSON implementation
 
 =item * L<Mojo::Server> - HTTP Server Base Class
 
 =item * L<Mojo::Template> - Perlish Templates!
 
-=item * L<Mojo::URL> - Uniform Resource Locator
+=item * L<Mojo::ByteStream> - bytestream utilities for Mojo (like encoding functions)
 
-=item * L<Mojo::Upload> - Upload Container
-
-=item * L<Mojo::Util> - Portable Utility Functions
 
 =back
 
