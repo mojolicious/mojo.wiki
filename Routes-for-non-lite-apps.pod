@@ -650,8 +650,8 @@ should now look like this:
 
     Create a new city:
     <%= form_for '/cities' => (method => 'post') => begin %>
-        Name: <%= input 'name' %>
-        Info: <%= input 'info' %>
+        Name: <%= text_field 'name' %>
+        Info: <%= text_field 'info' %>
         <%= submit_button 'Submit' %>
     <% end %>
 
@@ -768,8 +768,8 @@ Let's look at our new_form template:
 
     Create a new city:
     <%= form_for '/cities' => (method => 'post') => begin %>
-        Name: <%= input 'name' %>
-        Info: <%= input 'info' %>
+        Name: <%= text_field 'name' %>
+        Info: <%= text_field 'info' %>
         <%= submit_button 'Submit' %>
     <% end %>
 
@@ -779,8 +779,8 @@ template file looks like this:
 
     Create a new city:
     <%= form_for 'cities_create' => (method => 'post') => begin %>
-        Name: <%= input 'name' %>
-        Info: <%= input 'info' %>
+        Name: <%= text_field 'name' %>
+        Info: <%= text_field 'info' %>
         <%= submit_button 'Submit' %>
     <% end %>
 
@@ -1086,8 +1086,8 @@ and contain:
 
     Update city:
     <%= form_for 'cities_update' => (method => 'post') => begin %>
-        Name: <%= input 'name', value => $id %>
-        Info: <%= input 'info', value => $info %>
+        Name: <%= text_field 'name', value => $id %>
+        Info: <%= text_field 'info', value => $info %>
         <%= hidden_field '_method' => 'put' %>
         <%= submit_button 'Submit' %>
     <% end %>
