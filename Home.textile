@@ -17,7 +17,7 @@ h3. Templating
 * [[Recipes for templates]]
 
 h3. Deployment
-* [[Various way of deployment]]
+* [[Apache|Apache deployment]]
 
 h3. Debugging
 * [[Debugging for non lite apps]]
