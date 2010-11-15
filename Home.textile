@@ -16,6 +16,9 @@ h3. Templating
 * [[Working with the templating system]]
 * [[Recipes for templates]]
 
+h3. Deployment
+*[Various way of deployment]
+
 h3. Debugging
 * [[Debugging for non lite apps]]
 
@@ -29,7 +32,6 @@ h3. Guides in progress
 h3. Websocket examples
 
 * [[Websocket chat|Writing websocket chat using Mojolicious Lite]]
-
 
 h3. Database
 * [[Database support]]
