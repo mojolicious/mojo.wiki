@@ -20,4 +20,4 @@ If you want to deploy multiple applications, it is easy to use virtual-host and 
 
     </VirtualHost>
 
-note that you must create subdomains for each applications.
+Note that you must create subdomains for each applications.
