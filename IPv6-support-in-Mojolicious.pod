@@ -13,3 +13,7 @@ While native IPv6 support in Mojolicious has been delayed until Perl itself gets
 You just have to load L<Net::INET6Glue> before Mojolicious.
 
     ./myapp.pl daemon --listen http://[::1]:3000
+
+This also works for oneliners.
+
+    perl -MNet::INET6Glue -Mojo -E'b(g("[::1]:3000")->body)->say'
