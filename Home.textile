@@ -37,6 +37,7 @@ h3. Database
 
 h3. Event Loops
 * [[Mojolicious and POE]]
+* [[Mojolicious and IO::AIO]]
 
 h3. IDE/Editor support
 * [[TextMate]]
