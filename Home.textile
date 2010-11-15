@@ -35,7 +35,7 @@ h3. Database
 * [[Database support]]
 * [[Using ORLite]]
 
-h3. Event Loop
+h3. Event Loops
 * [[Mojolicious and POE]]
 
 h3. IDE/Editor support
