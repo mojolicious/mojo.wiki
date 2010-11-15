@@ -2,7 +2,7 @@
 
 =head2 Apache/mod_proxy
 
-If you want to deploy multipul apllication, it is easy to use virtual-host and mod_proxy in Apache.
+If you want to deploy multiple applications, it is easy to use virtual-host and mod_proxy in Apache.
 
      <VirtualHost *:80>
 
@@ -20,4 +20,4 @@ If you want to deploy multipul apllication, it is easy to use virtual-host and m
 
     </VirtualHost>
 
-note that you must create sub-domain for each application.
+note that you must create subdomains for each applications.
