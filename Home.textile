@@ -41,6 +41,9 @@ h3. Event Loops
 * [[Mojolicious and POE]]
 * [[Mojolicious and AIO]]
 
+h3. IPv6
+* [[IPv6 support in Mojolicious]]
+
 h3. IDE/Editor support
 * [[TextMate]]
 * [[Vim]]
