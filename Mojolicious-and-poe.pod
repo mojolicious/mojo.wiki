@@ -1,0 +1,19 @@
+
+=head2 Mojolicious and POE
+
+Using Mojolicious together with any sane event loop is absolutely trivial thanks to the C<on_tick> event handler of L<Mojo::IOLoop>.
+
+    use Molicious::Lite;
+    use POE;
+    use POE::Kernel;
+
+    # Connect POE with Mojolicious
+    Mojo::IOLoop->singleton->on_tick(sub { POE::Kernel->run_one_timeslice });
+
+    get '/' => sub {...};
+
+    app->start;
+
+Thats all.
+
+    ./myapp.pl daemon
