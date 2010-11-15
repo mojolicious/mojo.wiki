@@ -1,3 +1,6 @@
+
+=head2 Mojolicious and AIO
+
 It's really this simple thanks to L<MojoX::AIO>. :)
 
     use Mojolicious::Lite;
