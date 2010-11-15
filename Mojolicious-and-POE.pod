@@ -1,4 +1,3 @@
-
 =head2 Mojolicious and POE
 
 Using Mojolicious together with any sane event loop is absolutely trivial thanks to the C<on_tick> event handler of L<Mojo::IOLoop>.
