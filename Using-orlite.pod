@@ -88,7 +88,7 @@ This small application allows to enter some data about motorcycles. It uses
 a simple model class which uses ORLite as lightweight OR mapper. If you look
 at the generation of the HTML form you'll notice the usage of tag helpers which
 are part of the Mojolicious installation. The are explained in the documentation
-in the pages of L<Mojolicous::Plugin::TagHelpers> and
+in the pages of L<Mojolicious::Plugin::TagHelpers> and
 L<Mojolicious::Plugin::DefaultHelpers>.
 
 Please note - if you are using L<Mojolicious::Lite> applications there is no
