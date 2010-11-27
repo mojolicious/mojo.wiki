@@ -2,9 +2,11 @@
 
 =head1 Working with ORLite inside Mojolicious
 
-Working with ORLite as a lightweight object relational mapper is really joy. Basically what ORLite does for you is to map functions to tables. You can access the tables later by using the object and the function in old style Perl syntax.
+Working with ORLite as a lightweight object relational mapper is really a joy.
+Basically what ORLite does for you is to map functions to tables. You can access
+the tables later by using the object and the function in old style Perl syntax.
 
-Let's have a short application - the explanation of the code is below the example code. 
+Let's have a short application.
 
     #!/usr/bin/env perl
      
@@ -52,7 +54,8 @@ Let's have a short application - the explanation of the code is below the exampl
             brand => $self->param('brand'),
             color => $self->param('color')
         );
-    } => 'thank_you';
+        $self->redirect_to('/');
+    };
      
     app->start;
      
@@ -61,7 +64,7 @@ Let's have a short application - the explanation of the code is below the exampl
     __DATA__
      
     @@ index.html.ep
-    <table border="1">
+    <table>
     % foreach my $cycle ( keys %{$motorbikes} ) {
         <tr>
             <td><%= $cycle %></td>
@@ -73,15 +76,22 @@ Let's have a short application - the explanation of the code is below the exampl
      
     <p>Enter a new motorcycle here</p>
     <p>
-    <form action="/" method="POST">
+    <%= form_for '/' => (method => 'post') => begin %>
         TYPE: <input type="text" name="type" /><br />
         BRAND: <input type="text" name="brand" /><br />
         COLOR: <input type="text" name="color" /><br />
-        <input type="submit" value="Submit motorcycle" />
-    </form>
+        <%= submit_button 'Submit motorcycle' %>
+    <% end %>
     </p>
-     
-    @@ thank_you.html.ep
-    <p>Thanks for inserting some data</p>
-    <%= link_to index =>
 
+This small application allows to enter some data about motorcycles. It uses
+a simple model class which uses ORLite as lightweight OR mapper. If you look
+at the generation of the HTML form you'll notice the usage of tag helpers which
+are part of the Mojolicious installation. The are explained in the documentation
+in the pages of L<Mojolicous::Plugin::TagHelpers> and
+L<Mojolicious::Plugin::DefaultHelpers>.
+
+Please note - if you are using L<Mojolicious::Lite> applications there is no
+need to enable the helpers explictly.
+
+You can find more about ORLite on CPAN L<ORLite>.
