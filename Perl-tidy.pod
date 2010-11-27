@@ -18,14 +18,17 @@ Install Perl::Tidy (easiest way: C<cpan Perl::Tidy>)
 
 =item *
 
-Download the perltidyrc file from the Mojolicious repo
+Download the perltidyrc file from the Mojolicious repo and install it inside
+your home directory.
 
     perl -Mojo -e 'print g("http://github.com/kraih/mojo/raw/master/.perltidyrc")->body' \
-    > .perltidyrc
+    > ~/.perltidyrc
 
 =item *
 
-Move the .perltidyrc to your home or use the C<-pro=<perltidyrc>> option
+C<perltidy> will use the default configuration file named C<~/.perltidyrc> if no
+further options are give. You can use a different C<perltidyrc> file using the
+command option C<-pro=<perltidyrc>>.
 
 =item *
 
