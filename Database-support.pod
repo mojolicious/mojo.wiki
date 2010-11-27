@@ -14,15 +14,28 @@ environment (like shared webspaces) you should choose a different option.
 
 =over 2
 
-=item *
+=item * L<ORLite>
 
-ORLite is a small OR mapper based on SQLite, see the short introduction in this
+L<ORLite> is a small OR mapper based on SQLite, see the short introduction in this
 wiki.
 
-=item *
+=item * L<http://couchdb.apache.org/>
 
 CouchDB is a nice option as Mojolicious is able to work with JSON well. Check
 out the documentation inside this wiki about examples of CouchDB and
 Mojolicious.
+
+=item * L<http://www.membase.org/>
+
+Membase is a NoSQL database which basically is a memcache daemon with a
+persistent data layer. It supports clustering and replication. The membase
+database uses the memcache protocol (binary and ascii) as API. Any memcache
+client will work.
+The feature set is limited so far.
+
+=item * L<http://code.google.com/p/redis/>
+
+Redis is another NoSQL database which plays well with light frameworks. A
+pure Perl client is provided, too.
 
 =back
