@@ -7,6 +7,7 @@ I wanted to enable some Plack middleware modules, so I edited script/my_mojolici
 * use Plack::Builder;
 * Replace the call to "Mojolicious::Command->start" at the end of the file with the following:
 
+```perl
     builder {
         enable "Deflater";
         # This is just an example (Mojolicious knows how to serve static files).
@@ -14,3 +15,4 @@ I wanted to enable some Plack middleware modules, so I edited script/my_mojolici
             path => sub { s!^/static/!! }, root => "public/";
         Mojolicious::Commands->start;
     };
+```
