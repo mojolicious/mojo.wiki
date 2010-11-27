@@ -18,6 +18,7 @@ h3. Templating
 
 h3. Deployment
 * [[Apache|Apache deployment]]
+* [[Mojolicious and Plack Middleware]]
 
 h3. Debugging
 * [[Debugging for non lite apps]]
