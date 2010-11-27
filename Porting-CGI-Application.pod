@@ -28,7 +28,7 @@ the request to the appropiate route in Mojolicious. This method allows you to ke
 old webpages and scripts to stay in production for compatibility and to implement
 new webpages using the Mojolicious route based method.
 
-Here is a sample code snippet how to add an hook. Just put this somehwere in your
+Here is a sample code snippet how to add an hook. Just put this somewhere in your
 application before the start() command.
 
     app->plugins->add_hook(before_dispatch => sub {
