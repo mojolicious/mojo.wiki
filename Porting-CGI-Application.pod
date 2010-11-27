@@ -2,23 +2,34 @@
 
 =head1 Porting from old CGIs to Mojolicious
 
-After you found Mojolicious you should think of porting your old cgi scripts to Mojolicious.
+After you found Mojolicious you should think of porting your old cgi scripts to
+Mojolicious.
 
 =over 2
 
-=item * Why should you care for old stuff which is aged back to the earlies of the internet?
+=item * Why should you care for old stuff which is aged back to the earlies of
+the internet?
 
-=item * Why should you keep old source code in production which is untestable and unmaintainable?
+=item * Why should you keep old source code in production which is untestable
+and unmaintainable?
 
 =back 
 
-Get yourself a life and remember the times when web development was actually fun. Porting web application to Mojolicious can be easy and fun.
+Get yourself a life and remember the times when web development was actually
+fun. Porting web application to Mojolicious can be easy and fun.
 
 =head2 Porting from CGI::App
 
-CGI::Application is a lightweight CGI environment which uses a parameter (usually 'rm') to decide about the actions to take when a requests comes to the CGI. To switch CGI::App web applications to Mojolicious is an easy task. Just add a hook to Mojolicious which parses the request for the rm parameter and forwards the request to the appropiate route in Mojolicious. This method allows you to keep old webpages and scripts to stay in production for compatibility and to implement new webpages using the Mojolicious route based method.
+CGI::Application is a lightweight CGI environment which uses a parameter
+(usually C<rm>) to decide about the actions to take when a requests comes to the
+CGI. To switch CGI::App web applications to Mojolicious is an easy task. Just add
+a hook to Mojolicious which parses the request for the rm parameter and forwards
+the request to the appropiate route in Mojolicious. This method allows you to keep
+old webpages and scripts to stay in production for compatibility and to implement
+new webpages using the Mojolicious route based method.
 
-Here is a sample code snippet how to add an hook. Just put this somehwere in your application before the start() command.
+Here is a sample code snippet how to add an hook. Just put this somehwere in your
+application before the start() command.
 
     app->plugins->add_hook(before_dispatch => sub {
                     my ($self, $c) = @_;
