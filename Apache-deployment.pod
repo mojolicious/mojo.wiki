@@ -21,3 +21,22 @@ If you want to deploy multiple applications, it is easy to use virtual-host and 
     </VirtualHost>
 
 Note that you must create subdomains for each applications.
+
+=head2 Apache/CGI
+
+To make Mojolicious application run in CGI mode under Apache make sure your .htaccess file looks like following:
+
+     AddHandler cgi-script .cgi
+     Options +ExecCGI
+
+     IndexIgnore *
+
+     RewriteEngine on
+
+     RewriteCond %{DOCUMENT_ROOT}/public/%{REQUEST_URI} -f
+     RewriteRule ^(.*) public/$1 [L]
+
+     RewriteCond %{DOCUMENT_ROOT}/%{REQUEST_URI} !-f
+     RewriteRule ^(.*) myapp.cgi [L] 
+
+In this way you make Apache render static files from /public folder for you.
