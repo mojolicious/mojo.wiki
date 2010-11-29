@@ -98,7 +98,7 @@ Here's a simple example:
 
    $t->get_ok('/')
      ->element_exists('.header h3', 'Check existence of header title')
-     ->text_is('.foo:checked'), 'groovy', 'Check text for checked element');
+     ->text_is('.foo:checked' => 'groovy', 'Check text for checked element');
 
 Of course, if you want to write proper unit tests for the user interface,
 you could use L<MojoX::Renderer> directly to render templates with mock
