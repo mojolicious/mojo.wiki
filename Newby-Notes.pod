@@ -1,0 +1,15 @@
+Sometimes a newcomer to Mojo* will be confused by some examples, or by the lack of some examples. If you're in such a situation, please describe your confusion here, so that the developers can close gaps in the documentation.
+
+=head2 Moritz' notes
+
+=over
+
+=item *
+
+The L<Mojolicious::Lite> doc doesn't seem to show how to pass variables from the controller to the template.
+
+=item * 
+
+The word "stash" is used, but not explained, nor linked to in the docs.
+
+=cut
