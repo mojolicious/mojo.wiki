@@ -1,4 +1,4 @@
-=head1 What is this about?
+=head1 Newby Notes
 
 Sometimes a newcomer to Mojo* will be confused by some examples, or by the lack of some examples. If you're in such a situation, please describe your confusion here, so that the developers can close gaps in the documentation.
 
