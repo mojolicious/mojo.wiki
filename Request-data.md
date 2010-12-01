@@ -1,4 +1,4 @@
-### Request data
+### Request object
 
 To get access to request data of the current transaction, you can call the req method on the controller object via
 
