@@ -55,15 +55,15 @@ need to do a little extra work to load it in our t/ files:
 
 =head2 Test config.
 
-When doing integration tests for your app, it can be useful to override parts of the config.
-For instance, you might want your tests to use a testing database.
+When doing integration tests for your app, it can be useful to override parts of
+the config.  For instance, you might want your tests to use a testing database.
 
 You can easily do this by setting the app mode to testing.
 
     $ENV{MOJO_MODE} = "testing";
 
-Then simply provide a config with the mode name. For instance, if your config file is
-myapp.json, you provide a myapp.testing.json.
+Then simply provide a config with the mode name. For instance, if your config
+file is myapp.json, you provide a myapp.testing.json.
 
 =head1 Testing the Parts
 
