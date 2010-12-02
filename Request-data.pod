@@ -1,0 +1,31 @@
+=encoding utf8
+
+=head1 Request Data
+
+B<TODO>: add examples for lite apps**
+
+=head2 Request Object
+
+To get access to request data of the current transaction, you can call the req
+method on the controller object via
+
+    my $request_object = $self->req;
+
+The request object is an instance of L<Mojo::Message::Request> which inherits
+from L<Mojo::Message>. You might look there for more in depth documentation.
+
+
+=head2 Post Data
+
+To get a specific value that has been submitted via POST, call
+
+    my $name = $self->req->body_params->param('name');
+
+As there might be more than one value for each parameter key, you can also get
+all parameter values for a specific key, not only the first one, as in the
+previous example. Just use the array context:
+
+    my @names = $self->req->body_params->param('name');
+
+Calling C<$self-E<gt>req-E<gt>body_params> provides an instance of
+L<Mojo::Parameters>. You might look there for more in depth documentation.
