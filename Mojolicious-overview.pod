@@ -2,11 +2,16 @@
 
 =head1 Mojolicious overview
 
-Mojolicious is a webframework built on top of the flexible runtime framework Mojo. This documentation index will give you all the informations needed to get started. It will only mention the most important parts - feel free to give us feedback about.
+Mojolicious is a webframework built on top of the flexible runtime framework
+Mojo. This documentation index will give you all the informations needed to get
+started. It will only mention the most important parts - feel free to give us
+feedback about.
 
 =head2 Mojo
 
-The Mojo parts are the box for the Mojolicious webframework. Mojo is a full featured HTTP 1.1 server and client stack. The following parts are building the Mojo part.
+The Mojo parts are the box for the Mojolicious webframework. Mojo is a full
+featured HTTP 1.1 server and client stack. The following parts are building the
+Mojo part.
 
 =over 4
 
