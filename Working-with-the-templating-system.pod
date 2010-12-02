@@ -18,13 +18,16 @@ will save you plenty of debugging efforts.
 
 =head2 Embedded templates
 
-Mojolicious Lite allows you to include templates and image files directly in the controller file.
+Mojolicious Lite allows you to include templates and image files directly in the
+controller file.
 
 As a result, it is possible to deliver a complete website as a single file.
 
-To make embedded templates work, just create a __DATA__ section at the bottom of your Mojolicious Lite file.
+To make embedded templates work, just create a C<__DATA__> section at the bottom of
+your Mojolicious Lite file.
 
-The __DATA__ section is then split into seperate files using the '@@' characters:
+The C<__DATA__> section is then split into seperate files using the '@@'
+characters:
 
 
     # /
@@ -49,12 +52,15 @@ The __DATA__ section is then split into seperate files using the '@@' characters
     <a href="<%= url_for 'index' %>">Home</a>.
 
 There are 3 routes defined in the example above.
-Entering the home URL of your website (e.g. http://mojolicious.org/ ) would than match the first route (get '/').
-This route gets the name 'index'.
-As there is no code reference following the route that could be executed, Mojolicious lite is than looking for an embedded template matching the name of the route (index). So the embedded template "index.html.ep" is finally rendered. In case the template gets too big, it can easily put into a "real" file.
+
+Entering the home URL of your website (e.g. http://mojolicious.org/) would than
+match the first route (get '/').  This route gets the name 'index'.
+
+As there is no code reference following the route that could be executed,
+Mojolicious lite is than looking for an embedded template matching the name of
+the route (index). So the embedded template "index.html.ep" is finally rendered.
+In case the template gets too big, it can easily put into a "real" file.
 
 For further documentation, go to:
 
 [[Embedded Images in Mojolicious Lite|http://blog.pkgbox.org/2010/09/mojolicious-embedding-files-in.html]]
-
-
