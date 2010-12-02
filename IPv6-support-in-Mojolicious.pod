@@ -1,6 +1,7 @@
 =head2 IPv6 support in Mojolicious
 
-While native IPv6 support in Mojolicious has been delayed until Perl itself gets better support, there is a very simple workaround for the meantime.
+While native IPv6 support in Mojolicious has been delayed until Perl itself gets
+better support, there is a very simple workaround for the meantime.
 
     BEGIN { use Net::INET6Glue }
     use Mojolicious::Lite;
