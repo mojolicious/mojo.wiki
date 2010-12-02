@@ -1,0 +1,31 @@
+=encoding utf8
+
+=head1 Mojolicious and Plack Middleware
+
+I run my Mojolicious app like this:
+
+    plackup -p 3000 -R templates script/my_mojolicious_app
+
+I wanted to enable some Plack middleware modules, so I edited
+C<script/my_mojolicious_app>, and made the following changes:
+
+=over 4
+
+=item *
+
+C<use Plack::Builder;>
+
+=item *
+
+Replace the call to C<Mojolicious::Command->start> at the end of the file with
+the following:
+
+    builder {
+        enable "Deflater";
+        # This is just an example (Mojolicious knows how to serve static files).
+        enable "Static",
+            path => sub { s!^/static/!! }, root => "public/";
+        Mojolicious::Commands->start;
+    };
+
+=back
