@@ -16,7 +16,7 @@ are being used. There is a difference between <%== $variable %> and <% $variable
 will save you plenty of debugging efforts.
 
 
-=head1 Embedded templates
+=head2 Embedded templates
 
 Mojolicious Lite allows you to include templates and image files directly in the controller file.
 
