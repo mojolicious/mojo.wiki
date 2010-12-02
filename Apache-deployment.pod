@@ -2,7 +2,8 @@
 
 =head2 Apache/mod_proxy
 
-If you want to deploy multiple applications, it is easy to use virtual-host and mod_proxy in Apache.
+If you want to deploy multiple applications, it is easy to use virtual-host and
+mod_proxy in Apache.
 
      <VirtualHost *:80>
 
@@ -24,7 +25,8 @@ Note that you must create subdomains for each applications.
 
 =head2 Apache/CGI
 
-To make Mojolicious application run in CGI mode under Apache make sure your .htaccess file looks like following:
+To make Mojolicious application run in CGI mode under Apache make sure your
+.htaccess file looks like following:
 
      AddHandler cgi-script .cgi
      Options +ExecCGI
