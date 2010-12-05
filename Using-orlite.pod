@@ -54,6 +54,7 @@ Let's have a short application.
     __DATA__
      
     @@ index.html.ep
+    <!DOCTYPE html>
     <html>
       <head><title>Motorcycles</title></head>
       <body>
