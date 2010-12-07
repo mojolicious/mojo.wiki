@@ -4,21 +4,21 @@
 
 This is what helped me to get started with mojo, perhaps it helps you, too. ;-)
 
-First of all, you need to install Mojolicious
+First of all, you need to install Mojolicious (which also installs Mojo)
 
-  sudo -s 'curl -L cpanmin.us | perl - Mojo'
+  sudo -s 'curl -L cpanmin.us | perl - Mojolicious'
 
 Easily start your new Mojolicious project:
 
-  mojolicious generate help
+  mojo generate help
 
 gives you a list of options.
 
-  mojolicious generate app
+  mojo generate app
 
 generates "my_mojolicious_app"
 
-  mojolicious generate app hello_world
+  mojo generate app hello_world
 
 generates "hello world"
 
