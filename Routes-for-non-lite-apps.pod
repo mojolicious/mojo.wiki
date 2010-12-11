@@ -125,6 +125,8 @@ which should look like this:
         $self->render_text('The me method from controller test is called!');
     }
 
+    1;
+
 Hit the reload button or enter
 
     http://localhost:3000/test/me
