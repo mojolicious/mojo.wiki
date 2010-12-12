@@ -41,11 +41,11 @@ Let's have a short application.
      
     post '/' => sub {
         my $self = shift;
-        Model::Motorcycles->new(
+        Model::Motorcycles->create(
             type  => $self->param('type'),
             brand => $self->param('brand'),
             color => $self->param('color')
-        )->insert;
+        );
         $self->redirect_to('/');
     };
      
