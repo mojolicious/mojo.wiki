@@ -698,7 +698,18 @@ we would have a route, but still get a 404 not found error:
 
     }
 
-Enter
+In order to make the following example work, our daemon script needs to be restarted
+without the --reload option, temporarily, since this setting doesn't allow persistent data.
+
+Again: restart the development server manually, that means stop the
+server via CRTL+C, than
+
+    perl hello/script/hello daemon
+
+same as before, but without --reload option.
+
+
+Then enter
 
     http://localhost:3000/cities/new
 
