@@ -1030,7 +1030,7 @@ is dispatched to the Cities controller's "show" method. As a result,
 the content is finally displayed in the template with the name:
 show.html.ep
 
-In order to make things work, you have to create a temlate following the
+In order to make things work, you have to create a template following the
 naming convention so that the route works correctly (and in addition to that,
 a show "method" in the "Cities" controller if you want to change data before
 it is passed to the template). All this has already be done in previous
