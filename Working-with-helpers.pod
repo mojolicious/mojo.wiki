@@ -56,12 +56,12 @@ Now, in your Myapp.pl  (or just Myapp) file you will need to call that package, 
 STEP 3:
 Then, somewhere in your Myapp.pl (or Myapp) file you need to register that plugin.  Like this...
 
-  Mojolicious::Plugins->register_plugin('Myapp::Helpers', 'Myapp');
+  $self->plugin('MyApp::Helpers');
 
 STEP 4:
 Modify one of your templates and include the following code.
 
-  <%== Myapp->mypluginhelper  %>
+  <%= mypluginhelper  %>
 
 
 Now restart your webserver and load the page.  You should see the message. 'I am your helper and I live in a plugin!'.
