@@ -706,7 +706,9 @@ server via CRTL+C, than
 
     perl hello/script/hello daemon
 
-same as before, but without --reload option.
+same as before, but without --reload option. Please note that this will stop
+later changes to apply instantly and you might have to restart the daemon script
+before each further test.
 
 
 Then enter
