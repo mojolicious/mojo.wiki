@@ -702,7 +702,7 @@ In order to make the following example work, our daemon script needs to be resta
 without the --reload option, temporarily, since this setting doesn't allow persistent data.
 
 Again: restart the development server manually, that means stop the
-server via CRTL+C, than
+server via CRTL+C, then
 
     perl hello/script/hello daemon
 
