@@ -15,6 +15,7 @@ h3. Routing
 h3. Templating
 * [[Working with the templating system]]
 * [[Recipes for templates]]
+* [[Working with helpers]]
 
 h3. Controller
 * [[Request data]]
