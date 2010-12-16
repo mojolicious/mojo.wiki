@@ -2,20 +2,21 @@
 
 =head1 Working with Helpers:
 
-Mojolicous allows you to create "helpers" which are little bits of code that you can be easily called from other portions of your application, especially templates.  Helpers can be installed two ways.  The easiest way is to simply add a line(s) to the startup subroutine of your application.  
+Mojolicous allows you to create "helpers" which are little bits of code that can be easily called from other portions of your application, especially templates.  Helpers can be installed two ways.  The easiest way is to add a line(s) to the startup subroutine of your application.  
 
 
-  $self->helper(myhelper => sub { return 'I am a your helper!' }); 
+  $self->helper(myhelper => sub { return 'I am your helper!' }); 
 
-To use this helper you simply add a block of code to your template(s)
+To use this helper you add a block of code to your template(s)
 
 
   <%== myhelper  %>
  
-When you display the page you should see the phrase 'I am a your helper!' displayed in your browser. You can install as many helpers as you want as long as they have unique names.
+When you display the page you should see the phrase 'I am your helper!' displayed in your browser. You can install as many helpers as you want as long as they have unique names.
 
 
-Another way to use helpers is to install them as a plugin.  This is a little bit trickier since plugins need to be registered.  Registering and using plugins requires 4 steps.
+Another way to use helpers is to install them as a plugin. A plugin needs 
+to be registered before use  Registering and using plugins requires 4 steps.
 
 1) Create the package file that will hold the plugin(s)  
 
@@ -27,7 +28,7 @@ Another way to use helpers is to install them as a plugin.  This is a little bit
 
  
 STEP 1:
-Create a new file to hold your helpers.  Lets assume our application is named Myapp and our helpers are going to be installed in a file named lib/Helpers.pm (this example assumes your lib path is correct).  The contents of you Helpers.pm would look something like this...
+Create a new file to hold your helpers.  Let's assume our application is named Myapp and our helpers are going to be installed in a file named lib/Helpers.pm (this example assumes your lib path is correct).  The contents of Helpers.pm would look something like this...
 
 
   package Myapp::Helpers;
@@ -65,5 +66,7 @@ Modify one of your templates and include the following code.
 
 
 Now restart your webserver and load the page.  You should see the message. 'I am your helper and I live in a plugin!'.
+
+[ TODO: show use of parameters in helpers. ]
 
 Enjoy your new plugins. 
