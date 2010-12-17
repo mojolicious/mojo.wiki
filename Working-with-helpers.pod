@@ -1,6 +1,6 @@
 =encoding utf8
 
-=head1 Working with Helpers:
+=head1 Working with Helpers
 
 Mojolicous allows you to create "helpers" which are little bits of code that can be easily called from other portions of your application, especially templates.  Helpers can be installed two ways.  The easiest way is to add a line(s) to the startup subroutine of your application.  
 
