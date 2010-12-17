@@ -61,6 +61,7 @@ h2. Documentation translation
 h2. Contribution
 * [[Fork on github]]
 * [[Wiki and documentation]]
+* [[Newbie notes]]
 
 h2. Support
 * [[Example applications]]
