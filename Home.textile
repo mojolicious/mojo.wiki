@@ -41,6 +41,7 @@ h3. Websocket examples
 h3. Database
 * [[Database support]]
 * [[Using ORLite]]
+* [[Using CouchDB]]
 
 h3. Event Loops
 * [[Mojolicious and POE]]
