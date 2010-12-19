@@ -54,6 +54,7 @@ h3. IDE/Editor support
 * [[TextMate]]
 * [[Vim]]
 * [[Perl::Tidy|Perl-tidy]]
+* [[jEdit]]
 
 h2. Documentation translation
 * "Japanese":http://wiki.livedoor.jp/mojolicious/
