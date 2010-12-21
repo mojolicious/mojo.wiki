@@ -42,3 +42,9 @@ To make Mojolicious application run in CGI mode under Apache make sure your
      RewriteRule ^(.*) myapp.cgi [L] 
 
 In this way you make Apache render static files from /public folder for you.
+
+=head2 Apache/Shared Hosting
+
+We have a discussion on the mailinglist about setting up mojo in shared environments.
+
+L<https://groups.google.com/group/mojolicious/browse_thread/thread/6f17653fe30ab884?hl=de>
