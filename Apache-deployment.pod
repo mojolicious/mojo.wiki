@@ -47,4 +47,4 @@ In this way you make Apache render static files from /public folder for you.
 
 We have a discussion on the mailinglist about setting up mojo in shared environments.
 
-L<https://groups.google.com/group/mojolicious/browse_thread/thread/6f17653fe30ab884?hl=de>
+L<https://groups.google.com/group/mojolicious/browse_thread/thread/6f17653fe30ab884>
