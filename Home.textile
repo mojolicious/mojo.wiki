@@ -16,6 +16,7 @@ h3. Templating
 * [[Working with the templating system]]
 * [[Recipes for templates]]
 * [[Working with helpers]]
+* [[Relocating the static directory]]
 
 h3. Controller
 * [[Request data]]
