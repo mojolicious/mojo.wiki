@@ -78,4 +78,4 @@ h2. Presentations
 * "Mojolicious":http://www.slideshare.net/norbu09/mojolicious-4055266 by Lenz Gschwendtner (~ May 2010)
 * "Mojolicious. The web in a box!":http://www.slideshare.net/sharifulin/mojolicious-the-web-in-a-box by Anatoly Sharifulin (Perlburg 2010)
 * "Mojo as a HTTP Client":http://www.slideshare.net/marcusramberg/mojo-as-aclient by Marcus Ramberg (October 2010)
-* "Mojolicious - A new hope":http://www.slideshare.net/marcusramberg/mojolicious-a-new-hope
+* "Mojolicious - A new hope":http://www.slideshare.net/marcusramberg/mojolicious-a-new-hope by Marcus Ramberg (London.pm 2010)
