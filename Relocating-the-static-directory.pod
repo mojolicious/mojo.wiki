@@ -6,3 +6,6 @@ line of code before the app->start line in order to relocate the static director
 
 
     app->static->root($absolute_path);
+
+If you want to split your static path in a more fashioned way you can use the Mojo plugin C<alias> for it. You can reach
+the source on github at: L<https://github.com/dotandimet/mojolicious-plugin-alias>
