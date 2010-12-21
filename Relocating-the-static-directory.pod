@@ -1,0 +1,8 @@
+=head1 Relocating the static directory
+
+You may want to relocate the C<static> directory in certain environments. This might be useful for a mixed webserver
+setup or to split your Mojo application installation. There is an easy way to accomplish the task. Just put the following
+line of code before the app->start line in order to relocate the static directory.
+
+
+    app->static->root($absolute_path);
