@@ -43,6 +43,11 @@ Pastelicious is a paste service in Mojolicious::Lite.
 
 Tweetylicious is a Twitter-like microblogging app in just one file
 
+=item * L<http://d.hatena.ne.jp/perlcodesample/20100113/1264941583>
+
+Image upload tool - the website is in Japanese, however the source code is
+self explanatory.
+
 =back
 
 
