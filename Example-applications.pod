@@ -23,6 +23,10 @@ A working protopype of a RESTful service for notes management
 
 =over 4
 
+=item * L<https://github.com/diegok/PhotoBooth>
+
+A photo booth application which uses Mojolicious
+
 =item * L<http://github.com/vti/bootylicious>
 
 Bootylicious is a one-file weblog on Mojo steroids
