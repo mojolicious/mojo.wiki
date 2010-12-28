@@ -2,7 +2,26 @@
 
 =head1 Request Data
 
-B<TODO>: add examples for lite apps**
+Request data (GET or POST parameters) can be accessed using the C<param> method of a L<Mojolicious::Controller> object.
+Similarly to the param method in L<CGI>, you can call param without any arguments to get a list of the parameter names, or with an argument to get the value(s) of the parameter with that name:
+
+   # Mojolicious::Lite example - :
+   post '/form/:test' => sub {
+    my $self = shift; # our first parameter is a Mojolicious::Controller
+    my @params = $self->param; # anything in the query string, any form fields, and the "test" part of the route
+     foreach my $field (@params) {
+          my @values = $self->param($field);
+          ....
+     }
+   };
+
+ Note that the C<param> method of L<Mojolicious::Controller> lets you access parameters from 3 sources:
+
+1 - GET parameters (from the query string part of the url)
+
+2 - POST parameters (for example from HTML form fields)
+
+3 - Route placeholders - capture expressions from the matching route
 
 =head2 Request Object
 
@@ -14,8 +33,10 @@ method on the controller object via
 The request object is an instance of L<Mojo::Message::Request> which inherits
 from L<Mojo::Message>. You might look there for more in depth documentation.
 
+The request object (C<$self-E<gt>req>) provides a C<param> method that works just the controller's method, I<except> that it only exposes POST and GET parameters.
+If you want only the POST or the GET parameters, you can get at them by calling C<$req-E<gt>body_params> (defined in L<Mojo::Message>) or C<$req-E<gt>query_params> (defined in Mojo::Message::Request) respectively. Both methods  provides an instance of L<Mojo::Parameters>, which has a C<param> method that works as described above. You might look there for more in depth documentation
 
-=head2 Post Data
+=head2 POST Data
 
 To get a specific value that has been submitted via POST, call
 
@@ -29,3 +50,15 @@ previous example. Just use the array context:
 
 Calling C<$self-E<gt>req-E<gt>body_params> provides an instance of
 L<Mojo::Parameters>. You might look there for more in depth documentation.
+
+=head2 GET Data
+
+For GET data, use the query_params method of the request:
+
+    my $name = $self->req->query_params->param('name');
+
+Or, for multiple values:
+
+       my @named = $self->req->query_params->param('name');
+
+
