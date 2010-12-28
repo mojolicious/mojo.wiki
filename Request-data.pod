@@ -64,3 +64,7 @@ Or, for multiple values:
 
 Calling C<$self-E<gt>req-E<gt>query_params> provides an instance of
 L<Mojo::Parameters>.
+
+=head2 Further Reading
+
+L<http://corky.net/dotan/programming/mojolicious-request-parameters-example.html> - an even more verbose explanation
