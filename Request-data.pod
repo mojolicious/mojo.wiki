@@ -34,7 +34,8 @@ The request object is an instance of L<Mojo::Message::Request> which inherits
 from L<Mojo::Message>. You might look there for more in depth documentation.
 
 The request object (C<$self-E<gt>req>) provides a C<param> method that works just the controller's method, I<except> that it only exposes POST and GET parameters.
-If you want only the POST or the GET parameters, you can get at them by calling C<$req-E<gt>body_params> (defined in L<Mojo::Message>) or C<$req-E<gt>query_params> (defined in Mojo::Message::Request) respectively. Both methods  provides an instance of L<Mojo::Parameters>, which has a C<param> method that works as described above. You might look there for more in depth documentation
+
+If you want only the POST or the GET parameters, you can get at them by calling C<$req-E<gt>body_params> (defined in L<Mojo::Message>) or C<$req-E<gt>query_params> (defined in Mojo::Message::Request) respectively. Both methods  provides an instance of L<Mojo::Parameters>, which has a C<param> method that works as described above.
 
 =head2 POST Data
 
@@ -61,4 +62,5 @@ Or, for multiple values:
 
        my @named = $self->req->query_params->param('name');
 
-
+Calling C<$self-E<gt>req-E<gt>query_params> provides an instance of
+L<Mojo::Parameters>.
