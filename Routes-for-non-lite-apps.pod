@@ -544,7 +544,7 @@ otherwise it would never match. The URL
 
     http://localhost:3000/cities/new/
 
-would (if done in wrong order) look for a city with the name "create", which is
+would (if done in wrong order) look for a city with the name "new", which is
 not what we want! So the order of routes is extremly important.
 
 Now lets define a "new_form" method in our "Cities" controller:
