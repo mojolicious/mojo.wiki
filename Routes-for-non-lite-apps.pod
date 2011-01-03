@@ -583,7 +583,7 @@ So it doesn't work? It works. However, because of certain Perl limitations, the
 --reload option of our build-in server does not support this.
 
 Second trial: restart the development server manually, that means stop the
-server via CRTL+C, than
+server via CRTL+C, then
 
     perl hello/script/hello daemon --reload
 
