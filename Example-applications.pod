@@ -52,6 +52,10 @@ Tweetylicious is a Twitter-like microblogging app in just one file
 Image upload tool - the website is in Japanese, however the source code is
 self explanatory.
 
+=item * L<https://github.com/saiful76/S3>
+
+Simple search interface using REST and JSON for Apache Solr, an enterprise search platform.
+
 =back
 
 
