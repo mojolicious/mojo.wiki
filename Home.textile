@@ -34,6 +34,7 @@ h3. Porting legacy cgi
 h3. Guides in progress
 
 * [[Testing]]
+* [[Helpful-Code-Snippets]]
 
 h3. Websocket examples
 
