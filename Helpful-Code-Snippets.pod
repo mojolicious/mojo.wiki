@@ -1,3 +1,5 @@
-Execute arbitrary CODE on each page request
+=head1 Helpful Code Snippets
 
-  after_static_dispatch => sub { return if $_[0]->stash->{'mojo.rendered'}; CODE }
+=head3 Execute arbitrary CODE on each page request
+
+    after_static_dispatch => sub { return if $_[0]->stash->{'mojo.rendered'}; CODE }
