@@ -1,5 +1,59 @@
+=encoding utf8
+
 =head1 Helpful Code Snippets
 
-=head3 Execute arbitrary CODE on each page request
+=head2 Cookbook example of using Mojolicous waypoint and bridge routes
+
+Mojolicous has an extremely powerful routing model. The following is a cut and paste example of using the Mojolicous bridge and waypoint route methods.  The full documentation for Mojolicous routes can be found at L<http://mojolicio.us/perldoc?Mojolicious/Guides/Routing>. To run this cookbook example, paste the following code into your mojolicous application startup subroutine.  Assuming your Mojolicous application is listening on http://localhost:3000, enter the following URL's into your browser after restarting Mojolicous.
+
+  /foo
+  /foo/bar
+  /foo/baz
+  /foo/bam
+  /foo/bam/groovy
+
+    sub startup {
+
+    my $r = $self->routes;
+    
+    my $foo = $r->bridge('/foo')->to(cb => sub {
+        my $self = shift;
+        $self->stash(foo => 'I am /foo!' );
+    });
+    
+    $foo->route('/bar')->to(cb => sub {
+        my $self = shift;
+        $self->render(text => 'I am /bar! ' . $self->stash('foo') );
+    });
+    
+    $foo->route('/baz')->to(cb => sub {
+        my $self = shift;
+        $self->render(text => 'I am /baz ' . $self->stash('foo') );
+    });
+    
+    $foo->waypoint('/bam')->to(cb => sub {
+        my $self = shift;
+        $self->render(text => 'I am /bam ' . $self->stash('foo') );
+    });
+    
+    $foo->waypoint('/bam/:myvar')->to(cb => sub {
+        my $self = shift;
+        $self->render(text => 'I am /bam ' . $self->stash('foo') .  $self->stash('myvar')  );
+    });
+
+    }
+
+These examples use the callback feature of Mojolicous routes however, you can also use controllers and actions to set variables and "do stuff".  The sky is the limit.  Use your imagination and have fun!
+
+Additional information on Mojolicious routes can be found at:
+
+    L<http://mojolicio.us/perldoc?Mojolicious/Guides/Routing>
+
+    L<https://github.com/kraih/mojo/wiki/Routes-for-non-lite-apps>
+
+
+
+=head2 Execute arbitrary CODE on each page request
+
 
     after_static_dispatch => sub { return if $_[0]->stash->{'mojo.rendered'}; CODE }
