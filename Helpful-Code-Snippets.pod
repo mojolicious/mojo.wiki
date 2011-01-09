@@ -47,9 +47,9 @@ These examples use the callback feature of Mojolicous routes however, you can al
 
 Additional information on Mojolicious routes can be found at:
 
-    L<http://mojolicio.us/perldoc?Mojolicious/Guides/Routing>
+L<http://mojolicio.us/perldoc?Mojolicious/Guides/Routing>
 
-    L<https://github.com/kraih/mojo/wiki/Routes-for-non-lite-apps>
+L<https://github.com/kraih/mojo/wiki/Routes-for-non-lite-apps>
 
 
 
