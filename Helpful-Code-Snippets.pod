@@ -12,7 +12,8 @@ Mojolicous has an extremely powerful routing model. The following is a cut and p
   /foo/bam
   /foo/bam/groovy
 
-    sub startup {
+Place these in your startup subroutine
+
 
     my $r = $self->routes;
     
@@ -41,7 +42,6 @@ Mojolicous has an extremely powerful routing model. The following is a cut and p
         $self->render(text => 'I am /bam ' . $self->stash('foo') .  $self->stash('myvar')  );
     });
 
-    }
 
 These examples use the callback feature of Mojolicous routes however, you can also use controllers and actions to set variables and "do stuff".  The sky is the limit.  Use your imagination and have fun!
 
