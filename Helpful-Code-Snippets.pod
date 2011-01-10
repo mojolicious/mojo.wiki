@@ -4,7 +4,7 @@
 
 =head2 Cookbook example of using Mojolicous waypoint and bridge routes
 
-Mojolicous has an extremely powerful routing model. The following is a cut and paste example of using the Mojolicous bridge and waypoint route methods.  The full documentation for Mojolicous routes can be found at L<http://mojolicio.us/perldoc?Mojolicious/Guides/Routing>. To run this cookbook example, paste the following code into your mojolicous application startup subroutine.  Assuming your Mojolicous application is listening on http://localhost:3000, enter the following URL's into your browser after restarting Mojolicous.
+Mojolicious has an extremely powerful routing model. The following is a cut and paste example of using the Mojolicous bridge and waypoint route methods.  The full documentation for Mojolicous routes can be found at L<http://mojolicio.us/perldoc?Mojolicious/Guides/Routing>. To run this cookbook example, paste the following code into your mojolicous application startup subroutine.  Assuming your Mojolicous application is listening on http://localhost:3000, enter the following URL's into your browser after restarting Mojolicous.
 
   /foo
   /foo/bar
