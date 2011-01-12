@@ -80,3 +80,7 @@ h2. Presentations
 * "Mojolicious. The web in a box!":http://www.slideshare.net/sharifulin/mojolicious-the-web-in-a-box by Anatoly Sharifulin (Perlburg 2010)
 * "Mojo as a HTTP Client":http://www.slideshare.net/marcusramberg/mojo-as-aclient by Marcus Ramberg (October 2010)
 * "Mojolicious - A new hope":http://www.slideshare.net/marcusramberg/mojolicious-a-new-hope by Marcus Ramberg (London.pm 2010)
+
+h2. Powered by Mojolicious
+* "Mojolicio.us - Mojolicious Framework Website":http://mojolicio.us
+* "Check-Host - Website Monitoring and DNS Tools":http://check-host.net
