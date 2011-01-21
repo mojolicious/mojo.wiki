@@ -61,6 +61,29 @@ To make Mojolicious application run in CGI mode under Apache make sure your
 
 In this way you make Apache render static files from /public folder for you.
 
+=head3 Pretty "Web 2.0" URLs
+
+Nobody really likes URLs like C<www.mycompany.com/myapp.cgi/foo/bar>. Instead we want prefer seeing: C<www.mycompany.com/foo/bar>, they are much nicer to use. The following configuration will hide the fact that the application is running from a cgi. Particularly useful if your hosting environment forbids the use of C<ScriptAlias>.
+
+     ## .htaccess
+     RewriteEngine on
+     # Rewrite only if the request isn't for a real file, directory, or symlink.
+     RewriteCond %{REQUEST_FILENAME} !-f
+     RewriteCond %{REQUEST_FILENAME} !-l
+     RewriteCond %{REQUEST_FILENAME} !-d
+     RewriteRule ^(.*)$ myapp.cgi/$1 [L]
+
+     ## lib/MyApp.pm
+     sub startup {
+          my $self = shift;
+          # ... your start up and routes.
+          $self->hook( before_dispatch => sub {
+               my $self = shift;
+               # notice: url must be fully-qualified or absolute, ending in '/' matters.
+               $self->req->url->base(Mojo::URL->new(q{http://www.mycompany.com/});
+          });
+     }
+
 =head2 Apache/Shared Hosting
 
 We have a discussion on the mailinglist about setting up mojo in shared environments.
