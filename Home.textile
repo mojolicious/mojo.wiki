@@ -84,4 +84,4 @@ h2. Presentations
 h2. Powered by Mojolicious
 * "Mojolicio.us - Mojolicious Framework Website":http://mojolicio.us
 * "Check-Host - Website Monitoring and DNS Tools":http://check-host.net
-* "Norwegian Employer's association Year conference app":http://app.nho.no/
+* app.nho.no - "Norwegian Employer's association Year conference app":http://app.nho.no/
