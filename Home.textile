@@ -22,7 +22,7 @@ h3. Controller
 * [[Request data]] - accessing POST and GET parameters
 
 h3. Writing Plugins
-* "Available Hooks":http://mojolicio.us/perldoc?Mojolicious#hook; check out the "included plugins":http://search.cpan.org/dist/Mojolicious/ for examples.
+* "Available Hooks":http://mojolicio.us/perldoc?Mojolicious#hook; check out the "included plugins":http://mojolicio.us/perldoc?Mojolicious#plugin for examples.
 
 h3. Deployment
 * [[Apache|Apache deployment]]
