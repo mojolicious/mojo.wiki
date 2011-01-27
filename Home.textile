@@ -48,6 +48,7 @@ h3. Database
 * [[Database support]]
 * [[Using ORLite]]
 * [[Using CouchDB]]
+* [[Using MongoDB]]
 
 h3. Event Loops
 * [[Mojolicious and POE]]
