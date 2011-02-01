@@ -57,3 +57,49 @@ L<https://github.com/kraih/mojo/wiki/Routes-for-non-lite-apps>
 
 
     after_static_dispatch => sub { return if $_[0]->stash->{'mojo.rendered'}; CODE }
+
+=head2 Loading sessions and checking authentication using bridges
+
+This assumes you're using the Mojolicious::Plugin::Session plugin, backed by MojoX::Session
+
+    # place these two functions in a controller, assuming Auth.pm
+    sub check_session {
+        my $self = shift;
+        my $session = $self->stash->{'mojox-session'};
+        if($session->load) {
+            if($session->is_expired) {
+                $session->flush;
+                $session->create;
+            } else {
+                my $uid = $session->data('uid'); 
+                my $user;
+                if($uid && ($user = <load_your_user_here>)) {
+                    $self->stash->{'user'} = $user;
+                    $session->extend_expires;
+                    $session->flush;
+                }
+            }
+        } else {
+            $session->create;
+            $session->flush;
+        }
+    }
+    sub check_loggedin {
+        my $self = shift;
+
+        return 1 if($self->stash('user'));
+        # either render a template, or redirect
+        $self->render(template => 'auth/login') and return 0;
+        #$self->redirect_to('/login') and return 0;
+    }
+
+Then, in your main app file, you can do the following:
+
+    my $r = $self->routes->bridge('/')->to('auth#check_session');
+    my $routes_requiring_loggedin_user = $r->bridge('/')->to('auth#check_loggedin')
+
+    # login page/handler
+    $r->route('/auth/login')->to('auth#login');
+
+    # a profile page that needs ppl to be logged in
+    $routes_requiring_loggedin_user->route('/profile')->to('profile#index');
