@@ -28,16 +28,16 @@ And also you can do the following way using URL path.
      <VirtualHost *:80>
 
         ServerName somehost.com
-        ProxyPass /app1 http://localhost:3000/
-        ProxyPassReverse /app1 http://localhost:3000/
+        ProxyPass /app1 http://localhost:3000
+        ProxyPassReverse /app1 http://localhost:3000
 
     </VirtualHost>
 
     <VirtualHost *:80>
 
         ServerName somehost.com
-        ProxyPass /app2 http://localhost:3001/
-        ProxyPassReverse /app2 http://localhost:3001/
+        ProxyPass /app2 http://localhost:3001
+        ProxyPassReverse /app2 http://localhost:3001
 
     </VirtualHost>
 
