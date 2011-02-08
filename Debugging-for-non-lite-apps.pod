@@ -125,3 +125,20 @@ via CRTL+C, than
     perl hello/script/hello daemon --reload
 
 again. Everything should work fine than.
+
+
+=head2 STDERR Redirection to an Application's Log
+
+The C<warn> function is a simple and easy way to output errors from anywhere in an application. In many cases, it may be the only option (a library won't have access to the Mojo::Log object C<< $self->app->log >>). Unfortunately, these error messages won't appear in the Mojo application's log file. In some cases they may entirely disappear (FastCGI)!
+
+Solution: Create a C<SIG{__WARN__}> handle to redirecting warnings to the logger object. This particular implementation wraps the logger in such a way that the C<caller> information is preserved correctly. All C<warn>ed messages will be properly annotated with their calling information and emitted to the log file at the 'warn' level.
+
+    package MyApp;
+    sub startup {
+        my $self = shift;
+        $SIG{'__WARN__'} = sub {
+            unshift @_, $self->app->log;
+            goto $self->app->log->can('warn');
+        };
+        # Rest of startup...
+    }
