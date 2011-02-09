@@ -71,7 +71,7 @@ and the recieved message to all connected clients.
         my $id = sprintf "%s", $self->tx;
         $clients->{$id} = $self->tx;
     
-        $self->receive_message(
+        $self->on_message(
             sub {
                 my ($self, $msg) = @_;
     
@@ -89,7 +89,7 @@ and the recieved message to all connected clients.
             }
         );
 
-        $self->finished(
+        $self->on_finish(
             sub {
                 app->log->debug('Client disconnected');
                 delete $clients->{$id};
