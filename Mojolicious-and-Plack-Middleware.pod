@@ -17,7 +17,7 @@ C<use Plack::Builder;>
 
 =item *
 
-Replace the call to C<Mojolicious::Command-E<gt>start> at the end of the file with
+Replace the call to C<< Mojolicious::Command->start >> at the end of the file with
 the following:
 
     builder {
