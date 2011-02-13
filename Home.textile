@@ -37,7 +37,8 @@ h3. Examples
 * [[Websocket chat|Writing websocket chat using Mojolicious Lite]]
 
 h3. Plugins
-* "Available Hooks":http://mojolicio.us/perldoc?Mojolicious#hook; check out the "included plugins":http://mojolicio.us/perldoc?Mojolicious#plugin for examples.
+* "Available Plugins":http://mojolicio.us/perldoc?Mojolicious#plugin
+* "Available Hooks":http://mojolicio.us/perldoc?Mojolicious#hook
 
 h3. Porting legacy cgi
 * [[Porting CGI-Application]]
