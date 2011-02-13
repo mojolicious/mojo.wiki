@@ -6,7 +6,7 @@ h2. Mojolicious
 
 h3. Installation
 * [[Installation]]
-* [[Using https]]
+* [[https support]]
 
 h3. Introduction
 * [[A general overview on Mojolicious|Mojolicious overview]]
