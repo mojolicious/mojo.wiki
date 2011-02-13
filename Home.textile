@@ -12,14 +12,14 @@ h2. Mojolicious
 h3. Routing
 * [[Routes for non lite apps]]
 
+h3. Controller
+* [[Request data]] - accessing POST and GET parameters
+
 h3. Templating
 * [[Working with the templating system]]
 * [[Recipes for templates]]
 * [[Working with helpers]]
 * [[Relocating the static directory]]
-
-h3. Controller
-* [[Request data]] - accessing POST and GET parameters
 
 h3. Writing Plugins
 * "Available Hooks":http://mojolicio.us/perldoc?Mojolicious#hook; check out the "included plugins":http://mojolicio.us/perldoc?Mojolicious#plugin for examples.
