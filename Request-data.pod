@@ -65,6 +65,12 @@ Or, for multiple values:
 Calling C<$self-E<gt>req-E<gt>query_params> provides an instance of
 L<Mojo::Parameters>.
 
+=head3 Convert parameters to hash reference.
+
+You can convert parameters to hash reference data by C<to_hash()> of L<Mojo::Parameters>.
+
+    my $param = $self->req->body_params->to_hash;
+
 =head2 Further Reading
 
 L<http://corky.net/dotan/programming/mojolicious-request-parameters-example.html> - an even more verbose explanation
