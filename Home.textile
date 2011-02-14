@@ -115,3 +115,4 @@ h2. Powered by Mojolicious
 * "Check-Host - Website Monitoring and DNS Tools":http://check-host.net
 * app.nho.no - "Norwegian Employer's association Year conference app":http://app.nho.no/
 * "Frodio – Social Radio System":http://frodio.com
+* "MYDLjE (Alpha) - Web-presence rethought":https://github.com/kberov/MYDLjE
