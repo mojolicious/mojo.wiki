@@ -23,7 +23,7 @@ h3. Templating
 * [[Working with helpers]]
 * [[Relocating the static directory]]
 
-h3 Character Set
+h3. Character Set
 *[[UTF-8 Manipulation]]
 
 h3. Deployment
