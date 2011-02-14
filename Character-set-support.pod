@@ -1,6 +1,6 @@
 =encoding UTF-8
 
-=head1 Charater Set Support
+=head1 Character Set Support
 
 Generally, it is good that you always use UTF-8 as character set,
 but you can change character set by L<Mojolicious::Plugin::Charset>.
