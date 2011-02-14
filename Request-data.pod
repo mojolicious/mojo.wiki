@@ -71,6 +71,35 @@ You can convert parameters to hash reference data by C<to_hash()> of L<Mojo::Par
 
     my $param = $self->req->body_params->to_hash;
 
+=head3 HTTP Headers
+
+You can get L<Mojo::Headers> object by C<headers()> of L<Mojo::Message>.
+
+    my $headers = $self->req->headers;
+    my $content_type = $headers->content_type;
+
+There are many methods to get header value.
+
+    accept_language(), accept_ranges(), authorization(),
+    connection(), content_disposition(), content_length(),
+    content_range(), content_transfer_encoding(),
+
+    content_type(), cookie(), date(), expect(),
+    host(), if_modified_since(), last_modified(),
+    location(), origin(), proxy_authenticate(),
+
+    proxy_authorization(), range(), referrer(),
+    sec_websocket_key1(), sec_websocket_key2(),
+    sec_websocket_location(), sec_websocket_origin(),
+
+    sec_websocket_protocol(), server(),
+    transfer_encoding(), upgrade(), user_agent(),
+    www_authenticate()
+
+You can also get any header by C<header()> of L<Mojo::Headers>
+
+    my $x_forwarded_host = $self->req->headers->header('X-Forwarded-Host');
+
 =head2 Further Reading
 
 L<http://corky.net/dotan/programming/mojolicious-request-parameters-example.html> - an even more verbose explanation
