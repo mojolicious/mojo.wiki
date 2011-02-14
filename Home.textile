@@ -4,6 +4,8 @@ Welcome to the project wiki of Mojolicious - the web in a box framework written 
 
 h2. Mojolicious
 
+***
+
 h3. Installation
 * [[Installation]]
 
@@ -35,10 +37,6 @@ h3. Testing and Debugging
 * [[Testing]]
 * [[Debugging for non lite apps]]
 
-h3. Examples
-* [[Helpful-Code-Snippets]]
-* [[Websocket chat|Writing websocket chat using Mojolicious Lite]]
-
 h3. Plugins
 * "Available Plugins":http://mojolicio.us/perldoc?Mojolicious#plugin
 * "Available Hooks":http://mojolicio.us/perldoc?Mojolicious#hook
@@ -46,8 +44,18 @@ h3. Plugins
 h3. HTTPS Support
 * [[Installing https support|Using https]]
 
-h3. Porting legacy cgi
-* [[Porting CGI-Application]]
+h3. IPv6 Support
+* [[IPv6 support in Mojolicious]]
+
+h3. Examples
+* [[Helpful-Code-Snippets]]
+* [[Websocket chat|Writing websocket chat using Mojolicious Lite]]
+
+　
+
+h2. Related Topics
+
+***
 
 h3. Database
 * [[Database support]]
@@ -59,22 +67,35 @@ h3. Event Loops
 * [[Mojolicious and POE]]
 * [[Mojolicious and AIO]]
 
-h3. IPv6
-* [[IPv6 support in Mojolicious]]
-
 h3. IDE/Editor support
 * [[TextMate]]
 * [[Vim]]
 * [[Perl::Tidy|Perl-tidy]]
 * [[jEdit]]
 
+h3. Porting legacy cgi
+* [[Porting CGI-Application]]
+
+h2. Presentations
+* "Mojolicious - Web development rethought":http://www.slideshare.net/marcusramberg/mojolicious-3338291 by Marcus Ramberg (~ March 2010)
+* "Mojolicious":http://www.slideshare.net/norbu09/mojolicious-4055266 by Lenz Gschwendtner (~ May 2010)
+* "Mojolicious. The web in a box!":http://www.slideshare.net/sharifulin/mojolicious-the-web-in-a-box by Anatoly Sharifulin (Perlburg 2010)
+* "Mojo as a HTTP Client":http://www.slideshare.net/marcusramberg/mojo-as-aclient by Marcus Ramberg (October 2010)
+* "Mojolicious - A new hope":http://www.slideshare.net/marcusramberg/mojolicious-a-new-hope by Marcus Ramberg (London.pm 2010)
+
+　
+
 h2. Documentation translation
+
+***
+
 * "Japanese":http://wiki.livedoor.jp/mojolicious/
 
-h2. Contribution
-* [[Fork on github]]
-* [[Wiki and documentation]]
-* [[Newbie notes]]
+　
+
+h2. Support and Contribution
+
+***
 
 h2. Support
 * [[Example applications]]
@@ -84,12 +105,10 @@ h2. Support
 * "CPAN":http://search.cpan.org/dist/Mojo/
 * "IRC (#mojo on irc.perl.org)":irc://irc.perl.org/#mojo
 
-h2. Presentations
-* "Mojolicious - Web development rethought":http://www.slideshare.net/marcusramberg/mojolicious-3338291 by Marcus Ramberg (~ March 2010)
-* "Mojolicious":http://www.slideshare.net/norbu09/mojolicious-4055266 by Lenz Gschwendtner (~ May 2010)
-* "Mojolicious. The web in a box!":http://www.slideshare.net/sharifulin/mojolicious-the-web-in-a-box by Anatoly Sharifulin (Perlburg 2010)
-* "Mojo as a HTTP Client":http://www.slideshare.net/marcusramberg/mojo-as-aclient by Marcus Ramberg (October 2010)
-* "Mojolicious - A new hope":http://www.slideshare.net/marcusramberg/mojolicious-a-new-hope by Marcus Ramberg (London.pm 2010)
+h2. Contribution
+* [[Fork on github]]
+* [[Wiki and documentation]]
+* [[Newbie notes]]
 
 h2. Powered by Mojolicious
 * "Mojolicio.us - Mojolicious Framework Website":http://mojolicio.us
