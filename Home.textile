@@ -6,7 +6,6 @@ h2. Mojolicious
 
 h3. Installation
 * [[Installation]]
-* [[https support|Using https]]
 
 h3. Introduction
 * [[A general overview on Mojolicious|Mojolicious overview]]
@@ -42,6 +41,9 @@ h3. Examples
 h3. Plugins
 * "Available Plugins":http://mojolicio.us/perldoc?Mojolicious#plugin
 * "Available Hooks":http://mojolicio.us/perldoc?Mojolicious#hook
+
+h3. HTTPS Support
+* [[Installing https support|Using https]]
 
 h3. Porting legacy cgi
 * [[Porting CGI-Application]]
