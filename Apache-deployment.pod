@@ -1,6 +1,6 @@
 =head1 Apache deployment
 
-=head2 Apache/mod_proxy
+=head2 Apache/mod_proxy (Host name)
 
 If you want to deploy multiple applications, it is easy to use virtual-host and
 mod_proxy in Apache.
@@ -23,7 +23,9 @@ mod_proxy in Apache.
 
 Note that you must create subdomains for each applications in above way.
 
-And also you can do the following way using URL path.
+=head2 Apache/mod_proxy (Path)
+
+you can also do the following way using path.
 
      <VirtualHost *:80>
 
@@ -40,6 +42,24 @@ And also you can do the following way using URL path.
         ProxyPassReverse /app2 http://localhost:3001
 
     </VirtualHost>
+
+In this case not like using host name, you must set request base URL by yourself
+if the request is from proxy.
+
+    app->hook('before_dispatch' => sub {
+        my $self = shift;
+        
+        if (my $hosts = $self->req->headers->header('X-Forwarded-Host')) {
+            my $host = (split(/,/, $hosts))[0];
+            $host =~ s/^\s+//;
+            $host =~ s/\s+$//;
+            
+            ##### Proxy Path Setting (You must set this)  #####
+            my $path = '/app1';
+            
+            $self->req->url->base->host($host)->path->parse($path);
+        }
+    });
 
 =head2 Apache/CGI
 
