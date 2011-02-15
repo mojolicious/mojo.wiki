@@ -53,6 +53,12 @@ need to do a little extra work to load it in our t/ files:
    $t->get_ok('/myaction');
    done_testing;
 
+=head2 Run tests
+
+Run your script by C<test> from command line to command to run tests.
+
+    perl myapp.pl test
+
 =head2 Test config.
 
 When doing integration tests for your app, it can be useful to override parts of
