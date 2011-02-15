@@ -62,10 +62,11 @@ h2. Related Topics
 ***
 
 h3. Database
+* [[MySQL]]
+* [[ORLite|Using ORLite]]
+* [[CouchDB|Using CouchDB]]
+* [[MongoDB|Using MongoDB]]
 * [[Database support]]
-* [[Using ORLite]]
-* [[Using CouchDB]]
-* [[Using MongoDB]]
 
 h3. Event Loops
 * [[Mojolicious and POE]]
