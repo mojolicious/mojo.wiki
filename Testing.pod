@@ -238,6 +238,17 @@ directly in your test files.
 
     $t->app->log->level('error');
 
+=head2 Get application object
+
+If you want to get application object, it is a little difficult,
+so it is good that you set C<app> to application object, not application class.
+
+    use MyApp;
+    my $app = MyApp->new;
+
+    use Test::Mojo;
+    my $t = Test::Mojo->new(app => $app);
+
 =head1 SEE ALSO
 
 L<Test::Mojo>, L<Test::More>, examples under C<t/> in the L<Mojolicious>
