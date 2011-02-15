@@ -50,6 +50,7 @@ h3. IPv6 Support
 h3. Examples
 * [[Helpful-Code-Snippets]]
 * [[Websocket chat|Writing websocket chat using Mojolicious Lite]]
+* [[Example applications]]
 
 　
 
@@ -76,13 +77,6 @@ h3. IDE/Editor support
 h3. Porting legacy cgi
 * [[Porting CGI-Application]]
 
-h2. Presentations
-* "Mojolicious - Web development rethought":http://www.slideshare.net/marcusramberg/mojolicious-3338291 by Marcus Ramberg (~ March 2010)
-* "Mojolicious":http://www.slideshare.net/norbu09/mojolicious-4055266 by Lenz Gschwendtner (~ May 2010)
-* "Mojolicious. The web in a box!":http://www.slideshare.net/sharifulin/mojolicious-the-web-in-a-box by Anatoly Sharifulin (Perlburg 2010)
-* "Mojo as a HTTP Client":http://www.slideshare.net/marcusramberg/mojo-as-aclient by Marcus Ramberg (October 2010)
-* "Mojolicious - A new hope":http://www.slideshare.net/marcusramberg/mojolicious-a-new-hope by Marcus Ramberg (London.pm 2010)
-
 　
 
 h2. Documentation translation
@@ -98,7 +92,6 @@ h2. Support and Contribution
 ***
 
 h2. Support
-* [[Example applications]]
 * "Homepage":http://mojolicio.us/
 * "Mailing-List":http://groups.google.com/group/mojolicious?pli=1
 * "Twitter":http://twitter.com/kraih
@@ -109,6 +102,13 @@ h2. Contribution
 * [[Fork on github]]
 * [[Wiki and documentation]]
 * [[Newbie notes]]
+
+h2. Presentations
+* "Mojolicious - Web development rethought":http://www.slideshare.net/marcusramberg/mojolicious-3338291 by Marcus Ramberg (~ March 2010)
+* "Mojolicious":http://www.slideshare.net/norbu09/mojolicious-4055266 by Lenz Gschwendtner (~ May 2010)
+* "Mojolicious. The web in a box!":http://www.slideshare.net/sharifulin/mojolicious-the-web-in-a-box by Anatoly Sharifulin (Perlburg 2010)
+* "Mojo as a HTTP Client":http://www.slideshare.net/marcusramberg/mojo-as-aclient by Marcus Ramberg (October 2010)
+* "Mojolicious - A new hope":http://www.slideshare.net/marcusramberg/mojolicious-a-new-hope by Marcus Ramberg (London.pm 2010)
 
 h2. Powered by Mojolicious
 * "Mojolicio.us - Mojolicious Framework Website":http://mojolicio.us
