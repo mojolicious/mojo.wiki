@@ -28,6 +28,9 @@ h3. Character Set
 * [[UTF-8 Manipulation]]
 * [[Character Set Support]]
 
+h3. Development
+* [[Building application local environment]]
+
 h3. Deployment
 * [[Apache|Apache deployment]]
 * [[Mojolicious and Plack Middleware]]
