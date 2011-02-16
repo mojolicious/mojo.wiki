@@ -1,0 +1,54 @@
+=head1 MySQL
+
+MySQL is one of RDBMS(Relational Database Management System). In this, installation proccess is explained easily. 
+
+=head2 MySQL Installation
+
+B<CentOS:>
+
+    yum -y install mysql-server
+    yum -y install mysql
+    yum -y install mysql-libs
+    yum -y install mysql-devel
+
+(maybe mysql-libs is not needed toady)
+
+Start MySQL database server.
+
+    service mysqld start
+
+Connect to MySQL server
+
+    mysql
+
+Create database named "app1".
+
+    create database app1;
+
+Add database user named "app1".
+
+    GRANT ALL ON app1.* TO 'app1'@'localhost' IDENTIFIED BY 'FUETYR%@';
+
+=head2 DBI installation
+
+DBI is database interface module to access database from perl.
+
+    cpanm DBI
+
+See L<Building application local environment|https://github.com/kraih/mojo/wiki/Building-application-local-environment> about cpanm .
+
+=head2 DBD::mysql installation
+
+DBD::mysql is database driver to access MySQL server.
+
+    cpanm DBD::mysql
+
+=head2 Connect to MySQL server using DBI
+
+Connect to MySQL server "app1" database from perl.
+
+    use DBI;
+    my $database = 'app1';
+    my $user = 'app1';
+    my $password = 'FUETYR%@';
+    my $dbh = DBI->connect("DBI:mysql:$database", $user, $password);
