@@ -15,7 +15,7 @@ free to add them.
 
 A working protopype of a RESTful service for notes management
 
-=item * =item * L<http://github.com/VeroLom/FW>
+=item * L<http://github.com/VeroLom/FW>
 
 Actively developed Content Management System with AJAX/Module support
 =back
