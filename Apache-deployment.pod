@@ -46,20 +46,16 @@ you can also do the following way using path.
 In this case not like using host name, you must set request base URL by yourself
 if the request is from proxy.
 
-    app->hook('before_dispatch' => sub {
-        my $self = shift;
+    if (my $hosts = $self->req->headers->header('X-Forwarded-Host')) {
+        my $host = (split(/,/, $hosts))[0];
+        $host =~ s/^\s+//;
+        $host =~ s/\s+$//;
         
-        if (my $hosts = $self->req->headers->header('X-Forwarded-Host')) {
-            my $host = (split(/,/, $hosts))[0];
-            $host =~ s/^\s+//;
-            $host =~ s/\s+$//;
-            
-            ##### Proxy Path Setting (You must set this)  #####
-            my $path = '/app1';
-            
-            $self->req->url->base->host($host)->path->parse($path);
-        }
-    });
+        # Proxy Path setting
+        my $path = '/app1';
+        
+        $self->req->url->base->host($host)->port(80)->path->parse($path);
+    }
 
 =head2 Apache/CGI
 
