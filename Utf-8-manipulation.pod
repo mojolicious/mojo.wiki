@@ -24,7 +24,7 @@ to Perl internal string.
     # Parameter value of "foo" is Perl internal string
     my $foo = $self->req->param('foo');
 
-If you save it to data strage such as RDBMS, you must encode it
+If you save it to data storage such as RDBMS, you must encode it
 to byte string by C<encode()> of L<Encode>.
 
     use Encode 'encode';
