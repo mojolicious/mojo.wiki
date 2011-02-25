@@ -35,6 +35,7 @@ h3. Deployment
 * [[Apache|Apache deployment]]
 * [[Mojolicious and Plack Middleware]]
 * [[Disabling environment detection]]
+* [[Mojolicious on Dreamhost with FastCGI|Dreamhost]]
 
 h3. Testing and Debugging
 * [[Testing]]
@@ -77,6 +78,7 @@ h3. IDE/Editor support
 * [[Vim]]
 * [[Perl::Tidy|Perl-tidy]]
 * [[jEdit]]
+* [[Padre, The Perl IDE|Padre]]
 
 h3. Porting legacy cgi
 * [[Porting CGI-Application]]
