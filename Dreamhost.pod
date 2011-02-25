@@ -109,14 +109,20 @@ Now we need to give permission to execute it:
 
     [server]$ chmod +x app.pl
 
-Then we can test it using Mojolicious' internal web server: 
+We can test out Mojolicious application by typing:
+
+   [server]$ ./app.pl cgi
+
+This will output the rendered content right on the terminal and let you make sure the app is ok.
+
+We could also test it using Mojolicious' internal web server:
 
     [server]$ ./app.pl daemon
     Sat Sep 11 19:56:19 2010 info Mojo::Server::Daemon:363 [17141]: Server
     listening (http://*:3000)
     Server available at http://*:3000.
 
-We still cannot access it by sub-domain setup, but we can test it by pointing our browsers to http://server.dreamhost.com:3000 (where "server.dreamhost.com" is the DreamHost server where you logged in, B<NOT> your application's domain name).
+And point our browser to http://server.dreamhost.com:3000 (where "server.dreamhost.com" is the DreamHost server where you logged in, B<NOT> your application's domain name). You should note, however, that I<running daemons in your DreamHost shared account might conflict with Dreamhost's policy>, so you're advised against it. We keep this information here as it might be useful for those with a dedicated account.
 
 =head2 .htaccess file and Application
 
