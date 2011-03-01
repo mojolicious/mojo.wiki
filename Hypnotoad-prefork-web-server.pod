@@ -28,3 +28,20 @@ If you want to stop server immediately, send TERM signal
 to server porcess ID which is saved in pid file.
 
     cat hypnotoad.pid | xargs kill -TERM
+
+=head2 How to start server automatically after OS start.
+
+If you want to run server from root user,
+you switch application user and type C<hypnotoad> command.
+
+    su - appuser -c 'hypnotoad $HOME/webapp/myapp/myapp.pl'
+
+And you add this into OS startup config file such as rc.local
+
+    /etc/rc.d/rc.local
+
+
+
+
+
+
