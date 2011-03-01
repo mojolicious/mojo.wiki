@@ -1,0 +1,30 @@
+=head1 Hypnotoad Prefork Web Server
+
+L<Mojo::Server::Hypnotoad> is built-in prefork web server in production environment.
+C<hypnotoad> is command line interface to run Mojolicious application by L<Mojo::Server::Hypnotoad>.
+
+Note that L<Mojo::Server::Hypnotoad> and C<hypnotoad> is EXPERIMENTAL and might be changed without warnings.
+
+=head1 Management
+
+=head2 Start Server
+
+Start Server.
+
+    hypnotoad myapp.pl
+
+Server start on port 8080 by default.
+you can access it from web browser.
+
+    http://localhost:8080
+
+Process ID file is created in the same directory.
+
+    hypnotoad.pid
+
+=head2 Stop Server immediately
+
+If you want to stop server immediately, send TERM signal
+to server porcess ID which is saved in pid file.
+
+    cat hypnotoad.pid | xargs kill -TERM
