@@ -36,6 +36,7 @@ h3. Deployment
 * [[Mojolicious and Plack Middleware]]
 * [[Disabling environment detection]]
 * [[Mojolicious on Dreamhost with FastCGI|Dreamhost]]
+* [[Hypnotoad Prefork Web Server]]
 
 h3. Testing and Debugging
 * [[Testing]]
