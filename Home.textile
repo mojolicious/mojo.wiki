@@ -90,7 +90,7 @@ h2. Documentation translation
 
 ***
 
-* "Japanese":http://wiki.livedoor.jp/mojolicious/
+* "Japanese":https://github.com/yuki-kimoto/mojolicious-guides-japanese/wiki
 
 　
 
