@@ -37,6 +37,7 @@ h3. Deployment
 * [[Disabling environment detection]]
 * [[Mojolicious on Dreamhost with FastCGI|Dreamhost]]
 * [[Hypnotoad Prefork Web Server]]
+* [[Lighttpd Web Server]]
 
 h3. Testing and Debugging
 * [[Testing]]
