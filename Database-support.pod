@@ -12,20 +12,22 @@ decent number of modules it depends on. If that's not an issue for you that's
 totally fine, go ahead. If you need to keep an eye on your dependencies and your
 environment (like shared webspaces) you should choose a different option.
 
-=over 2
-
-=item * L<ORLite>
+=head2 L<ORLite>
 
 L<ORLite> is a small OR mapper based on SQLite, see the short introduction in this
 wiki.
 
-=item * L<http://couchdb.apache.org/>
+=head2 CouchDB
+
+L<http://couchdb.apache.org/>
 
 CouchDB is a nice option as Mojolicious is able to work with JSON well. Check
 out the documentation inside this wiki about examples of CouchDB and
 Mojolicious.
 
-=item * L<http://www.membase.org/>
+=head2 Membase
+
+L<http://www.membase.org/>
 
 Membase is a NoSQL database which basically is a memcache daemon with a
 persistent data layer. It supports clustering and replication. The membase
@@ -33,9 +35,16 @@ database uses the memcache protocol (binary and ascii) as API. Any memcache
 client will work.
 The feature set is limited so far.
 
-=item * L<http://code.google.com/p/redis/>
+=head2 Redis
+
+L<http://redis.io/>
 
 Redis is another NoSQL database which plays well with light frameworks. A
 pure Perl client is provided, too.
 
-=back
+=head2 Kyoto Cabinet and Kyoto Tycoon
+
+L<http://fallabs.com/kyotocabinet/>
+L<http://fallabs.com/kyototycoon/>
+
+Kyoto Cabinet and its database server Kyoto Tycoon may also be viable NoSQL databases. While there are no Perl bindings for the latter yet its RESTful HTTP interface can be easily accessed using Mojo.
