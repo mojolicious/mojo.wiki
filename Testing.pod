@@ -255,6 +255,13 @@ so it is good that you set C<app> to application object, not application class.
     use Test::Mojo;
     my $t = Test::Mojo->new(app => $app);
 
+=head2 Extract test failing line
+
+HTML output is very large, so test result is often unreadable. 
+You can extract test failing line using pipe and grep command.
+
+    perl myapp.pl test 2>&1 | grep line
+
 =head1 SEE ALSO
 
 L<Test::Mojo>, L<Test::More>, examples under C<t/> in the L<Mojolicious>
