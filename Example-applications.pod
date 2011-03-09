@@ -19,6 +19,10 @@ A working protopype of a RESTful service for notes management
 
 Actively developed Content Management System with AJAX/Module support
 
+=item * L<http://github.com/kberov/MYDLjE>
+
+Another Actively developed Content Management System
+
 =back
 
 
