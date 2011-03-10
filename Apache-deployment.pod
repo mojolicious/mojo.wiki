@@ -109,3 +109,6 @@ Nobody really likes URLs like C<www.mycompany.com/myapp.cgi/foo/bar>. Instead we
 We have a discussion on the mailinglist about setting up mojo in shared environments.
 
 L<https://groups.google.com/group/mojolicious/browse_thread/thread/6f17653fe30ab884>
+
+And here is the actual example working equally well with mod_fastcgi and mod_cgi:
+L<http://github.com/kberov/MYDLjE/blob/master/.htaccess>
