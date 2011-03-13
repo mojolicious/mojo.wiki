@@ -40,6 +40,23 @@ And you add this into OS startup config file such as rc.local
 
     /etc/rc.d/rc.local
 
+=head2 Access through proxy server
+
+In production deployment, generally proxy server is used to access hypnotoad server.
+The following is apache/mod_proxy config file example using virtual host.
+
+     <VirtualHost *:80>
+
+        ServerName app1.somehost.com
+        ProxyPass / http://localhost:8080/
+        ProxyPassReverse / http://localhost:8080/
+
+    </VirtualHost>
+
+See [[Apache deployment]] in detail.
+
+=head1 Tips
+
 =head2 Database connection problem in preforking
 
 If you connect to database before preforking server and you use the connection to execute SQL,
