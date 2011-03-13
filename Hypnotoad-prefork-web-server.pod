@@ -40,8 +40,115 @@ And you add this into OS startup config file such as rc.local
 
     /etc/rc.d/rc.local
 
+=head2 Database connection problem in preforking
 
+If you connect to database before preforking server and you use the connection to execute SQL,
+You see the following error in log or STDERR, for example, in MySQL.
 
+    MySQL server has gone away
 
+The most simple solution is that you connect to database after preforking server.
+so you can establish the following two rules.
 
+=over 4
 
+=item 1. you must not connect to database in C<startup> method.
+
+=item 2. Database initialization process must be written as default value of C<has> function or C<attr> method.
+
+=back
+
+The following is Mojolicious and Mojolicious::Lite example.
+
+B<Mojolicious>:
+
+    package MyApp;
+    use Mojo::Base 'Mojolicious';
+    
+    use DBI;
+    
+    has dbh => sub {
+        my $self = shift;
+        
+        my $data_source = "dbi:mysql:database=usertest";
+        my $user = "ken";
+        my $password = "ijdiuef";
+        
+        my $dbh = DBI->connect(
+            $data_source,
+            $user,
+            $password,
+            {RaiseError => 1}
+        );
+
+        return $dbh;
+    };
+    
+    sub startup {
+        my $self = shift;
+        
+        # You must not connect to database.
+
+        # Routes
+        my $r = $self->routes;
+
+        # Normal route to controller
+        $r->route('/welcome')->to('example#welcome');
+    }
+    
+    1;
+
+You use C<dbh> from controller.
+
+    package MyApp::Example;
+    use Mojo::Base 'Mojolicious::Controller';
+
+    # This action will render a template
+    sub welcome {
+        my $self = shift;
+        
+        my $dbh = $self->app->dbh;
+        
+        my $sth = $dbh->prepare('select * from table1');
+        
+        $sth->execute;
+        
+        $self->render_text('Hello');
+    }
+
+    1;
+
+B<Mojolicious::Lite>
+
+    use Mojolicious::Lite;
+    
+    use DBI;
+    
+    # You must not connect to database in this location
+
+    # dbh attribute
+    app->attr(dbh => sub {
+        my $self = shift;
+        
+        my $data_source = "dbi:mysql:database=test";
+        my $user = undef;
+        my $password = undef;
+        
+        my $dbh = DBI->connect($data_source, $user, $password);
+        
+        return $dbh;
+    });
+    
+    get '/' => sub {
+        my $self = shift;
+        
+        my $dbh = $self->app->dbh;
+        
+        my $sth = $dbh->prepare('select * from table1');
+        
+        $sth->execute;
+        
+        $self->render_text('Hello');
+    };
+    
+    app->start;
