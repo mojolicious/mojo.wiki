@@ -103,3 +103,9 @@ Then, in your main app file, you can do the following:
 
     # a profile page that needs ppl to be logged in
     $routes_requiring_loggedin_user->route('/profile')->to('profile#index');
+
+=head2 A good example of how to use waypoints
+
+my $articles = $r->waypoint('/articles')->to('articles#list'); 
+
+my $article = $articles->route('/:id')->to('#view');"
