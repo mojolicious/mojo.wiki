@@ -63,6 +63,7 @@ h3. Database
 * [[ORLite|Using ORLite]]
 * [[CouchDB|Using CouchDB]]
 * [[MongoDB|Using MongoDB]]
+* [[Redis|Using Redis]]
 * [[Database support]]
 
 h3. Form Data Validation
