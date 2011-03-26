@@ -1,1 +1,0 @@
-=head1 Using Redis in Mojolicious 
