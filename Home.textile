@@ -65,6 +65,9 @@ h3. Database
 * [[MongoDB|Using MongoDB]]
 * [[Database support]]
 
+h3. Form Data Validation
+* [[Validator::Custom]]
+
 h3. Event Loops
 * [[Mojolicious and POE]]
 * [[Mojolicious and AIO]]
