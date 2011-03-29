@@ -17,7 +17,7 @@ Mojo part.
 
 =item * L<Mojolicious::Lite> - Micro Framework for prototypes and small applications
 
-=item * L<Mojo::Client> - Async IO HTTP 1.1 And WebSocket Client
+=item * L<Mojo::UserAgent> - Async IO HTTP 1.1 And WebSocket Client
 
 =item * L<Mojo::DOM> - Minimalistic XML/HTML5 DOM Parser With CSS3 Selectors
 
