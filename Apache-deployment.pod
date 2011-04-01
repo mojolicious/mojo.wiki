@@ -23,6 +23,14 @@ mod_proxy in Apache.
 
 Note that you must create subdomains for each applications in above way.
 
+If you see apache "Service Temporarily Unavailable" error, SELinux mode is maybe set to "enforcing".
+Try to change mode or do setting properly.
+
+    vi /etc/selinux/config
+    
+    # Setting
+    SELINUX=disabled
+
 =head2 Apache/mod_proxy (Path)
 
 you can also do the following way using path.
