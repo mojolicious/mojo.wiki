@@ -100,8 +100,8 @@ C<b()> is shortcut of Mojo::ByteStream->new.
     $t->get_ok($url)
       ->status_is(200)
 
-If you want to post form data for test, specify Character set at second argument.
-All parameter names and values is converted from Perl internal string to byte string. 
+If you want to post form data for test, specify the Character set as the second argument.
+All parameter names and values are converted from Perl internal string to byte string. 
     
     # Test post request
     $t->post_form_ok('/foo', 'UTF-8' => {name => 'すずき'})
