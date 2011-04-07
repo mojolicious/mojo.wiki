@@ -103,7 +103,7 @@ Now lets change the URL a bit
 
 and a website not found (404) error should appear.
 
-In order to get some content beeing displayed, we have to create a "Test"
+In order to get some content being displayed, we have to create a "Test"
 controller that contains the "me" method.
 
 So create a file 
@@ -131,7 +131,7 @@ Hit the reload button or enter
 
     http://localhost:3000/test/me
 
-again and you shoud see the message "The me method from controller test is
+again and you should see the message "The me method from controller test is
 called!".
 
 
@@ -363,7 +363,7 @@ controller should look like this now:
     
     1;
 
-A bit offtopic:
+A bit off-topic:
 
 What are we doing here? We just use C<$self-E<gt>stash('id')> (e.g. paris) as
 the hash key to get a corresponding hash value from the C<%cities> hash. If the
@@ -374,7 +374,7 @@ as the "Cities" controller exists in memory, the data is save. All this won't
 work if you define the cities hash directly in one of the methods (e.g. the
 "show" method), as the hash would only be alive for the time the method is
 executed. In real live, you should use a database, of course, to save data
-permenantly!
+permanently!
 
 Enter:
 
@@ -438,7 +438,7 @@ The template file should look like this:
     <%= $our_data %>
     (Called from our HTML template!)
 
-Thats it! Now reload or enter 
+That's it! Now reload or enter 
 
     http://localhost:3000/cities/new_york.html
 
@@ -545,7 +545,7 @@ otherwise it would never match. The URL
     http://localhost:3000/cities/new/
 
 would (if done in wrong order) look for a city with the name "new", which is
-not what we want! So the order of routes is extremly important.
+not what we want! So the order of routes is extremely important.
 
 Now lets define a "new_form" method in our "Cities" controller:
 
@@ -583,7 +583,7 @@ So it doesn't work? It works. However, because of certain Perl limitations, the
 --reload option of our build-in server does not support this.
 
 Second trial: restart the development server manually, that means stop the
-server via CRTL+C, then
+server via CTRL+C, then
 
     perl hello/script/hello daemon --reload
 
@@ -628,7 +628,7 @@ a so called "get request" is processed. In this case, we just want to display
 a list of cities. Get requests are useful if you do NOT want to change the
 state of your data (RESTful behaviour).
 
-So let's modifiy the route:
+So let's modify the route:
 
     $r->route('/cities')->via('get')->to('cities#index');
 
@@ -702,7 +702,7 @@ In order to make the following example work, our daemon script needs to be resta
 without the --reload option, temporarily, since this setting doesn't allow persistent data.
 
 Again: restart the development server manually, that means stop the
-server via CRTL+C, then
+server via CTRL+C, then
 
     perl hello/script/hello daemon
 
@@ -897,7 +897,7 @@ a placeholder).
 =head2 ResourcefulRoutes Plugin
 
 In many cases, you have to create the same route structures again and again.
-Refering to the "cities" example above, you need routes
+Referring to the "cities" example above, you need routes
 
     - to list all cities,
     
@@ -1039,7 +1039,7 @@ examples.
 
 Here is an overview:
 
-    HTTP     URL (not including      Contoller   Method          Route Name
+    HTTP     URL (not including      Controller  Method          Route Name
     request  http://localhost:3000)
     method          
 
@@ -1077,7 +1077,7 @@ To make things a bit clearer, we now finalize our "hello" application.
 
 The routes are already working, so let's create an "edit_form" method in our
 "Cities" controller to read the existing data from our database (actually from
-our cities hash) and save that data in the stash to make it accessable from our
+our cities hash) and save that data in the stash to make it accessible from our
 template:
 
     sub edit_form {
