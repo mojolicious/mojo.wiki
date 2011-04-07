@@ -14,14 +14,14 @@ in all your script which contains UTF-8 string.
     my $name = "おおつか　たろう";
 
 This is basic convention in Perl,
-and you remember to save the srcipt as UTF-8.
+and you remember to save the script as UTF-8.
 
 =head2 Reqeust
 
-In L<Mojolicious>, all string which contains request is converted
-to Perl internal string.
+In L<Mojolicious>, all strings which contain requests are converted
+to Perl internal strings.
 
-    # Parameter value of "foo" is Perl internal string
+    # Parameter value of "foo" is a Perl internal string
     my $foo = $self->req->param('foo');
 
 If you save it to data storage such as RDBMS, you must encode it
@@ -31,7 +31,7 @@ to byte string by C<encode()> of L<Encode>.
     $foo = encode('UTF-8', $foo);
 
 Generally, you can use the DBD feature of converting Perl internal
-string to byte string if DBD provide that feature.
+string to byte string if the DBD provides that feature.
 
     # SQLite
     my $dbh = DBI->connect($data_source, undef, undef, {sqlite_unicode => 1});
@@ -45,7 +45,7 @@ not after connecting to database.
 =head2 Rendering
 
 In HTML rendering, Perl internal string is automatically converted
-to UTF-8 byte string, and it is good that Character set is specify
+to UTF-8 byte string, and it is good that Character set is specified
 in HTML header by "http-equiv" attribute.
     
     get '/' => 'index';
