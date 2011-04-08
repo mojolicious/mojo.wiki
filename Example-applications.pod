@@ -15,13 +15,16 @@ free to add them.
 
 A working protopype of a RESTful service for notes management
 
+
 =item * L<http://github.com/VeroLom/FW>
 
-Actively developed Content Management System with AJAX/Module support
+Actively developed ERP system with AJAX/Module support
+
 
 =item * L<http://github.com/kberov/MYDLjE>
 
-Another Actively developed Content Management System
+Actively developed Content Management System
+
 
 =back
 
