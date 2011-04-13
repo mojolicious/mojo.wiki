@@ -23,6 +23,8 @@ Mojolicious and Mojolicious::Lite).
 The syntax errors in templates suck, because they don't show the generated Perl
 code
 
+=back
+
 =cut
 
 === How does the modules in a Mojolicious (NOT LITE) application relate to one another? ===
@@ -47,3 +49,15 @@ and what is the $stuff that is passed (the stash ref?)
 
 In other words, could someone walk me through the lifecycle from the receipt of a http request through using a controller?
 Thanks!
+
+=head2 Mr. Muskrat's notes
+
+=over
+
+=item * 
+
+It took me forever to find the L<Mojolicious::Renderer>, L<Mojolicious::Plugin::EpRenderer>, and L<Mojolicious::Plugin::EplRenderer> docs. It didn't occur to me to look for them in L<Mojolicious>. I kept going back to L<Mojolicous::Guides::Rendering> so can you add them to it as well?
+
+=back
+
+=cut
