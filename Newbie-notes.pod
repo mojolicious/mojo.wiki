@@ -58,6 +58,26 @@ Thanks!
 
 It took me forever to find the L<Mojolicious::Renderer>, L<Mojolicious::Plugin::EpRenderer>, and L<Mojolicious::Plugin::EplRenderer> docs. It didn't occur to me to look for them in L<Mojolicious>. I kept going back to L<Mojolicous::Guides::Rendering> so can you add them to it as well?
 
+=item *
+
+Based on the docs, setting the mode in the startup method should be enough to turn off debug level logging.
+
+```perl
+$self->mode('production');
+```
+
+Yet after adding that every page access spews three lines:
+
+    debug Mojolicious::Plugin::RequestTimer:XXX
+    debug Mojolicious::Routes:XXX
+    debug Mojolicious::Plugin::RequestTimer:XXX
+
+After much trial and error, the only way that I could consistently get the debug messages to go away was to set the MOJO_MODE environment variable in my script.
+
+```perl
+$ENV{MOJO_MODE} = 'production';
+```
+
 =back
 
 =cut
