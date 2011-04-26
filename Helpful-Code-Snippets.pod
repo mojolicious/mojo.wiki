@@ -60,6 +60,8 @@ L<https://github.com/kraih/mojo/wiki/Routes-for-non-lite-apps>
 
 =head2 Loading sessions and checking authentication using bridges
 
+B<This example has been more or less obsoleted since the existance of> L<Mojolicious::Plugin::Authentication>, B<which basically does all this for you, but I'll leave the example here if you want a DIY approach :)> 
+
 This assumes you're using the Mojolicious::Plugin::Session plugin, backed by MojoX::Session
 
     # place these two functions in a controller, assuming Auth.pm
