@@ -108,6 +108,6 @@ Then, in your main app file, you can do the following:
 
 =head2 A good example of how to use waypoints
 
-my $articles = $r->waypoint('/articles')->to('articles#list'); 
+    my $articles = $r->waypoint('/articles')->to('articles#list'); 
 
-my $article = $articles->route('/:id')->to('#view');"
+    my $article = $articles->route('/:id')->to('#view');"
