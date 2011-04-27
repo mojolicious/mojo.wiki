@@ -7,7 +7,7 @@ to the C<on_tick> event handler of L<Mojo::IOLoop>.
     use POE;
 
     # Connect POE with Mojolicious
-    Mojo::IOLoop->singleton->on_tick(sub { POE::Kernel->run_one_timeslice });
+    Mojo::IOLoop->recurring(0 => sub { POE::Kernel->run_one_timeslice });
 
     get '/' => sub {...};
 
