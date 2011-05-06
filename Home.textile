@@ -116,3 +116,4 @@ h3. Powered by Mojolicious
 * "Frodio – Social Radio System":http://frodio.com
 * "YellowBot - Yellow Pages":http://yellowbot.com
 * "Mobile NTB news":http://m.ntb.no - Mobile news reader for norwegian journalists.
+* "Etnogenez":http://www.etnogenez.ru/ – Russian Literary Series
