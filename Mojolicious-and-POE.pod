@@ -1,18 +1,13 @@
 =head2 Mojolicious and POE
 
-Using Mojolicious together with any sane event loop is absolutely trivial thanks
-to the C<recurring> event handler of L<Mojo::IOLoop>.
+Connecting Mojolicious and POE is just as easy as connecting it with AnyEvent.
 
-    use Mojolicious::Lite;
-    use POE;
+  use Mojolicious::Lite;
+  use POE;
 
-    # Connect POE with Mojolicious
-    Mojo::IOLoop->recurring(0 => sub { POE::Kernel->run_one_timeslice });
+  # Connect POE with Mojolicious
+  Mojo::IOLoop->recurring(0 => sub { POE::Kernel->run_one_timeslice });
 
-    get '/' => sub {...};
+  get '/' => sub {...};
 
-    app->start;
-
-Thats all.
-
-    ./myapp.pl daemon
+  app->start;
