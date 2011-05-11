@@ -1,0 +1,24 @@
+=head2 Mojolicious and AnyEvent
+
+Using Mojolicious together with any sane event loop is absolutely trivial thanks
+to the C<recurring> event handler of L<Mojo::IOLoop>
+
+  #!/usr/bin/env perl
+  use AnyEvent;
+  use Mojo::IOLoop;
+  use Mojolicious::Lite;
+
+  # Timer example
+  my $t = 0;
+  my $w =
+    AnyEvent->timer(after => 0, interval => '0.01', cb => sub { $i = time });
+  get '/' => sub { shift->render_text("Time of last tick: $t") };
+
+  # Connect Mojo::IOLoop with AnyEvent
+  Mojo::IOLoop->recurring(sub { AnyEvent->one_event });
+
+  app->start;
+
+Thats all, just remember that AnyEvent needs an active timer at all times, so C<one_event> won't block.
+
+  ./myapp.pl daemon
