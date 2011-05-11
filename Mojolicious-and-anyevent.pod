@@ -15,7 +15,7 @@ to the C<recurring> event handler of L<Mojo::IOLoop>
   get '/' => sub { shift->render_text("Time of last tick: $t") };
 
   # Connect Mojo::IOLoop with AnyEvent
-  Mojo::IOLoop->recurring(sub { AnyEvent->one_event });
+  Mojo::IOLoop->recurring(0 => sub { AnyEvent->one_event });
 
   app->start;
 
