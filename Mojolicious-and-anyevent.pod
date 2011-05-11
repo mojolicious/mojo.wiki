@@ -4,9 +4,9 @@ Using Mojolicious together with any sane event loop is absolutely trivial thanks
 to the C<recurring> event handler of L<Mojo::IOLoop>
 
   #!/usr/bin/env perl
+  use AnyEvent;
   use Mojo::IOLoop;
   use Mojolicious::Lite;
-  use AnyEvent;
 
   # Timer example
   my $t = 0;
