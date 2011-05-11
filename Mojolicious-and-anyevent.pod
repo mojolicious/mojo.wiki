@@ -11,7 +11,7 @@ to the C<recurring> event handler of L<Mojo::IOLoop>
   # Timer example
   my $t = 0;
   my $w =
-    AnyEvent->timer(after => 0, interval => '0.01', cb => sub { $i = time });
+    AnyEvent->timer(after => 0, interval => '0.01', cb => sub { $t = time });
   get '/' => sub { shift->render_text("Time of last tick: $t") };
 
   # Connect Mojo::IOLoop with AnyEvent
