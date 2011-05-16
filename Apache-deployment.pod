@@ -23,6 +23,10 @@ mod_proxy in Apache.
 
 Note that you must create subdomains for each applications in above way.
 
+and use MOJO_REVERSE_PROXY environment variable, redirect_to method can write absolute URL right.
+
+    export MOJO_REVERSE_PROXY=1
+
 If you see apache "Service Temporarily Unavailable" error, SELinux mode is maybe set to "enforcing".
 Try to change mode or do setting properly.
 
@@ -51,21 +55,20 @@ you can also do the following way using path.
 
     </VirtualHost>
 
-In this case not like using host name, you must set request base URL by yourself
-if the request is from proxy.
+and use MOJO_REVERSE_PROXY environment variable, redirect_to method can write absolute URL right.
+
+    export MOJO_REVERSE_PROXY=1
+
+In this case not like using host name, you must set request base URL path by yourself.
 
     app->hook('before_dispatch' => sub {
         my $self = shift;
         
-        if (my $hosts = $self->req->headers->header('X-Forwarded-Host')) {
-            my $host = (split(/,/, $hosts))[0];
-            $host =~ s/^\s+//;
-            $host =~ s/\s+$//;
-            
+        if ($self->req->headers->header('X-Forwarded-Host')) {
             ### Proxy Path setting ###
             my $path = '/app1';
             
-            $self->req->url->base->host($host)->port(80)->path->parse($path);
+            $self->req->url->base->path->parse($path);
         }
     });
 
