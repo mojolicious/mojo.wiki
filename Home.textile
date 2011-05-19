@@ -45,6 +45,7 @@ h3. Testing and Debugging
 h3. Plugins
 * "Available Plugins":http://mojolicio.us/perldoc?Mojolicious#plugin
 * "Available Hooks":http://mojolicio.us/perldoc?Mojolicious#hook
+* [[Creating new Plugins]]
 
 h3. HTTPS Support
 * [[Installing https support|Using https]]
