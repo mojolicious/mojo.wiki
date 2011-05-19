@@ -2,6 +2,8 @@ h2. Projects using Mojolicious
 * "Mojolicio.us - Mojolicious Framework Website":http://mojolicio.us
 * "Bootylite - A simple file based blog":https://github.com/memowe/Bootylite
 * "Tweetylicious - a Twitter-like microblogging app in just one file":https://github.com/garu/tweetylicious
+* "Quelology - book series and translations":http://faui2k3.org:3333/ "(source)":https://github.com/moritz/quelology/
+
 
 h2. Companies using Mojolicious
 * "Check-Host - Website Monitoring and DNS Tools":http://check-host.net
