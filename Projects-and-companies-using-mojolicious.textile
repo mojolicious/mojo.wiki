@@ -10,3 +10,4 @@ h2. Companies using Mojolicious
 * "YellowBot - Yellow Pages":http://yellowbot.com
 * "Mobile NTB news":http://m.ntb.no - Mobile news reader for norwegian journalists.
 * "Etnogenez":http://www.etnogenez.ru/ – Russian Literary Series
+* "Verio":http://verio.com/ - Web services
