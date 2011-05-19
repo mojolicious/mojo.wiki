@@ -1,0 +1,40 @@
+=head1 Creating new Plugins
+
+Plugins are powerful in Mojolicious. You can add and change provided functionality by nearly all means.
+
+In Mojolicious Lite they are started by using ...
+
+  plugin 'my_plugin', foo => 'bar;
+
+... and in Mojolicious by using ...
+
+   $app->plugin('my_plugin', foo => 'bar');
+
+They have nearly always a similar structure:
+
+  package Mojolicious::Plugin::MyPlugin;
+  use Mojo::Base 'Mojolicious::Plugin';
+
+  sub register {
+    my ($self, $app, $param) = @_;
+    # This stuff is executed, when the plugin is loaded
+  };
+
+  1;
+
+=head2 Pitfalls
+
+B<register> is executed each time the plugin is loaded as described above.
+This can result in unexpected behaviour, if you register a plugin multiple times.
+If you are not sure if there is already a functionality provided you need, check for that
+before you load the plugin.
+
+If the plugin in question provides a helper 'myplugin_get' you need and you are not sure, if your application has
+already loaded the plugin, check for:
+
+  unless (exists $app->renderer->helpers->{'myplugin_get'}) {
+    $app->plugin('my_plugin')
+  };
+
+As you can register a plugin with different parameters, plugins can provide different functionality.
+So if you are not perfectly sure if a function is already there - check for it.
