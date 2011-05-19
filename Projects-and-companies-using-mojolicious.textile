@@ -1,5 +1,8 @@
-h2. Projects and Companies using Mojolicious
+h2. Projects using Mojolicious
 * "Mojolicio.us - Mojolicious Framework Website":http://mojolicio.us
+* "Bootylite - A simple file based blog":https://github.com/memowe/Bootylite
+
+h2. Companies using Mojolicious
 * "Check-Host - Website Monitoring and DNS Tools":http://check-host.net
 * app.nho.no - "Norwegian Employer's association Year conference app":http://app.nho.no/
 * "Frodio – Social Radio System":http://frodio.com
