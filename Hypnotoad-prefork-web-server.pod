@@ -3,8 +3,6 @@
 L<Mojo::Server::Hypnotoad> is built-in prefork web server in production environment.
 C<hypnotoad> is command line interface to run Mojolicious application by L<Mojo::Server::Hypnotoad>.
 
-Note that L<Mojo::Server::Hypnotoad> and C<hypnotoad> is EXPERIMENTAL and might be changed without warnings.
-
 =head1 Management
 
 =head2 Start Server
