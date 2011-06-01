@@ -9,6 +9,7 @@ h3. Installation
 
 h3. Introduction
 * [[A general overview on Mojolicious|Mojolicious overview]]
+* [[FAQ for the Impatient]]
 
 h3. Routing
 * [[Routes for non lite apps]]
