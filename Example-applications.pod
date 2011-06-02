@@ -44,11 +44,11 @@ A photo booth application which uses Mojolicious
 
 =item * L<http://github.com/vti/bootylicious>
 
-Bootylicious is a one-file weblog on Mojo steroids
+Bootylicious was a one-file weblog on Mojo steroids and, sadly, became unmaintained.
 
-=item * L<http://github.com/memowe/contenticious>
+=item * L<http://github.com/memowe/bootylite>
 
-A simple file based content management system on Mojo steroids
+A more minimalistic and simplified Bootylicious.
 
 =item * L<http://github.com/shoorick/mojowka>
 
