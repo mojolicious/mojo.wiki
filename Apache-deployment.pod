@@ -23,9 +23,13 @@ mod_proxy in Apache.
 
 Note that you must create subdomains for each applications in above way.
 
-and use MOJO_REVERSE_PROXY environment variable, redirect_to method can write absolute URL right.
+and set MOJO_REVERSE_PROXY environment variable to C<1>, redirect_to method can write absolute URL right.
 
-    export MOJO_REVERSE_PROXY=1
+    # Application Class
+    sub starup {
+        my $self = shift;
+        $ENV{MOJO_REVERSE_PROXY} = 1;
+    }
 
 If you see apache "Service Temporarily Unavailable" error, SELinux mode is maybe set to "enforcing".
 Try to change mode or do setting properly.
@@ -55,9 +59,13 @@ you can also do the following way using path.
 
     </VirtualHost>
 
-and use MOJO_REVERSE_PROXY environment variable, redirect_to method can write absolute URL right.
+and set MOJO_REVERSE_PROXY environment variable to C<1>, redirect_to method can write absolute URL right.
 
-    export MOJO_REVERSE_PROXY=1
+    # Application Class
+    sub starup {
+        my $self = shift;
+        $ENV{MOJO_REVERSE_PROXY} = 1;
+    }
 
 In this case not like using host name, you must set request base URL path by yourself.
 
