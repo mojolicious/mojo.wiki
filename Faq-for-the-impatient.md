@@ -20,17 +20,18 @@ I have a wildcard route like this: `"/bo/(*folder)" => sub { ... }` and it seems
 
 First, check all answers by running: `./myapp.pl routes`
 
+
+### Best Solution
+
+<@sri> anyway solution is 
+    get '/bo/(*folder)' => {folder=> 'default-value-or-undef'} => sub {...}
+
+and replace `undef` with whatever default value you want for `args`
+
 ### Naive Solution
 
     get '/bo'           => \&bo_action;
     get '/bo/(*folder)' => \&bo_action;
-
-### Elegant Solution
-
-<@sri> anyway solution is 
-    get '/bo/(*args)' => {args => undef} => sub {...}
-
-and replace `undef` with whatever default value you want for `args`
 
 ### Other Solutions
 
