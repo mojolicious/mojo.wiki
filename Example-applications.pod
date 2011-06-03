@@ -34,6 +34,10 @@ Actively developed Content Management System
 
 =over 4
 
+=item * L<https://github.com/tempire/app-dirserve/blob/master/dirserve>
+
+App::Dirserve serves and navigates listings of static directory trees
+
 =item * L<https://github.com/diegok/Leguminous>
 
 A POD viewer for the current directory
