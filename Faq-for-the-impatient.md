@@ -36,6 +36,10 @@ and replace `undef` with whatever default value you want for `args`
 
 (provided by MisterHatt and moritz) involve using regexes of Waypoints. Not for the impatient.
 
+## does app->() method chain?
+
+It certainly does in the most common M::Lite action:
+    app->secret('signed-cookie-password')->start;
 
 
 
