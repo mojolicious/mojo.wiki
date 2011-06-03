@@ -32,6 +32,9 @@ First, check all answers by running: `./myapp.pl routes`
 
 and replace `undef` with whatever default value you want for `args`
 
+### Other Solutions
+
+(provided by MisterHatt and moritz) involve using regexes of Waypoints. Not for the impatient.
 
 
 
