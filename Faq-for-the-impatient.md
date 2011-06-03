@@ -27,7 +27,9 @@ First, check all answers by running: `./myapp.pl routes`
 
     get '/bo/(*folder)' => {folder=> 'default-value-or-undef'} => sub {...}
 
-and replace `undef` with whatever default value you want for `args`
+This solution is best because:
+1. It allows you to specify a default value for the optional path if not provided instead of writing more code for this
+2. You dont write 2 routes each times you have a path with optional part.
 
 ### Naive Solution
 
