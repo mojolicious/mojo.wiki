@@ -14,3 +14,4 @@ h2. Companies using Mojolicious
 * "Etnogenez":http://www.etnogenez.ru/ – Russian Literary Series
 * "Verio":http://verio.com/ - Web services
 * "ActiveState":http://www.activestate.com
+* "Linode":http://www.linode.com - Virtual Server provider that uses Mojolicious internally
