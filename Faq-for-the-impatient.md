@@ -10,7 +10,12 @@ Assuming `$self` is an instance of [Mojolicious::Controller](http://mojolicio.us
 
 ## I need to create a URL that has the same IP number as the incoming request but I need to change the port to 3001 instead of the port 3000 that the incoming request came on.  
 
-    $c->req->url->clone->port(3000)->to_abs
+     $self->req->url->clone->to_abs->port(3001);
+     <@sri> perldoc Mojo::URL
+     <@sri> the url you get is the absolute incoming url in its relative form with base part store in the base attribute
+     <@sri> so you have to clone it, make it absolute and then adjust it to your needs
+     <@sri> dump the url object after clone
+     <@sri> i think that will illustrate it best
 
 ## How do you get the parts of the route which matched a wildcard?
 
