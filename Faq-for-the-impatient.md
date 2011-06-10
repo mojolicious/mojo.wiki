@@ -8,6 +8,10 @@ Assuming `$self` is an instance of [Mojolicious::Controller](http://mojolicio.us
 ## How do I specify the port for the Mojolicious daemon?
 `perl startapp.pl daemon --listen=http://*:$port`
 
+## I need to create a URL that has the same IP number as the incoming request but I need to change the port to 3001 instead of the port 3000 that the incoming request came on.  
+
+    $c->req->url->clone->port(3000)->to_abs
+
 ## How do you get the parts of the route which matched a wildcard?
 
 Look [here](http://mojolicio.us/perldoc/Mojolicious/Guides/Routing)
