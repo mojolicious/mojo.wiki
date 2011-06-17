@@ -119,7 +119,7 @@ Nobody really likes URLs like C<www.mycompany.com/myapp.cgi/foo/bar>. Instead we
           $self->hook( before_dispatch => sub {
                my $self = shift;
                # notice: url must be fully-qualified or absolute, ending in '/' matters.
-               $self->req->url->base(Mojo::URL->new(q{http://www.mycompany.com/});
+               $self->req->url->base(Mojo::URL->new(q{http://www.mycompany.com/}));
           });
      }
 
