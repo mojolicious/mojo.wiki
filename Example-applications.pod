@@ -38,7 +38,7 @@ Actively developed Content Management System
 
 App::Dirserve serves and navigates listings of static directory trees
 
-=item * L<https://github.com/diegok/Leguminous>
+=item * L<https://github.com/mfontani/Leguminous>
 
 A POD viewer for the current directory
 
