@@ -15,4 +15,4 @@ h2. Companies using Mojolicious
 * "Verio":http://verio.com/ - Web services
 * "ActiveState":http://www.activestate.com
 * "Linode":http://www.linode.com - Virtual Server provider that uses Mojolicious internally
-* Manikaran Power Ltd. uses an online bid management system written using Mojolicious
+* Manikaran Power Ltd. uses a bid management system written using Mojolicious
