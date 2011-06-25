@@ -1,5 +1,21 @@
 =head1 Apache deployment
 
+=head2 Apache/mod_proxy Preamble
+
+It is important for you to note that the Apache2 modules mod_proxy and
+mod_proxy_http must be enabled.
+
+a2enmod proxy
+a2enmod proxy_http
+
+It is also important to set permissions for proxying for security purposes,
+below is an example.
+
+<Proxy *>
+  Order allow,deny
+  Allow from all
+</Proxy>
+
 =head2 Apache/mod_proxy (Host name)
 
 If you want to deploy multiple applications, it is easy to use virtual-host and
