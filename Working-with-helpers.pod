@@ -12,8 +12,23 @@ To use this helper you add a block of code to your template(s)
 
   <%== myhelper  %>
  
-When you display the page you should see the phrase 'I am your helper!' displayed in your browser. You can install as many helpers as you want as long as they have unique names.
+When you display the page you should see the phrase 'I am your helper!' displayed in your browser. You can install as many helpers as you want as long as they have unique names.  Helpers are just like subs, you can pass in arguements from the template.  For example
 
+   $self->helper(myhelper => sub { 
+      my $self = shift;
+      my $name = shift || "your";
+      return 'I am $name helper!' 
+   });
+
+Then in the template you would have:
+
+  <%== myhelper("Bob's") %>
+
+When you display the page, you should see the phrase
+
+   I am Bob's helper!
+
+displayed in your browser.
 
 Another way to use helpers is to install them as a plugin. A plugin needs 
 to be registered before use  Registering and using plugins requires 4 steps.
