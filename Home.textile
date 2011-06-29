@@ -64,7 +64,8 @@ h2. Related Topics
 h3. Database
 * [[MySQL]]
 * [[ORLite|Using ORLite]]
-* [[CouchDB|Using CouchDB]]
+* [[CouchDB|Using CouchDB and Mojolicious]]
+* [[CouchDB and Mojo::UserAgent|Using-CouchDB-and-Mojo::UserAgent]]
 * [[MongoDB|Using MongoDB]]
 * [[Redis|Using Redis]]
 * [[Database support]]
