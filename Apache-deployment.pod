@@ -5,8 +5,8 @@
 It is important for you to note that the Apache2 modules mod_proxy and
 mod_proxy_http must be enabled.
 
-     a2enmod proxy
-     a2enmod proxy_http
+     LoadModule proxy_module lib/httpd/mod_proxy.so
+     LoadModule proxy_http_module lib/httpd/mod_proxy_http.so
 
 It is also important to set permissions for proxying for security purposes,
 below is an example.
@@ -69,7 +69,7 @@ you can also do the following way using path.
 
     <VirtualHost *:80>
 
-        ServerName somehost.com
+        ServerName someOtherHost.com
         ProxyPass /app2 http://localhost:3001
         ProxyPassReverse /app2 http://localhost:3001
 
@@ -99,7 +99,7 @@ In this case not like using host name, you must set request base URL path by you
 =head2 Apache/CGI
 
 To make Mojolicious application run in CGI mode under Apache make sure your
-.htaccess file looks like following:
+httpd.conf or .htaccess file looks like following:
 
      AddHandler cgi-script .cgi
      Options +ExecCGI
