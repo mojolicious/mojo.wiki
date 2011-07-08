@@ -65,11 +65,6 @@ you can also do the following way using path.
         ProxyPass /app1 http://localhost:3000
         ProxyPassReverse /app1 http://localhost:3000
 
-    </VirtualHost>
-
-    <VirtualHost *:80>
-
-        ServerName someOtherHost.com
         ProxyPass /app2 http://localhost:3001
         ProxyPassReverse /app2 http://localhost:3001
 
