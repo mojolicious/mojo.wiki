@@ -16,3 +16,4 @@ h2. Companies using Mojolicious
 * "ActiveState":http://www.activestate.com
 * "Linode":http://www.linode.com - Virtual Server provider that uses Mojolicious internally
 * "Manikaran Power":http://www.manikaranpowerltd.in - uses a Mojolicious-based bid management system
+* "MeeTV":http://meetv.no/ - A scandinavian TV Guide
