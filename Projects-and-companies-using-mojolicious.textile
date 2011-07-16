@@ -3,8 +3,9 @@ h2. Projects using Mojolicious
 * "Bootylite - A simple file based blog":https://github.com/memowe/Bootylite
 * "Tweetylicious - a Twitter-like microblogging app in just one file":https://github.com/garu/tweetylicious
 * "Quelology - book series and translations":http://faui2k3.org:3333/ " (source)":https://github.com/moritz/quelology/
-* "remOcular - Your Eyes in the cloud":http://www.remocular.org
-* "Extopus - The Monitoring Aggregator":http:/www.extopus.org
+* "remOcular - Your Eyes in the cloud":http://www.remocular.org ("source":https://github.com/oetiker/remocular)
+* "Extopus - The Monitoring Aggregator":http:/www.extopus.org ("source":https://github.com/oetiker/extopus)
+* "dbToria - A Generic Enduser Database Frontend":http://www.dbtoria.org ("source":https://github.com/oetiker/dbtoria)
 
 h2. Companies using Mojolicious
 * "Check-Host - Website Monitoring and DNS Tools":http://check-host.net
