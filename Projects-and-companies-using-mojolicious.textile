@@ -2,8 +2,9 @@ h2. Projects using Mojolicious
 * "Mojolicio.us - Mojolicious Framework Website":http://mojolicio.us
 * "Bootylite - A simple file based blog":https://github.com/memowe/Bootylite
 * "Tweetylicious - a Twitter-like microblogging app in just one file":https://github.com/garu/tweetylicious
-* "Quelology - book series and translations":http://faui2k3.org:3333/ "(source)":https://github.com/moritz/quelology/
-
+* "Quelology - book series and translations":http://faui2k3.org:3333/ " (source)":https://github.com/moritz/quelology/
+* "remOcular - Your Eyes in the cloud":http://www.remocular.org
+* "Extopus - The Monitoring Aggregator":http:/www.extopus.org
 
 h2. Companies using Mojolicious
 * "Check-Host - Website Monitoring and DNS Tools":http://check-host.net
@@ -17,3 +18,4 @@ h2. Companies using Mojolicious
 * "Linode":http://www.linode.com - Virtual Server provider that uses Mojolicious internally
 * "Manikaran Power":http://www.manikaranpowerltd.in - uses a Mojolicious-based bid management system
 * "MeeTV":http://meetv.no/ - A scandinavian TV Guide
+* "OETIKER+PARTNER AG":http://it.oetiker.ch - Custom and Open Source Software
