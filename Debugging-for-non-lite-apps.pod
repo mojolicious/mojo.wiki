@@ -13,9 +13,9 @@ Switch to the app folder
 
     cd test
 
-You can now start the server
+You can now start the Morbo development server
 
-    perl script/test daemon --reload
+    morbo script/test
     Server available at http://*:3000
 
 Enter
@@ -103,28 +103,6 @@ again and enter
     http://localhost:3000/
 
 and debug log messages should immediately appear in the console window.
-
-
-=head2 Syntax errors
-
-If you start the Mojolicious server with the reload option
-
-   perl test/script/test daemon --reload
-
-files are usually updated if you make any changes (e.g. in template or
-controller files).
-
-However, because of certain Perl limitations, there might be problems
-Mojolicious can't recover from, e.g. - removing methods from the controller
-(error occurs when Mojolicious tries to dispatch to the missing (and no longer
-needed) controller method instead of delivering the corresponding template)
-
-Solution: Restart the development server manually, that means stop the server
-via CRTL+C, than
-
-    perl hello/script/hello daemon --reload
-
-again. Everything should work fine than.
 
 
 =head2 STDERR Redirection to an Application's Log
