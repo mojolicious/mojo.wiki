@@ -74,14 +74,14 @@ The hello.pm file contains the following route
 which acts as kind of a fallback default route.
 
 
-You can now start the server
+You can now start the Morbo development server
 
-    perl hello/script/hello daemon --reload
+    morbo hello/script/hello
 
     Server available at http://*:3000
 
-and start playing around. The reload option makes sure that changes in your
-files are recognized by the server eliminating the need to restart.
+and start playing around. Morbo notices changes in your
+files, eliminating the need to restart the app manually.
 
 
 Enter 
