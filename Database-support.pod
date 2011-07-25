@@ -61,5 +61,42 @@ Although SQL::Abstract looks like having much more dependencies, they are needed
 You can build a Mojolicious plugin and use it in your application. The MYDLjE CMS (L<https://github.com/kberov/MYDLjE>) has a pretty good example. 
 See L<https://github.com/kberov/MYDLjE/blob/master/perl/lib/MYDLjE/Plugin/DBIx.pm> 
 and L<https://github.com/kberov/MYDLjE/blob/master/perl/lib/MYDLjE/M.pm>.
-  
 
+=head2 DBIx::Custom
+
+L<DBIx::Custom> is light-weight DBI wrapper like L<DBIx::Simple>, but more flexible.
+    
+    # Connect
+    my $dbi = DBIx::Custom->connect(dsn => "dbi:SQLite:dbname=$database");
+    
+    # Insert
+    $dbi->insert({title => 'Perl', author => 'Ken'}, table  => 'book');
+    
+    # Update
+    $dbi->update({title => 'Perl'}, table  => 'book', where  => {id => 5});
+    
+    # Delete
+    $dbi->delete(table => 'book', where => {author => 'Ken'});
+    
+    # Select
+    my $result = $dbi->select(table  => 'book', where  => {author => 'Ken'});
+    my $rows = $result->all;
+
+L<DBIx::Custom> support model.
+
+    my $book = $dbi->create_model(table => 'book', primary_key => 'id');
+    $book->insert({title => 'Perl', author => 'Ken'});
+    $book->update({title => 'Perl'}, id => 1);
+    $book->delete(id => 1);
+    my $reuslt = $book->select(where => {author => 'Ken'});
+
+You can specify where conditions very flexibly.
+
+    my $result = $book->select(
+        where => [
+            ['and', 'title like :title', 'price > :price'],
+            {title => '%Perl%', price => 2000}
+        ]
+    );
+
+And there are various useful functionalities. See also L<DBIx::Custom::Guide>.
