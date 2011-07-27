@@ -167,3 +167,45 @@ B<Mojolicious::Lite>
     };
     
     app->start;
+
+=head2 DBIx::Connector
+
+Best way to to solve database connection problem in preforking is using L<DBIx::Connector>. L<DBIx::Connector> is database connection manager. Even if database connection is closed, the connection is automatically reconnected.
+
+    my $connector = DBIx::Connector->new(
+        "dbi:mysql:database=$database",
+        $user,
+        $password,
+    );
+
+    my $dbh = $connector->dbh;
+
+Some L<DBI> wrapper modules support L<DBIx::Connector>.
+
+L<DBIx::Custom> support L<DBIx::Connector>.
+
+    my $connector = DBIx::Connector->new(
+        "dbi:mysql:database=$database",
+        $user,
+        $password,
+        {
+            %{DBIx::Custom->new->default_dbi_option},
+            mysql_enable_utf8 => 1
+        }
+    );
+    my $dbi = DBIx::Custom->connect(connector => $connector);
+
+
+
+
+
+
+
+  
+
+
+
+
+ 
+
+
