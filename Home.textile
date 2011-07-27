@@ -75,8 +75,6 @@ h3. Form Data Validation
 
 h3. Event Loops
 * [[Mojolicious and AnyEvent]]
-* [[Mojolicious and POE]]
-* [[Mojolicious and AIO]]
 
 h3. IDE/Editor support
 * [[TextMate]]
