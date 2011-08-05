@@ -21,3 +21,4 @@ h2. Companies using Mojolicious
 * "Manikaran Power":http://www.manikaranpowerltd.in - uses a Mojolicious-based bid management system
 * "MeeTV":http://meetv.no/ - A scandinavian TV Guide
 * "OETIKER+PARTNER AG":http://it.oetiker.ch - Custom and Open Source Software
+* "Insurgent+Software":http://www.insurgentsoftware.com
