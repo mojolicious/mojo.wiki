@@ -1,7 +1,7 @@
-
 =head1 The way to install newer version perl
 
-If you use CentOS, perl version is 5.8.x. Mojolicious don't support 5.8.x . you need install newer version perl.
+If you use CentOS, perl version is 5.8.x. Mojolicious doesn't support perl 5.8.x . You will need to install a newer version of perl.
+
 Use C<perlbrew>. It is easy to install perl to user directory.
 
 =head2 Download perlbrew
