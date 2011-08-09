@@ -15,7 +15,7 @@ Similarly to the param method in L<CGI>, you can call param without any argument
      }
    };
 
- Note that the C<param> method of L<Mojolicious::Controller> lets you access parameters from 3 sources:
+Note that the C<param> method of L<Mojolicious::Controller> lets you access parameters from 3 sources:
 
 1 - GET parameters (from the query string part of the url)
 
