@@ -16,7 +16,7 @@ in all your scripts which contain UTF-8 strings.
 This is basic convention in Perl,
 and you remember to save the script as UTF-8.
 
-=head2 Reqeust
+=head2 Request
 
 In L<Mojolicious>, all strings which contain requests are converted
 to Perl internal strings.
@@ -25,12 +25,12 @@ to Perl internal strings.
     my $foo = $self->req->param('foo');
 
 If you save it to data storage such as RDBMS, you must encode it
-to byte string by C<encode()> of L<Encode>.
+to a byte string by using C<encode()> from the L<Encode> module.
 
     use Encode 'encode';
     $foo = encode('UTF-8', $foo);
 
-Generally, you can use the DBD feature of converting Perl internal
+Generally, you can use the DBD feature of converting a Perl internal
 string to byte string if the DBD provides that feature.
 
     # SQLite
@@ -39,14 +39,13 @@ string to byte string if the DBD provides that feature.
     # MySQL
     my $dbh = DBI->connect($data_source, $user, $password, {mysql_enable_utf8 => 1});
 
-It is good that this setting is done when connecting to database,
-not after connecting to database.
+Please note, that this setting shall to done upon connecting to the database, not in the middle of a connection.
 
 =head2 Rendering
 
-In HTML rendering, Perl internal string is automatically converted
-to UTF-8 byte string, and it is good that Character set is specified
-in HTML header by "http-equiv" attribute.
+In HTML rendering, Perl internal strings are automatically converted
+to UTF-8 byte strings. The character set should be specified
+in HTML header "http-equiv" attribute.
     
     get '/' => 'index';
     app->start;
@@ -66,17 +65,17 @@ in HTML header by "http-equiv" attribute.
 
 =head2 JSON configuration file
 
-When you read configuration from configuration file as JSON by C<json_config> plugin,
-the data is converted from UTF-8 byte string to Perl internal string,
-so you remember to save configuration file as UTF-8.
+When you read configuration from a configuration file as JSON using the C<json_config> plugin,
+the data is converted from a UTF-8 byte string to a Perl internal string,
+so remember to save the configuration file as UTF-8.
 
     # Load JSON configuration file
     plugin 'json_config';
 
 =head2 JSON Rendering
 
-When you render JSON data, the data is converted from Perl internal string to UTF-8 byte string,
-so the strings which data contains must be UTF-8.
+When you render JSON data, the data is converted from Perl internal strings to UTF-8 byte strings,
+so all strings provided to the renderer must be Perl internal strings (not preencoded to UTF-8 or another charset).
 
     # JSON rendering
     $self->render_json($data);
