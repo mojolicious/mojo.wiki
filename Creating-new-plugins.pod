@@ -4,11 +4,13 @@ Plugins are powerful in Mojolicious. You can add and change provided functionali
 
 In Mojolicious Lite they are started by using ...
 
-  plugin 'my_plugin', foo => 'bar;
+  plugin 'MyPlugin', foo => 'bar;
 
 ... and in Mojolicious by using ...
 
-   $app->plugin('my_plugin', foo => 'bar');
+   $app->plugin('MyPlugin', foo => 'bar');
+
+... whereas (foo => 'bar') are the parameters the MyPlugin is initialized.
 
 They have nearly always a similar structure:
 
@@ -21,6 +23,36 @@ They have nearly always a similar structure:
   };
 
   1;
+
+=head2 Helper
+
+The most common way to provide additional functionality is by establishing helper methods for your Mojolicious app.
+Inside the register method of your plugin, you can define simple helpers as follows:
+
+  sub register {
+    my ($self, $app, $param) = @_;
+    $app->helper(
+           think => sub {
+                  return '.o0(' . pop . ')';
+                });
+  };
+
+This adds a helper, that can be called from your Mojolicious app or from any controller inside your app.
+In a simple Mojolicious::Lite app, you could write:
+
+  use Mojolicious::Lite;
+
+  get '/(*foo)' => sub {
+    my $self = shift;
+    $self->render(text => $self->think( $self->stash('foo')));
+  };
+
+  app->start;
+
+=head2 Types
+
+    $mojo->types->type('xrd' => 'application/xrd+xml');
+
 
 =head2 Pitfalls
 
