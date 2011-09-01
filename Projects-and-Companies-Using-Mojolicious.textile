@@ -24,3 +24,4 @@ h2. Companies using Mojolicious
 * "OETIKER+PARTNER AG":http://it.oetiker.ch - Custom and Open Source Software
 * "Insurgent Software":http://www.insurgentsoftware.com - uses Mojolicious::Lite for all applications.
 * "Craigslist":http://craigslist.com - Internal tools
+* "Opera":http://opera.com
