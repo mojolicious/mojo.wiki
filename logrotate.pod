@@ -2,7 +2,7 @@
 
 Log C<production.log> increase little by little after you application is deployed in production environment.
 
-If you want to maintain production log on C<CentOS>,
+If you want to maintain production log on C<CentOS>, C<Debian>, C<Ubuntu> and C<Fedora>,
 it is easy to use C<logrotate>.
 
 You create C<logrotate> config file in your application directory(in this example, webapp)
@@ -13,7 +13,7 @@ You create C<logrotate> config file in your application directory(in this exampl
     vi logrotate.conf
 
 The following setting is one example. Current log is copied to ohter file once per week. Logs before 12 weeks
-is deleted.
+are deleted.
 
     /home/ken/webapp/log/production.log {
       weekly
@@ -26,6 +26,6 @@ Let's register the command which execute rotation to C<crontab>.
 
     crontab -e
 
-You write the folloing setting.
+You write the following setting.
 
     0 0 * * * /usr/sbin/logrotate -s $HOME/webapp/logrotate/logrotate.status $HOME/webapp/logrotate/logrotate.conf
