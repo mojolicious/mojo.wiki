@@ -61,6 +61,9 @@ h3. Examples
 
 h2. Related Topics
 
+h3. Log maintenance
+* [[logrotate]]
+
 h3. Database
 * [[MySQL]]
 * [[ORLite|Using ORLite]]
