@@ -1,4 +1,4 @@
-h2. Projects using Mojolicious
+h2. Projects
 * "Mojolicio.us - Mojolicious Framework Website":http://mojolicio.us
 * "Bootylite - A simple file based blog":https://github.com/memowe/Bootylite
 * "Tweetylicious - a Twitter-like microblogging app in just one file":https://github.com/garu/tweetylicious
@@ -9,7 +9,7 @@ h2. Projects using Mojolicious
 * "FakeCall.net - Helping polite introverts get their productivity back":http://www.fakecall.net
 * "TVS":https://github.com/ispyhumanfly/tvs - An auto-syndicated news portal.
 
-h2. Companies using Mojolicious
+h2. Companies
 * "Check-Host - Website Monitoring and DNS Tools":http://check-host.net
 * app.nho.no - "Norwegian Employer's association Year conference app":http://app.nho.no/
 * "Frodio – Social Radio System":http://frodio.com
