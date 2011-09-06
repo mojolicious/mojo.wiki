@@ -1,8 +1,7 @@
 h1. Welcome to the Mojolicious wiki!
 
-These pages contain documentation from users, for users.
-Become part of the project and contribute new documentation wherever you can.
-Make sure to also check out the "official tutorial and guides":http://mojolicio.us/perldoc if you haven't already!
+These pages contain documentation from users, for users. Become part of the project and contribute new documentation wherever you can.
+And don't forget to also check out the "official tutorial and guides":http://mojolicio.us/perldoc if you haven't already!
 
 h3. Users
 * [[Projects and Companies using Mojolicious]]
