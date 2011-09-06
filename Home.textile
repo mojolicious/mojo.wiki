@@ -7,6 +7,9 @@ h2. Mojolicious
 h3. Installation
 * [[Installation]]
 
+h3. Users
+* [[Projects and Companies using Mojolicious]]
+
 h3. Introduction
 * [[A general overview on Mojolicious|Mojolicious overview]]
 * [[FAQ for the Impatient]]
@@ -113,6 +116,3 @@ h3. Presentations
 * "Mojolicious. The web in a box!":http://www.slideshare.net/sharifulin/mojolicious-the-web-in-a-box by Anatoly Sharifulin (Perlburg 2010)
 * "Mojo as a HTTP Client":http://www.slideshare.net/marcusramberg/mojo-as-aclient by Marcus Ramberg (October 2010)
 * "Mojolicious - A new hope":http://www.slideshare.net/marcusramberg/mojolicious-a-new-hope by Marcus Ramberg (London.pm 2010)
-
-h3. Powered by Mojolicious
-* [[Projects and Companies using Mojolicious]]
