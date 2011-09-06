@@ -4,11 +4,11 @@ Welcome to the project wiki of Mojolicious - the web in a box framework written 
 
 h2. Mojolicious
 
-h3. Installation
-* [[Installation]]
-
 h3. Users
 * [[Projects and Companies using Mojolicious]]
+
+h3. Installation
+* [[Installation]]
 
 h3. Introduction
 * [[A general overview on Mojolicious|Mojolicious overview]]
