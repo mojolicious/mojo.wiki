@@ -1,6 +1,6 @@
 h1. Welcome to the Mojolicious wiki!
 
-Welcome to the project wiki of Mojolicious - the web in a box framework written in pure Perl 5 without any dependencies except Perl 5.8.7.
+These pages contain documentation from users, for users. Become part of the project and contribute new documentation wherever you can!
 
 h3. Users
 * [[Projects and Companies using Mojolicious]]
