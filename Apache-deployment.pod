@@ -134,8 +134,6 @@ Nobody really likes URLs like C<www.mycompany.com/myapp.cgi/foo/bar>. Instead we
           });
      }
 
-=head2 Apache/mod_perl
-
 =head2 Apache/mod_perl (PSGI/Plack)
 
 C<mod_perl> is a good example for a L<PSGI> adapter that is used without
