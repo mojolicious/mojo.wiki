@@ -80,6 +80,7 @@ Simple search interface using REST and JSON for Apache Solr, an enterprise searc
 
 =head2 Websocket applications
 
+The following examples don't work out of the box or are related to older version of Mojolicious. Use this code as references but read the current documentation!
 
 =over 4
 
