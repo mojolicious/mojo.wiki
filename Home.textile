@@ -101,8 +101,8 @@ h3. Support
 * "Homepage":http://mojolicio.us/
 * "Mailing-List":http://groups.google.com/group/mojolicious?pli=1
 * "Twitter":http://twitter.com/kraih
-* "CPAN":http://search.cpan.org/dist/Mojo/
-* "IRC (#mojo on irc.perl.org)":irc://irc.perl.org/#mojo
+* "CPAN":http://search.cpan.org/dist/Mojo/ 
+* "IRC (#mojo on irc.perl.org)":irc://irc.perl.org/#mojo #mojo (irc.perl.org)
 
 h3. Contribution
 * [[Fork on github]]
