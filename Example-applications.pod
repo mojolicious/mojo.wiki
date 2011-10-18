@@ -26,6 +26,11 @@ Actively developed ERP system with AJAX/Module support
 Actively developed Content Management System
 
 
+=item * L<https://github.com/plu/github-meets-cpan>
+
+Mashup between Github and MetaCPAN: L<http://www.github-meets-cpan.com>
+
+
 =back
 
 
