@@ -54,8 +54,42 @@ This solution is best because:
 It certainly does in the most common M::Lite action:
     app->secret('signed-cookie-password')->start;
 
+## How do I grow an app?
+
+Starting a Mojolicious::Lite prototype from scratch and growing it into a well structured Mojolicious application is a simple process. A Lite app is a single file which will sprout in 3 ways. First an inflate command will extract the inline templates and layout and place them into templates and templates/layout directories. Next, the logic of the script file will go into the startup method of an Application class. Finally, a simple starter script will invoke your application class. An optional fourth step is to extend/replace the default Mojolicious controller. All of these steps are covered in L<WELL_STRUCTURED_APPLICATION>.
+
+in other words -  app-> in lite is the same thing as $self in    sub startup {}
 
 
+## How do I dump all the form data?
+
+( https://github.com/kraih/mojo/wiki/Request-data )
+ my $param = $self->req->body_params->to_hash;
+
+## Where do I go to read more about templating?
+
+https://metacpan.org/module/Mojolicious::Guides::Rendering
+
+## How do I force a Mojolicious::Lite script into CGI mode?
+
+`app->start('cgi');`
+
+## Cant you pass extra values to render?
+
+https://metacpan.org/module/Mojolicious::Lite#Stash-and-templates
+shows you how:
+
+  # /bar
+  get '/bar' => sub {
+    my $self = shift;
+    $self->stash(one => 23);
+    $self->render('baz', two => 24);
+  };
+
+  __DATA__
+
+  @@ baz.html.ep
+  The magic numbers are <%= $one %> and <%= $two %>.
 
 
 
