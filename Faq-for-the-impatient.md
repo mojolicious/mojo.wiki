@@ -78,8 +78,8 @@ https://metacpan.org/module/Mojolicious::Guides::Rendering
 
 https://metacpan.org/module/Mojolicious::Lite#Stash-and-templates
 shows you how:
+```
 
-  # /bar
   get '/bar' => sub {
     my $self = shift;
     $self->stash(one => 23);
@@ -90,8 +90,4 @@ shows you how:
 
   @@ baz.html.ep
   The magic numbers are <%= $one %> and <%= $two %>.
-
-
-
-
-
+```
