@@ -25,3 +25,4 @@ h2. Companies
 * "Insurgent Software":http://www.insurgentsoftware.com - uses Mojolicious::Lite for all applications.
 * "Craigslist":http://craigslist.com - Internal tools
 * "Opera":http://opera.com
+* "Scalable Informatics Inc.":http://scalableinformatics.com/
