@@ -4,21 +4,18 @@
 
 MojoX::Redis can be used for asynchronous communication with Redis.
 
-    $redis = MojoX::Redis->new;
+    $redis = MojoX::Redis->new(ioloop => Mojo::IOLoop->new);
 
-    $redis->set(test => "test_ok")
-    ->get(test => sub {
-        my ($redis, $result) = @_;
+    $redis->set(test => "test_ok")->get(
+        test => sub {
+            my ($redis, $result) = @_;
 
-        die $redis->error unless defined $result;
+            die $redis->error unless defined $result;
 
-        print qq|"result" = "|, $result->[0], qq|"\n|;
-        $redis->ioloop->stop;
-    })->start;
-
-If you are planning to use MojoX::Redis in Mojolicious' daemon mode, create MojoX::Redis instance with C<ioloop> attr:
-    
-    my $redis = MojoX::Redis->new(ioloop => Mojo::IOLoop->new);
+            print qq|"result" = "|, $result->[0], qq|"\n|;
+            $redis->ioloop->stop;
+        }
+    )->start;
 
 =head2 Blocking using Redis
 
