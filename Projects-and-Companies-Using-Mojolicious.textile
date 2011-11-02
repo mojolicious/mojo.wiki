@@ -26,3 +26,4 @@ h2. Companies
 * "Craigslist":http://craigslist.com - Internal tools
 * "Opera":http://opera.com
 * "Scalable Informatics Inc.":http://scalableinformatics.com/
+* "ABBYY Language Services":http://abbyy-ls.com/
