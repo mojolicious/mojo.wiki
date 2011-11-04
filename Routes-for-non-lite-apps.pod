@@ -62,7 +62,7 @@ the official Mojolicious Routing Guide!
 
 When you create a mojolicious (non lite) app through
 
-    mojo generate app hello
+    mojo generate app Hello
 
 a hello.pm file is created in the /hello/lib folder.
 
