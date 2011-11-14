@@ -49,6 +49,30 @@ In a simple Mojolicious::Lite app, you could write:
 
   app->start;
 
+=head2 Hooks
+
+Hooks can be used to make your plugin extensible by other plugins or to alter the content flow in a specific way in your app.
+You can emit a hook in your plugin by using the C<emit_hook> or C<emit_hook_reverse> methods of L<Mojolicious::Plugins>.
+
+  sub register {
+    my ($self, $app, $param) = @_;
+    my $string = 'Hello World!';
+    $c->app->plugins->emit_hook(
+      'before_rendering_hello_world' => ($c, \$string));
+    return $c->render_text($string);
+  };
+
+In your app or another plugin you can run the hook by using the C<hook> method of your app instance:
+
+  app->hook('before_rendering_hello_world' => sub {
+    my $c = shift;
+    my $string_ref = shift;
+    $$string_ref =~ s/e/a/;
+    return;
+  });
+
+All hooks are applied in the order they subscribed to the event. You are only able to differ between this normal order or the reversed order.
+
 =head2 Types
 
     $mojo->types->type('xrd' => 'application/xrd+xml');
