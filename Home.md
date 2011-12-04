@@ -117,3 +117,4 @@ And don't forget to also check out the [official tutorial and guides](http://moj
 * [Mojolicious. The web in a box!](http://www.slideshare.net/sharifulin/mojolicious-the-web-in-a-box) by Anatoly Sharifulin (Perlburg 2010)
 * [Mojo as a HTTP Client](http://www.slideshare.net/marcusramberg/mojo-as-aclient) by Marcus Ramberg (October 2010)
 * [Mojolicious - A new hope](http://www.slideshare.net/marcusramberg/mojolicious-a-new-hope) by Marcus Ramberg (London.pm 2010)
+* [Почему Mojolicious?](http://www.slideshare.net/sharifulin/mojolicious-7970067) by Anatoly Sharifulin (YAPC::Russia 2011)
