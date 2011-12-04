@@ -1,39 +1,41 @@
-h1. Welcome to the Mojolicious wiki!
+# Welcome to the Mojolicious wiki!
 
 These pages contain documentation from users, for users. Become part of the project and contribute new documentation wherever you can.
 And don't forget to also check out the "official tutorial and guides":http://mojolicio.us/perldoc if you haven't already!
 
-h3. Users
+![Mojo Classes](https://github.com/marcusramberg/mojo-classes/raw/e9ea8f04196e5e81df7d58a093b6be8057c5f567/Mojolicious%20Classes.jpg)
+
+### Users
 * [[Projects and Companies using Mojolicious]]
 
-h3. Installation
+### Installation
 * [[Installation]]
 
-h3. Introduction
+### Introduction
 * [[A general overview on Mojolicious|Mojolicious overview]]
 * [[FAQ for the Impatient]]
 
-h3. Routing
+### Routing
 * [[Routes for non lite apps]]
 
-h3. Controller
+### Controller
 * [[Request data]] - accessing POST and GET parameters
 
-h3. Templating
+### Templating
 * [[Working with the templating system]]
 * [[Recipes for templates]]
 * [[Working with helpers]]
 * [[Relocating the static directory]]
 
-h3. Character Set
+### Character Set
 * [[UTF-8 Manipulation]]
 * [[Character Set Support]]
 
-h3. Development
+### Development
 * [[Building application local environment]]
 * [[The way to install newer version perl]]
 
-h3. Deployment
+### Deployment
 * [[Apache|Apache deployment]]
 * [[Mojolicious and Plack Middleware]]
 * [[Disabling environment detection]]
@@ -41,32 +43,32 @@ h3. Deployment
 * [[Hypnotoad Prefork Web Server]]
 * [[Deploying on Lighttpd with FastCGI]]
 
-h3. Testing and Debugging
+### Testing and Debugging
 * [[Testing]]
 * [[Debugging for non lite apps]]
 
-h3. Plugins
+### Plugins
 * "Available Plugins":http://mojolicio.us/perldoc?Mojolicious#plugin
 * "Available Hooks":http://mojolicio.us/perldoc?Mojolicious#hook
 * [[Creating new Plugins]]
 
-h3. HTTPS Support
+### HTTPS Support
 * [[Installing https support|Using https]]
 
-h3. IPv6 Support
+### IPv6 Support
 * [[IPv6 support in Mojolicious]]
 
-h3. Examples
+### Examples
 * [[Helpful-Code-Snippets]]
 * [[Websocket chat|Writing websocket chat using Mojolicious Lite]]
 * [[Example applications]]
 
-h2. Related Topics
+### Related Topics
 
-h3. Log maintenance
+### Log maintenance
 * [[logrotate]]
 
-h3. Database
+### Database
 * [[MySQL]]
 * [[ORLite|Using ORLite]]
 * [[CouchDB and Mojolicious|Using CouchDB]]
@@ -75,41 +77,41 @@ h3. Database
 * [[Redis|Using Redis]]
 * [[Database support]]
 
-h3. Form Data Validation
+### Form Data Validation
 * [[Validator::Custom]]
 
-h3. Event Loops
+### Event Loops
 * [[Mojolicious and AnyEvent]]
 
-h3. IDE/Editor support
+### IDE/Editor support
 * [[TextMate]]
 * [[Vim]]
 * [[Perl::Tidy|Perl-tidy]]
 * [[jEdit]]
 * [[Padre, The Perl IDE|Padre]]
 
-h3. Porting legacy cgi
+### Porting legacy cgi
 * [[Porting CGI-Application]]
 
-h2. Documentation translation
+## Documentation translation
 
 * "Japanese":https://github.com/yuki-kimoto/mojolicious-guides-japanese/wiki
 
-h2. Support and Contribution
+## Support and Contribution
 
-h3. Support
+### Support
 * "Homepage":http://mojolicio.us/
 * "Mailing-List":http://groups.google.com/group/mojolicious?pli=1
 * "Twitter":http://twitter.com/kraih
 * "CPAN":http://search.cpan.org/dist/Mojo/ 
 * "IRC (#mojo on irc.perl.org)":irc://irc.perl.org/#mojo #mojo (irc.perl.org)
 
-h3. Contribution
+### Contribution
 * [[Fork on github]]
 * [[Wiki and documentation]]
 * [[Newbie notes]]
 
-h3. Presentations
+### Presentations
 * "Mojolicious - Web development rethought":http://www.slideshare.net/marcusramberg/mojolicious-3338291 by Marcus Ramberg (~ March 2010)
 * "Mojolicious":http://www.slideshare.net/norbu09/mojolicious-4055266 by Lenz Gschwendtner (~ May 2010)
 * "Mojolicious. The web in a box!":http://www.slideshare.net/sharifulin/mojolicious-the-web-in-a-box by Anatoly Sharifulin (Perlburg 2010)
