@@ -1,7 +1,7 @@
 # Welcome to the Mojolicious wiki!
 
 These pages contain documentation from users, for users. Become part of the project and contribute new documentation wherever you can.
-And don't forget to also check out the "official tutorial and guides":http://mojolicio.us/perldoc if you haven't already!
+And don't forget to also check out the [official tutorial and guides](http://mojolicio.us/perldoc) if you haven't already!
 
 ![Mojo Classes](https://github.com/marcusramberg/mojo-classes/raw/e9ea8f04196e5e81df7d58a093b6be8057c5f567/Mojolicious%20Classes.jpg)
 
@@ -48,8 +48,8 @@ And don't forget to also check out the "official tutorial and guides":http://moj
 * [[Debugging for non lite apps]]
 
 ### Plugins
-* "Available Plugins":http://mojolicio.us/perldoc?Mojolicious#plugin
-* "Available Hooks":http://mojolicio.us/perldoc?Mojolicious#hook
+* [Available Plugins](http://mojolicio.us/perldoc?Mojolicious#plugin)
+* [Available Hooks](http://mojolicio.us/perldoc?Mojolicious#hook)
 * [[Creating new Plugins]]
 
 ### HTTPS Support
@@ -95,16 +95,16 @@ And don't forget to also check out the "official tutorial and guides":http://moj
 
 ## Documentation translation
 
-* "Japanese":https://github.com/yuki-kimoto/mojolicious-guides-japanese/wiki
+* [Japanese](https://github.com/yuki-kimoto/mojolicious-guides-japanese/wiki)
 
 ## Support and Contribution
 
 ### Support
-* "Homepage":http://mojolicio.us/
-* "Mailing-List":http://groups.google.com/group/mojolicious?pli=1
-* "Twitter":http://twitter.com/kraih
-* "CPAN":http://search.cpan.org/dist/Mojo/ 
-* "IRC (#mojo on irc.perl.org)":irc://irc.perl.org/#mojo #mojo (irc.perl.org)
+* [Homepage](http://mojolicio.us/)
+* [Mailing-List](http://groups.google.com/group/mojolicious?pli=1)
+* [Twitter](http://twitter.com/kraih)
+* [CPAN](http://search.cpan.org/dist/Mojo/)
+* [IRC (#mojo on irc.perl.org)](irc://irc.perl.org/#mojo #mojo (irc.perl.org))
 
 ### Contribution
 * [[Fork on github]]
@@ -112,8 +112,8 @@ And don't forget to also check out the "official tutorial and guides":http://moj
 * [[Newbie notes]]
 
 ### Presentations
-* "Mojolicious - Web development rethought":http://www.slideshare.net/marcusramberg/mojolicious-3338291 by Marcus Ramberg (~ March 2010)
-* "Mojolicious":http://www.slideshare.net/norbu09/mojolicious-4055266 by Lenz Gschwendtner (~ May 2010)
-* "Mojolicious. The web in a box!":http://www.slideshare.net/sharifulin/mojolicious-the-web-in-a-box by Anatoly Sharifulin (Perlburg 2010)
-* "Mojo as a HTTP Client":http://www.slideshare.net/marcusramberg/mojo-as-aclient by Marcus Ramberg (October 2010)
-* "Mojolicious - A new hope":http://www.slideshare.net/marcusramberg/mojolicious-a-new-hope by Marcus Ramberg (London.pm 2010)
+* [Mojolicious - Web development rethought](http://www.slideshare.net/marcusramberg/mojolicious-3338291) by Marcus Ramberg (~ March 2010)
+* [Mojolicious](http://www.slideshare.net/norbu09/mojolicious-4055266) by Lenz Gschwendtner (~ May 2010)
+* [Mojolicious. The web in a box!](http://www.slideshare.net/sharifulin/mojolicious-the-web-in-a-box) by Anatoly Sharifulin (Perlburg 2010)
+* [Mojo as a HTTP Client](http://www.slideshare.net/marcusramberg/mojo-as-aclient) by Marcus Ramberg (October 2010)
+* [Mojolicious - A new hope](http://www.slideshare.net/marcusramberg/mojolicious-a-new-hope) by Marcus Ramberg (London.pm 2010)
