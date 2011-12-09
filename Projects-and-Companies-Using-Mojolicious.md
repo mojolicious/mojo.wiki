@@ -8,6 +8,7 @@ h2. Projects
 * "dbToria - A Generic Enduser Database Frontend":http://www.dbtoria.org ("source":https://github.com/oetiker/dbtoria)
 * "FakeCall.net - Helping polite introverts get their productivity back":http://www.fakecall.net
 * "TVS":https://github.com/ispyhumanfly/tvs - An auto-syndicated news portal.
+* [MYDLjE - Lightweight Content Management Framework](https://github.com/kberov/MYDLjE)
 
 h2. Companies
 * "Check-Host - Website Monitoring and DNS Tools":http://check-host.net
