@@ -28,3 +28,4 @@ h2. Companies
 * "Opera":http://opera.com
 * "Scalable Informatics Inc.":http://scalableinformatics.com/
 * "ABBYY Language Services":http://abbyy-ls.com/
+* "Bayerischer Rundfunk":http://www.br.de
