@@ -17,7 +17,7 @@ h2. Companies
 * "YellowBot - Yellow Pages":http://yellowbot.com
 * "Mobile NTB news":http://m.ntb.no - Mobile news reader for norwegian journalists.
 * "Etnogenez":http://www.etnogenez.ru/ – Russian Literary Series
-* "Verio":http://verio.com/ - Web services
+* "NTT/Verio":http://verio.com/ - API/Product deployment
 * "ActiveState":http://www.activestate.com
 * "Linode":http://www.linode.com - Virtual Server provider that uses Mojolicious internally
 * "Manikaran Power":http://www.manikaranpowerltd.in - uses a Mojolicious-based bid management system
