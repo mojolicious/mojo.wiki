@@ -81,3 +81,20 @@ $ENV{MOJO_MODE} = 'production';
 =back
 
 =cut
+
+=head2 Trone's notes
+
+=over
+
+=item *
+
+Mojo::Asset::File has method is_file that return always 1.
+I thought was a sort of verification about object, as a -f flag or a ISA test.
+
+  if ($file->is_file) { ... }
+  # equivalent
+  if (-f $file->path) { ... }
+
+Maybe docs could to be more clear about it.
+
+=cut
