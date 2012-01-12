@@ -49,9 +49,7 @@ you can save as
 
     ~/Library/LaunchAgents/us.mojolicio.hypnotoad.plist
 
-Use the following command to to install as autostart item, "unload" to remove.
-
-    launchctl load -w ~/Library/LaunchAgents/us.mojolicio.hypnotoad.plist
+Here is the script:
 
  <?xml version="1.0" encoding="UTF-8"?>
  <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://
@@ -87,6 +85,10 @@ Use the following command to to install as autostart item, "unload" to remove.
 
   </dict>
  </plist>
+
+Use the following command to install as autostart item, "unload" to remove.
+
+    launchctl load -w ~/Library/LaunchAgents/us.mojolicio.hypnotoad.plist
 
 The format of these files and C<launchctl> is well documented - just google
 for launchctl plist and pick the Apple developer links.
