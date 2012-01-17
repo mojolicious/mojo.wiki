@@ -91,4 +91,25 @@ L<Mojolicious::Plugin::DefaultHelpers>.
 Please note - if you are using L<Mojolicious::Lite> applications there is no
 need to enable the helpers explictly.
 
+=head2 ORLite and Unicode
+
+There is currently no provision to specify the option sqlite_unicode in ORLite
+and UTF8 encoded DB strings will show up garbled.
+
+Put the following block right after the "use ORLite" clause of your Mojolicious site
+module. It will override the connect method to always use Unicode.
+
+ {  # From http://www.akatsukinishisu.net/itazuragaki/perl/i20110103.html
+    # use unicode character
+    my $connect = sub {
+        DBI->connect( $_[0]->dsn, undef, undef, {
+            PrintError => 0,
+            RaiseError => 1,
+            sqlite_unicode => 1,
+        } );
+    };
+    no warnings 'redefine';
+    *connect = $connect;
+ }
+
 You can find more about ORLite on CPAN L<ORLite>.
