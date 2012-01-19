@@ -94,7 +94,7 @@ need to enable the helpers explictly.
 =head2 ORLite and Unicode
 
 There is currently (early 2012) no provision to specify the option sqlite_unicode in ORLite
-and UTF8 encoded DB strings will show up garbled.
+and UTF8 encoded DB strings will show up garbled, but we're looking forward to fix that issue very soon!
 
 Put the following block right after the "use ORLite" clause of your Mojolicious site
 module. It will override the connect method to always use Unicode.
