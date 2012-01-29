@@ -32,12 +32,12 @@ Place these in your startup subroutine
         $self->render(text => 'I am /baz ' . $self->stash('foo') );
     });
     
-    $foo->waypoint('/bam')->to(cb => sub {
+    my $bam = $foo->waypoint('/bam')->to(cb => sub {
         my $self = shift;
         $self->render(text => 'I am /bam ' . $self->stash('foo') );
     });
     
-    $foo->waypoint('/bam/:myvar')->to(cb => sub {
+    $bam->route('/:myvar')->to(cb => sub {
         my $self = shift;
         $self->render(text => 'I am /bam ' . $self->stash('foo') .  $self->stash('myvar')  );
     });
