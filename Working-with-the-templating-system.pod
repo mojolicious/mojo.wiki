@@ -12,7 +12,7 @@ Actually it's just Perl syntax with some special things to take care about. If
 Perl code is being used inside the template it has to been prefixed with a '%'
 sign.  If you want to print the value of a variable the signs <%= $variable %>
 are being used. There is a difference between <%== $variable %> and <% $variable
-%>. Make sure to read the documentation about different templating tags, this
+%>. Make sure to read [[the documentation|http://mojolicio.us/perldoc/Mojolicious/Guides/Rendering#Embedded_Perl]] about different templating tags, this
 will save you plenty of debugging efforts.
 
 
