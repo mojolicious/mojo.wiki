@@ -86,7 +86,7 @@ files, eliminating the need to restart the app manually.
 
 Enter 
 
-    http://localhost:3000/
+    http://localhost:3000/welcome
 
 in your browser and a "Welcome to the Mojolicious Web Framework!!" message
 should appear on your screen!
