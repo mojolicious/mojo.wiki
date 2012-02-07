@@ -77,6 +77,9 @@ And don't forget to also check out the [official tutorial and guides](http://moj
 * [[Redis|Using Redis]]
 * [[Database support]]
 
+### Non-blocking database access
+* [[MySQL|Non-blocking MySQL]]
+
 ### Form Data Validation
 * [[Validator::Custom]]
 
