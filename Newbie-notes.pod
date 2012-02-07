@@ -98,3 +98,24 @@ I thought was a sort of verification about object, as a -f flag or a ISA test.
 Maybe docs could to be more clear about it.
 
 =cut
+
+=head2 MelmothX's notes
+
+Coming from the cgi experience, the Mojolicious applications are
+persistent, they don't restart at each request. So:
+
+
+=item * Don't chdir
+
+Changing directory will lead to unpredictable results as the whole
+application changes directory.
+
+=item * Don't die
+
+Die is not something you want to depend on for normal workflow.
+
+=item Tainting is not need
+
+perl -T is pretty much pointless in mojolicious, since it parses everything.
+
+
