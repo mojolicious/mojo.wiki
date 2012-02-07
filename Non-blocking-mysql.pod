@@ -2,7 +2,7 @@
 
 =head2 Using DBIx::Custom
 
-Mojolicious have non-blocking IO loop. but MySQL is blocked when query is execute,
+Mojolicious have non-blocking IO loop. but MySQL is blocked when query is executed,
 so whole application is blocked.
 
 L<DBIx::Custom> have simple solution using L<Any::Event> and L<EV>.
