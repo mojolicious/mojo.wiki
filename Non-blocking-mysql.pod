@@ -1,0 +1,33 @@
+=head1 Execute Non-blocking query in MySQL
+
+=head2 Using DBIx::Custom
+
+Mojolicious have non-blocking IO loop. but MySQL is blocked when query is execute,
+so whole application is blocked.
+
+L<DBIx::Custom> have simple solution using L<Any::Event> and L<EV>.
+This is L<Mojolicious::Lite> applicaton example.
+
+  use Mojolicious::Lite;
+  use EV;
+  use DBIx::Custom;
+
+  my $dbi = DBIx::Custom->connect(
+    dsn => 'dbi:mysql:database=usertest',
+    user => 'root'
+  );
+
+  get '/' => sub {
+    my $self = shift;
+    
+    $self->render_later;
+    $dbi->select('SLEEP(5), 3', prepare_attr => {async => 1},
+      async => sub {
+        my ($dbi, $result) = @_;
+        my $row = $result->fetch_one;
+        $self->render(text => $row->[1]);
+      }
+    );
+  };
+
+Access C<'/'> sleep 5 second on database server, but application is not blocked.
