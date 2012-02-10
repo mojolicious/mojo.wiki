@@ -17,17 +17,23 @@ This is L<Mojolicious::Lite> applicaton example.
     user => 'root'
   );
 
+  $dbi->async_conf({
+    prepare_attr => {async => 1},
+    fh => sub { shift->dbh->mysql_fd }
+  });
+
   get '/' => sub {
     my $self = shift;
     
     $self->render_later;
-    $dbi->select('SLEEP(5), 3', prepare_attr => {async => 1},
-      async => sub {
-        my ($dbi, $result) = @_;
-        my $row = $result->fetch_one;
-        $self->render(text => $row->[1]);
-      }
-    );
+    $dbi->select('SLEEP(5), 3', async => sub {
+      my ($dbi, $result) = @_;
+      my $row = $result->fetch_one;
+      $self->render(text => $row->[1]);
+    });
   };
+
+  app->start;
+
 
 Access C<'/'> sleep 5 second on database server, but application is not blocked.
