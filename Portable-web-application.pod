@@ -1,0 +1,96 @@
+
+=head1 Portable web application
+
+=head2 The way to create portable web application
+
+You can create very portable web application
+using some perl modules.
+
+B<PortableBBS>(L<https://github.com/yuki-kimoto/Portablebbs>)
+is web application example
+to learn how to create portable web application.
+
+Mojolicious C<hypnotoad> or C<daemon> web server enable
+you to start web application easily.
+
+L<Test::ModuleVersion> and C<cpanm> enable you
+to install specified version module.
+
+=head2 C<mvt.pl> and how to use L<Test::ModuleVersion>
+
+At first, see C<mvt.pl>.
+
+  use strict;
+  use warnings;
+  use Test::ModuleVersion;
+  use FindBin;
+
+  # Create module test
+  my $tm = Test::ModuleVersion->new;
+  $tm->before(<<'EOS');
+  use 5.010001;
+
+  =pod
+
+  run mvt.pl to create this module version test(t/module.t).
+
+    perl mvt.pl
+
+  =cut
+
+  EOS
+  $tm->lib(['../extlib/lib/perl5']);
+  $tm->modules([
+    [DBI => '1.617'],
+    ['DBD::SQLite' => '1.35'],
+    ['Object::Simple' => '3.0625'],
+    ['Validator::Custom' => '0.1426'],
+    ['DBIx::Custom' => '0.2111'],
+    [Mojolicious => '2.51'],
+    ['DBIx::Connector' => '0.47']
+  ]);
+  $tm->test_script(output => "$FindBin::Bin/t/module.t");
+
+
+L<Test::ModuleVersion> create module version test(C<t/module.t>).
+You can specify module version by C<modules> attribute.
+
+C<test_script> method output version test to C<t/module.t>
+
+C<lib> attribute is module installed directory.
+
+C<before> attribute enable you to add some code
+before version test.
+
+=head2 Run version test and list test failed modules
+
+you can test moudle version.
+
+  perl t/module.t
+
+You can list test failed modules by C<list> command and C<--fail> option.
+
+  perl t/module.t list --fail
+
+You can install listed modules by C<cpanm>.
+(It is good that L<Module::CoreList> is latest version)
+
+  perl cpanm -l extlib Module::CoreList
+  perl t/module.t list --fail | perl -Iextlib/lib/perl5 cpanm -L extlib
+
+=head2 Application management
+
+You can start web application C<hypnotoad> command.
+
+  ./hypnotoad
+
+and stop
+
+  ./hypnotoad --stop
+
+you can start web application by L<Mojo::Server::Daemon> for Windows.
+
+  set MOJO_MODE=production
+  perl script/portablebbs daemon --listen=http://*:10000
+
+=cut
