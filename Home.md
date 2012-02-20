@@ -43,6 +43,9 @@ And don't forget to also check out the [official tutorial and guides](http://moj
 * [[Hypnotoad Prefork Web Server]]
 * [[Deploying on Lighttpd with FastCGI]]
 
+### Distribution
+* [[Portable Web Application]]
+
 ### Testing and Debugging
 * [[Testing]]
 * [[Debugging for non lite apps]]
