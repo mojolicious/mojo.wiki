@@ -29,3 +29,4 @@ h2. Companies
 * "Scalable Informatics Inc.":http://scalableinformatics.com/
 * "ABBYY Language Services":http://abbyy-ls.com/
 * "Bayerischer Rundfunk":http://www.br.de
+* "KulturIT":http://www.kulturit.no - uses Mojolicious for several applications
