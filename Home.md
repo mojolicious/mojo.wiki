@@ -32,7 +32,7 @@ And don't forget to also check out the [official tutorial and guides](http://moj
 * [[Character Set Support]]
 
 ### Development
-* [[Building application local environment]]
+* [[Building a local environment for an application]]
 * [[The way to install newer version perl]]
 
 ### Deployment
