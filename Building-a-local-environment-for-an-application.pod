@@ -1,0 +1,71 @@
+=head1 Building a local environment for an application
+
+If you want to build a local environment for an application, do the following (This works in Linux):
+
+=head2 Create the user account for the application
+
+First, create the user the application will run under. B<This must be done as root>.
+
+    useradd app1
+
+and set the password for the user.
+
+    passwd app1
+
+B<change to the user app1>
+
+    su - app1
+
+=head2 Install cpanm
+
+cpanm is a CPAN module management tool. It is handy to have, so let's install it.
+You can install the CPANM module easily into your home directory:
+
+    curl -L http://xrl.us/cpanm > cpanm
+    perl cpanm App::cpanminus
+
+This installs the cpanm installation script in your current directory, and then runs it.
+If you install CPAN module by cpanm, the module is installed under the C<~/perl5> directory.
+
+=head2 Set up the environment
+
+Assuming you are using bash, write the following in your C<.bashrc> file
+
+    export PERL_CPANM_OPT="--local-lib=~/perl5"
+    export PATH=$HOME/perl5/bin:$PATH;
+    export PERL5LIB=$HOME/perl5/lib/perl5:$PERL5LIB;
+
+PERL_CPANM_OPT tells C<cpanm> where to find modules. The PATH variable helps the shell find commands installed by C<cpanm>, or C<cpanm> itself. PERL5LIB will do the same for C<Perl>.
+
+Th next time you log in, those variables will take effect. If you do not want to wait, type the following:
+
+    source ~/.bashrc
+
+=head2 Module installation
+
+Try to install Data::Page:
+
+    cpanm Data::Page
+
+You can see Data::Page in "~/perl5/lib/perl5" with C<ls>:
+
+    ls ~/perl5/lib/perl5
+
+You can test that everything is ok by using a quick one-liner:
+
+    perl -MData::Page -e 1
+
+or:
+
+   perl -e 'use Data::Page'
+
+If you don't see an error message, the installation is a success.
+
+=head2 Mirror, if needed the application environment to a different server
+
+It is easy to transfer settings to a new server, if the architecture is the same.
+You only need to copy the following to the same location (for the same user account):
+
+    1. The ~/perl5 directory.
+    2. Your application.
+    3. Your .bashrc additions.
