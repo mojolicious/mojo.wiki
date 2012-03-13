@@ -52,3 +52,18 @@ Connect to MySQL server "app1" database from perl.
     my $user = 'app1';
     my $password = 'FUETYR%@';
     my $dbh = DBI->connect("DBI:mysql:$database", $user, $password);
+
+=head2 Utilities
+
+=head3 See database information on browser
+
+If you want to see table database information(table definition, table rows, or etc) on browser, use L<Mojolicious::Plugin::MySQLViewerLite>
+
+  # Mojolicious::Lite
+  plugin 'MySQLViewerLite', dbh => $dbh;
+
+  # Mojolicious
+  $app->plugin('MySQLViewerLite', dbh => $dbh);
+
+  # Access
+  http://localhost:3000/mysqlviewerlite
