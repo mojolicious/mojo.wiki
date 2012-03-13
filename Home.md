@@ -51,9 +51,10 @@ And don't forget to also check out the [official tutorial and guides](http://moj
 * [[Debugging for non lite apps]]
 
 ### Plugins
-* [Available Plugins](http://mojolicio.us/perldoc/Mojolicious#plugin)
-* [Available Hooks](http://mojolicio.us/perldoc/Mojolicious#hook)
+* [Default Plugins](http://mojolicio.us/perldoc/Mojolicious#plugin)
+* [Default Hooks](http://mojolicio.us/perldoc/Mojolicious#hook)
 * [[Creating new Plugins]]
+* [[Plugins on CPAN]]
 
 ### HTTPS Support
 * [[Installing https support|Using https]]
