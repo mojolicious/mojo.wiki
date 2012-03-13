@@ -1,0 +1,16 @@
+=head1 Plugins on CPAN(or other place)
+
+Many poeple create Mojolicious plugins.
+
+=head2 Mojolicious::Plugin::MySQLViewerLite
+
+L<Mojolicious::Plugin::MySQLViewerLite> - Mojolicious plugin to display C<mysql> database information
+
+  # Mojolicious::Lite
+  plugin 'MySQLViewerLite', dbh => $dbh;
+
+  # Mojolicious
+  $app->plugin('MySQLViewerLite', dbh => $dbh);
+
+  # Access
+  http://localhost:3000/mysqlviewerlite
