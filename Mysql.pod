@@ -1,65 +1,80 @@
 =head1 MySQL
 
-MySQL is one of RDBMS(Relational Database Management System). In this, installation proccess is explained easily. 
+MySQL is one of the RDBMS(Relational Database Management System) available. In this document, an overview of the installation process is described. 
 
 =head2 MySQL Installation
 
-B<CentOS:>
+B<CentOS/Fedora:>
+CentOS/Fedora come with an installer called C<yum>:
 
     yum -y install mysql-server
     yum -y install mysql
     yum -y install mysql-libs
     yum -y install mysql-devel
 
-(maybe mysql-libs is not needed toady)
+In particular, you will need I<mysql-devel>, since it contains the C headers needed by DBD::mysql (see below.)
+(Perhaps I<mysql-libs> and I<mysql> are not needed)
 
-Start MySQL database server.
+=head2 Common MySQL operations
+
+=over
+
+=item
+Starting the MySQL database server:
 
     service mysqld start
 
-Connect to MySQL server
+=item
+Connecting to the server with the CLI client:
 
     mysql
 
-Create database named "app1".
+=item
+Create a database named "app1":
 
     create database app1;
 
-Add database user named "app1".
+=item
+Add a database user named B<app1>.
 
-    GRANT ALL ON app1.* TO 'app1'@'localhost' IDENTIFIED BY 'FUETYR%@';
+    GRANT ALL ON app1.* TO 'app1'@'localhost' IDENTIFIED BY 'password';
 
-=head2 DBI installation
+This user will have all the privileges on the database, and will log in with the password B<password>.
 
-DBI is database interface module to access database from perl.
+=back
+
+=head2 Installing DBI
+
+DBI is the database interface module to access MySQL databases from perl:
 
     cpanm DBI
 
 See L<Building application local environment|https://github.com/kraih/mojo/wiki/Building-application-local-environment> about cpanm .
 
-=head2 DBD::mysql installation
+=head2 Installing DBD::mysql
 
-DBD::mysql is database driver to access MySQL server.
+DBD::mysql is the DBD driver used by DBI to access MySQL servers. TO install it:
 
     cpanm DBD::mysql
 
-=head2 Connect to MySQL server using DBI
+=head2 Connecting to MySQL server using DBI
 
-Connect to MySQL server "app1" database from perl.
+To connect to  a local MySQL server to the B<app1> database, as the user B<app1> created above:
 
     use DBI;
     my $database = 'app1';
     my $user = 'app1';
-    my $password = 'FUETYR%@';
+    my $password = 'password';
     my $dbh = DBI->connect("DBI:mysql:$database", $user, $password);
 
-=head2 Utilities
+=head2 Mojolicious plugins relate to MySQL
 
-=head3 See database information on browser
+=head3 Serve information about a database with Mojolicious
 
-If you want to see table database information(table definition, table rows, or etc) on browser, use L<Mojolicious::Plugin::MySQLViewerLite>
+If you want to see serve information related to a MySQL database(table definitions, rows, etc.), use L<Mojolicious::Plugin::MySQLViewerLite>
 
   # Mojolicious::Lite
+  # dbh is a database handle already connected to the database
   plugin 'MySQLViewerLite', dbh => $dbh;
 
   # Mojolicious
