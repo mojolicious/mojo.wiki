@@ -1,0 +1,23 @@
+=head1 O/R mapper
+
+Many people create O/R mapper modules. (alphabetical order)
+
+=over 2
+
+=item *
+
+L<DBIx::Class> - Extensible and flexible object <-> relational mapper. 
+
+=item *
+
+L<DBIx::Custom> - DBI extension to execute insert, update, delete, and select easily.
+
+=item *
+
+L<DBIx::Simple> - Very complete easy-to-use OO interface to DBI.
+
+=item *
+
+L<ORLite> - Extremely light weight SQLite-specific ORM.
+
+=back
