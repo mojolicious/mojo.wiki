@@ -1,0 +1,18 @@
+=head1 SQLite
+
+=head2 Mojolicious plugins relate to SQLite
+
+=head3 Serve information about a database with Mojolicious
+
+If you want to see serve information related to a SQLite database(table definitions, rows, etc.), use L<Mojolicious::Plugin::SQLiteViewerLite>
+
+  # Mojolicious::Lite
+  # dbh is a database handle already connected to the database
+  plugin 'SQLiteViewerLite', dbh => $dbh;
+
+  # Mojolicious
+  $app->plugin('SQLiteViewerLite', dbh => $dbh);
+
+  # Access
+  http://localhost:3000/sqliteviewerlite
+
