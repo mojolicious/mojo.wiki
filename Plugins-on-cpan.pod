@@ -2,15 +2,16 @@
 
 Many poeple create Mojolicious plugins.
 
-=head2 Mojolicious::Plugin::MySQLViewerLite
+=head2 Database
 
-L<Mojolicious::Plugin::MySQLViewerLite> - Mojolicious plugin to display C<mysql> database information
+=over 2
 
-  # Mojolicious::Lite
-  plugin 'MySQLViewerLite', dbh => $dbh;
+=item *
 
-  # Mojolicious
-  $app->plugin('MySQLViewerLite', dbh => $dbh);
+L<Mojolicious::Plugin::MySQLViewerLite> - Mojolicious plugin to display C<MySQL> database information
 
-  # Access
-  http://localhost:3000/mysqlviewerlite
+=item *
+
+L<Mojolicious::Plugin::SQLiteViewerLite> -  Mojolicious plugin to display C<SQLite> database information
+
+=back
