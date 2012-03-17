@@ -8,10 +8,10 @@ Many poeple create Mojolicious plugins.
 
 =item *
 
-L<Mojolicious::Plugin::MySQLViewerLite> - Mojolicious plugin to display C<MySQL> database information
+L<Mojolicious::Plugin::MySQLViewerLite> - Mojolicious plugin to display C<MySQL> database information on browser
 
 =item *
 
-L<Mojolicious::Plugin::SQLiteViewerLite> -  Mojolicious plugin to display C<SQLite> database information
+L<Mojolicious::Plugin::SQLiteViewerLite> -  Mojolicious plugin to display C<SQLite> database information on browser
 
 =back
