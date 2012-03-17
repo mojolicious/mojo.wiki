@@ -18,6 +18,6 @@ L<DBIx::Simple> - Very complete easy-to-use OO interface to DBI.
 
 =item *
 
-L<ORLite> - Extremely light weight SQLite-specific ORM.
+L<ORLite> - Extremely light weight SQLite-specific ORM: L<https://github.com/kraih/mojo/wiki/Using-orlite>
 
 =back
