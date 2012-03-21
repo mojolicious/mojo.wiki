@@ -1,5 +1,6 @@
 h2. Projects
 * "Mojolicio.us - Mojolicious Framework Website":http://mojolicio.us
+* "MojoExample - Mojolicious example with DBIx::Class schema load, deploy, fixtures and tests":https://github.com/tempire/MojoExample
 * "Bootylite - A simple file based blog":https://github.com/memowe/bootylite
 * "Tweetylicious - a Twitter-like microblogging app in just one file":https://github.com/garu/tweetylicious
 * "Quelology - book series and translations":http://faui2k3.org:3333/ " (source)":https://github.com/moritz/quelology/
