@@ -1,35 +1,36 @@
+
 h2. Projects
-* "Mojolicio.us - Mojolicious Framework Website":http://mojolicio.us
-* "MojoExample - Mojolicious example with DBIx::Class schema load, deploy, fixtures and tests":https://github.com/tempire/MojoExample
-* "Mojocasts - Screencasts about Mojolicious, served with Mojolicious":http://mojocasts.com
-* "Bootylite - A simple file based blog":https://github.com/memowe/bootylite
-* "Tweetylicious - a Twitter-like microblogging app in just one file":https://github.com/garu/tweetylicious
-* "Quelology - book series and translations":http://faui2k3.org:3333/ " (source)":https://github.com/moritz/quelology/
-* "remOcular - Your Eyes in the cloud":http://www.remocular.org ("source":https://github.com/oetiker/remocular)
-* "Extopus - The Monitoring Aggregator":http:/www.extopus.org ("source":https://github.com/oetiker/extopus)
-* "dbToria - A Generic Enduser Database Frontend":http://www.dbtoria.org ("source":https://github.com/oetiker/dbtoria)
-* "FakeCall.net - Helping polite introverts get their productivity back":http://www.fakecall.net
-* "TVS":https://github.com/ispyhumanfly/tvs - An auto-syndicated news portal.
-* "MYDLjE - Lightweight Content Management Framework":https://github.com/kberov/MYDLjE
+* "Bootylite":https://github.com/memowe/bootylite - A simple file based blog
 * "Contenticious":http://memowe.github.com/contenticious - a very simple but user-friendly file based "CMS"
+* "dbToria":http://www.dbtoria.org - A Generic Enduser Database Frontend ("source":https://github.com/oetiker/dbtoria)
+* "Extopus":http:/www.extopus.org - The Monitoring Aggregator ("source":https://github.com/oetiker/extopus)
+* "FakeCall.net":http://www.fakecall.net - Helping polite introverts get their productivity back
+* "Mojocasts":http://mojocasts.com - Screencasts about Mojolicious, served with Mojolicious
+* "MojoExample":https://github.com/tempire/MojoExample - Mojolicious example with DBIx::Class schema load, deploy, fixtures and tests
+* "Mojolicio.us":http://mojolicio.us - Mojolicious Framework Website
+* "MYDLjE":https://github.com/kberov/MYDLjE - Lightweight Content Management Framework
+* "Quelology":http://faui2k3.org:3333/ - book series and translations ("source":https://github.com/moritz/quelology/)
+* "remOcular":http://www.remocular.org - Your Eyes in the cloud ("source":https://github.com/oetiker/remocular)
+* "TVS":https://github.com/ispyhumanfly/tvs - An auto-syndicated news portal.
+* "Tweetylicious":https://github.com/garu/tweetylicious - a Twitter-like microblogging app in just one file
 
 h2. Companies
-* "Check-Host - Website Monitoring and DNS Tools":http://check-host.net
-* app.nho.no - "Norwegian Employer's association Year conference app":http://app.nho.no/
-* "Frodio – Social Radio System":http://frodio.com
-* "YellowBot - Yellow Pages":http://yellowbot.com
-* "Mobile NTB news":http://m.ntb.no - Mobile news reader for norwegian journalists.
-* "Etnogenez":http://www.etnogenez.ru/ – Russian Literary Series
-* "NTT/Verio":http://verio.com/ - API/Product deployment
+* "ABBYY Language Services":http://abbyy-ls.com/
 * "ActiveState":http://www.activestate.com
+* "app.nho.no":http://app.nho.no/ - Norwegian Employer's association Year conference app
+* "Bayerischer Rundfunk":http://www.br.de
+* "Check-Host":http://check-host.net - Website Monitoring and DNS Tools
+* "Craigslist":http://craigslist.com - Internal tools
+* "Etnogenez":http://www.etnogenez.ru/ – Russian Literary Series
+* "Frodio":http://frodio.com – Social Radio System
+* "KulturIT":http://www.kulturit.no - uses Mojolicious for several applications including their "Digital Museum":http://www.digitaltmuseum.no/ search engine
 * "Linode":http://www.linode.com - Virtual Server provider that uses Mojolicious internally
 * "Manikaran Power":http://www.manikaranpowerltd.in - uses a Mojolicious-based bid management system
 * "MeeTV":http://meetv.no/ - A scandinavian TV Guide
-* "OETIKER+PARTNER AG":http://it.oetiker.ch - Custom and Open Source Software
+* "Mobile NTB news":http://m.ntb.no - Mobile news reader for norwegian journalists.
+* "NTT/Verio":http://verio.com/ - API/Product deployment
 * "ThoughtPivot":http://www.thoughtpivot.com - uses Mojolicious for many applications.
-* "Craigslist":http://craigslist.com - Internal tools
+* "OETIKER+PARTNER AG":http://it.oetiker.ch - Custom and Open Source Software
 * "Opera":http://opera.com
 * "Scalable Informatics Inc.":http://scalableinformatics.com/
-* "ABBYY Language Services":http://abbyy-ls.com/
-* "Bayerischer Rundfunk":http://www.br.de
-* "KulturIT":http://www.kulturit.no - uses Mojolicious for several applications including their "Digital Museum":http://www.digitaltmuseum.no/ search engine
+* "YellowBot":http://yellowbot.com - Yellow Pages
