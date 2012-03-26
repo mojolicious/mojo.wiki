@@ -1,10 +1,10 @@
-
 h2. Projects
 * "Bootylite":https://github.com/memowe/bootylite - A simple file based blog
 * "Contenticious":http://memowe.github.com/contenticious - a very simple but user-friendly file based "CMS"
 * "dbToria":http://www.dbtoria.org - A Generic Enduser Database Frontend ("source":https://github.com/oetiker/dbtoria)
 * "Extopus":http:/www.extopus.org - The Monitoring Aggregator ("source":https://github.com/oetiker/extopus)
 * "FakeCall.net":http://www.fakecall.net - Helping polite introverts get their productivity back
+* "Gitweb Lite":https://github.com/yuki-kimoto/gitweblite - Git repository viewer gitweb.cgi clone using Mojolicious
 * "Mojocasts":http://mojocasts.com - Screencasts about Mojolicious, served with Mojolicious
 * "MojoExample":https://github.com/tempire/MojoExample - Mojolicious example with DBIx::Class schema load, deploy, fixtures and tests
 * "Mojolicio.us":http://mojolicio.us - Mojolicious Framework Website
