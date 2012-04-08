@@ -91,6 +91,31 @@ In this case not like using host name, you must set request base URL path by you
         }
     });
 
+=head2 Apache/mod_proxy (Serving static files)
+
+     <VirtualHost *:80>
+
+       ServerName app.somehost.com
+
+       # Make sure that document root points to public dir of our application
+       DocumentRoot /path/to/public
+
+       # Don't proxy any request beginning with the keyword "/static".
+       # So, for example, "/static/logo.gif" will be served directly by
+       # Apache from the "/path/to/public/static/logo.gif file"
+       # The ! (exclamation mark) keyword in ProxyPass means "don't"
+       ProxyPass /static !
+
+       # Another one for "favicon.ico", so that explorer and mozilla are happy
+       ProxyPass /favicon.ico !
+
+       # And now we send back to our application everyting else that does
+       # not begin with "/static" or "/favicon.ico"
+       ProxyPass / http://localhost:3000/
+       ProxyPassReverse / http://localhost:3000/
+
+     </VirtualHost>
+
 =head2 Apache/CGI
 
 To make Mojolicious application run in CGI mode under Apache make sure your
