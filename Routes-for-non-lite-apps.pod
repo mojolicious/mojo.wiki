@@ -49,13 +49,13 @@ you can use route names in templates, forms and redirects. If you decide to
 relocate the content (provide content under a different URL), you just need to
 modifiy the route, not the templates, forms etc.
 
-The following guide is kind of a step by step introduction to Mojolicious
+The following guide is a step by step introduction to Mojolicious
 not-lite apps, with an emphasis on routes. It is recommended that you understand
-Mojolicious lite-applications first, before starting with none-lite Mojolicious
-applications!
+Mojolicious lite-applications first, before starting with non-lite Mojolicious
+applications.
 
 For a more complete guide that demonstrates the full power of routes, also read
-the official Mojolicious Routing Guide!
+the official Mojolicious Routing Guide.
 
 
 =head2 Getting started with the built-in example
