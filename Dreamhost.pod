@@ -1,5 +1,7 @@
 =pod
 
+B<Note: These instructions are not relevant for Mojolicious versions 1.98 or higher, as FastCGI support was removed in 1.98.>
+
 =head1 Mojolicious on Dreamhost with FastCGI
 
 Dreamhost is a popular web hosting company that provides various services related to hosting websites, either with private servers or shared hosts.
