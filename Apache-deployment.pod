@@ -42,7 +42,7 @@ Note that you must create subdomains for each applications in above way.
 and set MOJO_REVERSE_PROXY environment variable to C<1>, redirect_to method can write absolute URL right.
 
     # Application Class
-    sub starup {
+    sub startup {
         my $self = shift;
         $ENV{MOJO_REVERSE_PROXY} = 1;
     }
@@ -73,7 +73,7 @@ you can also do the following way using path.
 and set MOJO_REVERSE_PROXY environment variable to C<1>, redirect_to method can write absolute URL right.
 
     # Application Class
-    sub starup {
+    sub startup {
         my $self = shift;
         $ENV{MOJO_REVERSE_PROXY} = 1;
     }
