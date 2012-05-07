@@ -6,7 +6,7 @@ Use C<perlbrew>. It is easy to install perl to user directory.
 
 =head2 Download perlbrew
 
-    curl -L http://xrl.us/perlbrew > perlbrew
+    curl -k -L http://xrl.us/perlbrew > perlbrew
 
 =head2 Install perlbrew
 
