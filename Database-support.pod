@@ -12,6 +12,12 @@ decent number of modules it depends on. If that's not an issue for you that's
 totally fine, go ahead. If you need to keep an eye on your dependencies and your
 environment (like shared webspaces) you should choose a different option.
 
+=head2 L<DBIx::Class>
+
+An example of DBIx::Class usage in both full and lite apps:
+
+L<http://mojoexample.herokuapp.com/>
+
 =head2 L<ORLite>
 
 L<ORLite> is a small OR mapper based on SQLite, see the short introduction in this
