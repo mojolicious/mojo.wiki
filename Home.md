@@ -59,6 +59,9 @@ And don't forget to also check out the [official tutorial and guides](http://moj
 ### HTTPS Support
 * [[Installing https support|Using https]]
 
+### IPv6 Support
+* [[IPv6 support in Mojolicious]]
+
 ### Examples
 * [[Helpful-Code-Snippets]]
 * [[Websocket chat|Writing websocket chat using Mojolicious Lite]]
