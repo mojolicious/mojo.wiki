@@ -35,3 +35,4 @@ h2. Companies
 * "Scalable Informatics Inc.":http://scalableinformatics.com/
 * "YellowBot":http://yellowbot.com - Yellow Pages
 * "After5":http://www.after5detroit.com - Was written exclusively using Mojolicious::Lite.
+* "Betsy":http://www.getbetsy.com
