@@ -63,4 +63,4 @@ In case the template gets too big, it can easily put into a "real" file.
 
 For further documentation, go to:
 
-[[Embedded Images in Mojolicious Lite|http://blog.pkgbox.org/2010/09/mojolicious-embedding-files-in.html]]
+[[Embedded Images in Mojolicious Lite|http://www.pkgbox.org/wordpress/2010/09/embedding-files-in-mojoliciouslite-apps/]]
