@@ -11,7 +11,7 @@ h2. Projects
 * "MYDLjE":https://github.com/kberov/MYDLjE - Lightweight Content Management Framework
 * "Quelology":http://faui2k3.org:3333/ - book series and translations ("source":https://github.com/moritz/quelology/)
 * "remOcular":http://www.remocular.org - Your Eyes in the cloud ("source":https://github.com/oetiker/remocular)
-* "TVS":https://github.com/ispyhumanfly/tvs - An auto-syndicated news portal.
+* "TVS":https://github.com/thoughtpivot/tvs - An auto-syndicated news portal, and the code behind televisionsuicide.com
 * "Tweetylicious":https://github.com/garu/tweetylicious - a Twitter-like microblogging app in just one file
 
 h2. Companies
@@ -29,10 +29,10 @@ h2. Companies
 * "MeeTV":http://meetv.no/ - A scandinavian TV Guide
 * "Mobile NTB news":http://m.ntb.no - Mobile news reader for norwegian journalists.
 * "NTT/Verio":http://verio.com/ - API/Product deployment
-* "ThoughtPivot":http://www.thoughtpivot.com - uses Mojolicious for many applications.
+* "Thoughtpivot":http://www.thoughtpivot.com - uses Mojolicious for many applications.
 * "OETIKER+PARTNER AG":http://it.oetiker.ch - Custom and Open Source Software
 * "Opera":http://opera.com
 * "Scalable Informatics Inc.":http://scalableinformatics.com/
 * "YellowBot":http://yellowbot.com - Yellow Pages
-* "After5":http://www.after5detroit.com - Was written exclusively using Mojolicious::Lite.
+* "After 5":http://www.after5detroit.com - Was written exclusively using Mojolicious::Lite by Thoughtpivot.
 * "Betsy":http://www.getbetsy.com - Bet with friends!
