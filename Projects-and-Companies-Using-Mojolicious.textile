@@ -34,5 +34,5 @@ h2. Companies
 * "Opera":http://opera.com
 * "Scalable Informatics Inc.":http://scalableinformatics.com/
 * "YellowBot":http://yellowbot.com - Yellow Pages
-* "After 5":http://www.after5detroit.com - Was written exclusively using Mojolicious::Lite by Thoughtpivot.
+* "After 5":http://www.after5detroit.com - The After 5 company hired Thoughtpivot to create after5detroit.com, which was written exclusively using Mojolicious::Lite.
 * "Betsy":http://www.getbetsy.com - Bet with friends!
