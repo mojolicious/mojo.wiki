@@ -64,8 +64,6 @@ And don't forget to also check out the [official tutorial and guides](http://moj
 * [[Websocket chat|Writing websocket chat using Mojolicious Lite]]
 * [[Example applications]]
 
-### Related Topics
-
 ### Log maintenance
 * [[logrotate]]
 
