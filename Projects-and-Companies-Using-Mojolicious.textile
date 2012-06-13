@@ -29,7 +29,7 @@ h2. Companies
 * "MeeTV":http://meetv.no/ - A scandinavian TV Guide
 * "Mobile NTB news":http://m.ntb.no - Mobile news reader for norwegian journalists.
 * "NTT/Verio":http://verio.com/ - API/Product deployment
-* "Thoughtpivot":http://www.thoughtpivot.com - uses Mojolicious for many applications.
+* "Thoughtpivot":http://www.thoughtpivot.com - A software design and services company that uses Mojolicious for many applications.
 * "OETIKER+PARTNER AG":http://it.oetiker.ch - Custom and Open Source Software
 * "Opera":http://opera.com
 * "Scalable Informatics Inc.":http://scalableinformatics.com/
