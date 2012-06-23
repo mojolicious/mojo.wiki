@@ -40,6 +40,7 @@ And don't forget to also check out the [official tutorial and guides](http://moj
 * [[Mojolicious and Plack Middleware]]
 * [[Disabling environment detection]]
 * [[Mojolicious on Dreamhost with FastCGI|Dreamhost]]
+* [[Mojolicious on Uberspace with Hypnotoad|Uberspace]]
 * [[Hypnotoad Prefork Web Server]]
 * [[Deploying on Lighttpd with FastCGI]]
 
