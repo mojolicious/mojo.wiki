@@ -1,12 +1,13 @@
 =pod
 
-=head1 DESCRIPTION
+=head1 Description
+
 [[[https://uberspace.de/|Uberspace]] is a shared webhosting service in
 Germany, that gives you a huge flexibility in administration.
 You can also install Mojolicious running under hypnotoad with just a
 few steps.
 
-=head1 CHECK YOUR PERL VERSION
+=head1 Check for your Perl version
 
 First you should log in to your uberspace via ssh, e.g.
 
@@ -18,7 +19,7 @@ remember: Mojolicious needs at least Perl v5.10.1!
   $ perl -v
 
 Maybe you are lucky and you are on a machine with at least Perl v5.10.1.
-Then you can forward to step [[UPDATE YOUR CPAN]] of this recipe.
+Then you can forward to step "Update your CPAN" of this recipe.
 
 Updating your Perl is easy.
 You can check for the most recent version of perl available using
@@ -43,7 +44,7 @@ Now your perl should be hot. If it still can't be found you
 have to make some shebang fun like "" ... whatever.
 Shouldn't be complicated.
 
-=head1 UPDATE YOUR CPAN
+=head1 Update your CPAN
 
 Now start cpan.
 
@@ -74,7 +75,7 @@ Leave cpan for the moment
 
   > exit
 
-=head1 CREATE YOUR MOJOLICIOUS::LITE APP
+=head1 Create your first Mojolicious::Lite app
 
 First you should create an app folder below your homedirectory
 and generate a Mojolicious::Lite app.
@@ -90,7 +91,7 @@ and generate a Mojolicious::Lite app.
 
 Everything works fine? Great.
 
-=head1 BRING YOUR APP TO THE WEB
+=head1 Bring your app to the web
 
 Now that hypnotoad principally works, you have to modify your
 app to a make hypnotoad listen to a special port.
@@ -136,7 +137,7 @@ First stop your hypnotoad:
 
   > hypnotoad -s app/myapp
 
-=head1 CONFIGURE DAEMON TOOLS
+=head1 Configure Daemon Tools
 
 Uberspace uses daemon tools to set up your hypnotoad as a service process
 that will be controlled and restarted automatically.
