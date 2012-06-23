@@ -30,7 +30,6 @@ And don't forget to also check out the [official tutorial and guides](http://moj
 * [[Character Set Support]]
 
 ### Development
-* [[Building a local environment for an application]]
 * [[The way to install newer version perl]]
 
 ### Deployment
@@ -49,9 +48,6 @@ And don't forget to also check out the [official tutorial and guides](http://moj
 * [[Testing]]
 
 ### Plugins
-* [Default Plugins](http://mojolicio.us/perldoc/Mojolicious#plugin)
-* [Default Hooks](http://mojolicio.us/perldoc/Mojolicious#hook)
-* [[Creating new Plugins]]
 * [[Plugins on CPAN]]
 
 ### HTTPS Support
