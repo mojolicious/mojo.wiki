@@ -63,7 +63,7 @@ Now upgrade:
 and wait or do some Mojo fun meanwhile or look out of the window -
 there may be a rainbow! Or two!
 
-=head1 INSTALL MOJOLICIOUS
+=head1 Install Mojolicious
 
 Now install Mojolicious to your local cpan.
 
