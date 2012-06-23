@@ -171,4 +171,4 @@ and your app will be restarted!
 Now have fun with Mojolicious and discover the possibilities of your
 Uberspace, using MongoDB, CouchDB ... even websockets are possible,
 if you ask the administrators to open the port it.
-More information can be found on the [[Uberspace Wiki|http://uberspace.de/dokuwiki/] (in german).
+More information can be found on the [[Uberspace Wiki|http://uberspace.de/dokuwiki/]] (in german).
