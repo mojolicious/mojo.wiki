@@ -3,8 +3,6 @@
 These pages contain documentation from users, for users. Become part of the project and contribute new documentation wherever you can.
 And don't forget to also check out the [official tutorial and guides](http://mojolicio.us/perldoc) if you haven't already!
 
-![Mojo Classes](https://github.com/marcusramberg/mojo-classes/raw/e9ea8f04196e5e81df7d58a093b6be8057c5f567/Mojolicious%20Classes.jpg)
-
 ### Users
 * [[Projects and Companies using Mojolicious]]
 
@@ -49,7 +47,6 @@ And don't forget to also check out the [official tutorial and guides](http://moj
 
 ### Testing and Debugging
 * [[Testing]]
-* [[Debugging for non lite apps]]
 
 ### Plugins
 * [Default Plugins](http://mojolicio.us/perldoc/Mojolicious#plugin)
@@ -114,4 +111,3 @@ And don't forget to also check out the [official tutorial and guides](http://moj
 ### Contribution
 * [[Fork on github]]
 * [[Wiki and documentation]]
-* [[Newbie notes]]
