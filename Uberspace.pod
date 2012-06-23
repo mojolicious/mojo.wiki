@@ -2,7 +2,7 @@
 
 =head1 Description
 
-[[[https://uberspace.de/|Uberspace]] is a shared webhosting service in
+[[Uberspace|https://uberspace.de/]] is a shared webhosting service in
 Germany, that gives you a huge flexibility in administration.
 You can also install Mojolicious running under hypnotoad with just a
 few steps.
@@ -171,4 +171,4 @@ and your app will be restarted!
 Now have fun with Mojolicious and discover the possibilities of your
 Uberspace, using MongoDB, CouchDB ... even websockets are possible,
 if you ask the administrators to open the port it.
-More information can be found on the [[http://uberspace.de/dokuwiki/|Uberspace Wiki] (in german).
+More information can be found on the [[Uberspace Wiki|http://uberspace.de/dokuwiki/] (in german).
