@@ -17,8 +17,10 @@ h2. Projects
 h2. Companies
 * "ABBYY Language Services":http://abbyy-ls.com/
 * "ActiveState":http://www.activestate.com
+* "After 5":http://www.after5detroit.com - The After 5 company hired Thoughtpivot to create after5detroit.com, which was written exclusively using Mojolicious::Lite.
 * "app.nho.no":http://app.nho.no/ - Norwegian Employer's association Year conference app
 * "Bayerischer Rundfunk":http://www.br.de
+* "Betsy":http://www.getbetsy.com - Bet with friends!
 * "Check-Host":http://check-host.net - Website Monitoring and DNS Tools
 * "Craigslist":http://craigslist.com - Internal tools
 * "Etnogenez":http://www.etnogenez.ru/ – Russian Literary Series
@@ -29,10 +31,8 @@ h2. Companies
 * "MeeTV":http://meetv.no/ - A scandinavian TV Guide
 * "Mobile NTB news":http://m.ntb.no - Mobile news reader for norwegian journalists.
 * "NTT/Verio":http://verio.com/ - API/Product deployment
-* "Thoughtpivot":http://www.thoughtpivot.com - A software design and services company that uses Mojolicious for many applications.
 * "OETIKER+PARTNER AG":http://it.oetiker.ch - Custom and Open Source Software
 * "Opera":http://opera.com
 * "Scalable Informatics Inc.":http://scalableinformatics.com/
+* "Thoughtpivot":http://www.thoughtpivot.com - A software design and services company that uses Mojolicious for many applications.
 * "YellowBot":http://yellowbot.com - Yellow Pages
-* "After 5":http://www.after5detroit.com - The After 5 company hired Thoughtpivot to create after5detroit.com, which was written exclusively using Mojolicious::Lite.
-* "Betsy":http://www.getbetsy.com - Bet with friends!
