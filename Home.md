@@ -7,7 +7,7 @@ And don't forget to also check out the [official tutorial and guides](http://moj
 * [[Installation of Mojolicious|Installation]]
 * [[Installation of newer versions of Perl|The way to install newer version perl]]
 * [[Installation of HTTPS support|Using https]]
-* [[Installation of FastCGI support|Mojo-Server-FastCGI]]
+* [[Installation of FastCGI support|Installation of FastCGI]]
 
 ### Plugins
 * [[Plugins on CPAN]]
