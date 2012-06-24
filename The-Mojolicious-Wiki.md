@@ -3,32 +3,29 @@
 These pages contain documentation from users, for users. Become part of the project and contribute new documentation wherever you can.
 And don't forget to also check out the [official tutorial and guides](http://mojolicio.us/perldoc) if you haven't already!
 
-### Routing
-* [[Routes for non lite apps]]
-
-### Controller
-* [[Request data]] - accessing POST and GET parameters
-
 ## Development
 * [[Installation of Mojolicious|Installation]]
 * [[Installation of newer versions of Perl|The way to install newer version perl]]
 * [[Installation of HTTPS support|Using https]]
 * [[Installation of FastCGI support|Mojo-Server-FastCGI]]
 
-### Character Set
-* [[UTF-8 Manipulation]]
-* [[Character Set Support]]
-
 ### Plugins
 * [[Plugins on CPAN]]
 
-### Templating
+### Routes
+* [[Routes for non lite apps]]
+
+### Controllers
+* [[Request data]] - accessing POST and GET parameters
+
+### Templates
 * [[Working with the templating system]]
 * [[Recipes for templates]]
 * [[Working with helpers]]
 * [[Form Data Validation|Validator::Custom]]
 
-### Database Recipes
+### Working with databases
+Mojolicious is database agnostic. You are free to choose the way you want to store your data.
 * [[Database support]]
 * [[SQLite]]
 * [[MySQL]], also [[non-blocking|Non-blocking MySQL]]
@@ -37,8 +34,10 @@ And don't forget to also check out the [official tutorial and guides](http://moj
 * [[MongoDB|Using MongoDB]]
 * Using [[Redis|Using Redis]] as a key/value store, both blocking and non-blocking.
 
-### Log maintenance
-* [[logrotate]]
+### Miscellaneous
+* How to work with [[UTF-8|UTF-8 Manipulation]]?
+* How to change the [[Character set|Character Set Support]] in Mojolicious?
+* How to use [[logrotation|logrotate]] with Mojolicious?
 
 ## Deployment
 ### Server environments
