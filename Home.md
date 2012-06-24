@@ -3,10 +3,6 @@
 These pages contain documentation from users, for users. Become part of the project and contribute new documentation wherever you can.
 And don't forget to also check out the [official tutorial and guides](http://mojolicio.us/perldoc) if you haven't already!
 
-
-### Installation
-* [[Installation]]
-
 ### Routing
 * [[Routes for non lite apps]]
 
@@ -14,8 +10,10 @@ And don't forget to also check out the [official tutorial and guides](http://moj
 * [[Request data]] - accessing POST and GET parameters
 
 ## Development
-* [[The way to install newer version perl]]
-* [[Installing https support|Using https]]
+* [[Installation of Mojolicious|Installation]]
+* [[Installation of newer versions of Perl|The way to install newer version perl]]
+* [[Installation of HTTPS support|Using https]]
+* [[Installation of FastCGI support|Mojo-Server-FastCGI]]
 
 ### Character Set
 * [[UTF-8 Manipulation]]
@@ -30,15 +28,14 @@ And don't forget to also check out the [official tutorial and guides](http://moj
 * [[Working with helpers]]
 * [[Form Data Validation|Validator::Custom]]
 
-### Databases
+### Database Recipes
 * [[Database support]]
 * [[SQLite]]
 * [[MySQL]], also [[non-blocking|Non-blocking MySQL]]
-* [[O/R Mapper]]
-* [[ORLite|Using ORLite]]
+* [[ORMs|O/R Mapper]] for Mojolicious, for example [[ORLite|Using ORLite]]
 * [[CouchDB and Mojo::UserAgent|Using-CouchDB-and-Mojo::UserAgent]]
 * [[MongoDB|Using MongoDB]]
-* [[Redis|Using Redis]]
+* Using [[Redis|Using Redis]] as a key/value store, both blocking and non-blocking.
 
 ### Log maintenance
 * [[logrotate]]
