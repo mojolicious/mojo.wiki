@@ -1,9 +1,13 @@
 # Welcome to the Mojolicious wiki!
 
 These pages contain documentation from users, for users. Become part of the project and contribute new documentation wherever you can.
-And don't forget to also check out the [official tutorial and guides](http://mojolicio.us/perldoc) if you haven't already!
+Don't forget to check out the [official tutorial and guides](http://mojolicio.us/perldoc) if you haven't already - they may answer most of your questions!
+
+## Starting point
+The best point to start on working with Mojolicious is by reading the official [[Mojolicious::Lite tutorial|http://mojolicio.us/perldoc/Mojolicious/Lite]]. If you are new to Perl, see the introduction of the official [[Mojolicious documentation|http://mojolicio.us/perldoc#LEARNING_PERL]].
 
 ## Development
+### Installation
 * [[Installation of Mojolicious|Installation]]
 * [[Installation of newer versions of Perl|The way to install newer version perl]]
 * [[Installation of HTTPS support|Using https]]
@@ -24,7 +28,7 @@ And don't forget to also check out the [official tutorial and guides](http://moj
 * [[Working with helpers]]
 * [[Form Data Validation|Validator::Custom]]
 
-### Working with databases
+### Databases
 Mojolicious is database agnostic. You are free to choose the way you want to store your data.
 * [[Database support]]
 * [[SQLite]]
@@ -38,6 +42,14 @@ Mojolicious is database agnostic. You are free to choose the way you want to sto
 * How to work with [[UTF-8|UTF-8 Manipulation]]?
 * How to change the [[Character set|Character Set Support]] in Mojolicious?
 * How to use [[logrotation|logrotate]] with Mojolicious?
+* How to [[port CGI applications|Porting CGI-Application]] to Mojolicious?
+
+### IDE/Editor support
+* [[TextMate]]
+* [[Vim]]
+* [[Perl::Tidy|Perl-tidy]]
+* [[jEdit]]
+* [[Padre|Padre]], The Perl IDE
 
 ## Deployment
 ### Server environments
@@ -52,22 +64,9 @@ Mojolicious is database agnostic. You are free to choose the way you want to sto
 ### Distribution
 * [[Portable Web Application]]
 
-## Examples
+## Example-Applications
 * [[Websocket chat|Writing websocket chat using Mojolicious Lite]]
 * [[Example applications]]
-
-### IDE/Editor support
-* [[TextMate]]
-* [[Vim]]
-* [[Perl::Tidy|Perl-tidy]]
-* [[jEdit]]
-* [[Padre, The Perl IDE|Padre]]
-
-### Porting legacy cgi
-* [[Porting CGI-Application]]
-
-## Documentation translation
-* [Japanese](https://github.com/yuki-kimoto/mojolicious-guides-japanese/wiki)
 
 ## Users
 * [[Projects and Companies using Mojolicious]]
@@ -80,6 +79,9 @@ Mojolicious is database agnostic. You are free to choose the way you want to sto
 * IRC-Channel [#mojo on irc.perl.org](irc://irc.perl.org/#mojo)
 * [[Twitter|http://twitter.com/kraih]] account of the main developer
 * [[CPAN|http://search.cpan.org/dist/Mojo/]]
+
+### Documentation translation
+* [Japanese](https://github.com/yuki-kimoto/mojolicious-guides-japanese/wiki)
 
 ### Contribution
 You can [[fork Mojolicious on GitHub|Fork on github]] and contribute patches to the code.
