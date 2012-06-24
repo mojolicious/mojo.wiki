@@ -17,12 +17,14 @@ The best point to start on working with Mojolicious is by reading the official [
 * [[Plugins on CPAN]]
 
 ### Routes
+* Read the official [[Routing Guide|http://mojolicio.us/perldoc/Mojolicious/Guides/Routing]]!
 * [[Routes for non lite apps]]
 
 ### Controllers
 * [[Request data]] - accessing POST and GET parameters
 
 ### Templates
+* Read the official [[Rendering Guide|http://mojolicio.us/perldoc/Mojolicious/Guides/Rendering]]!
 * [[Working with the templating system]]
 * [[Recipes for templates]]
 * [[Working with helpers]]
@@ -45,13 +47,11 @@ Mojolicious is database agnostic. You are free to choose the way you want to sto
 * How to [[port CGI applications|Porting CGI-Application]] to Mojolicious?
 
 ### IDE/Editor support
-* [[TextMate]]
-* [[Vim]]
-* [[Perl::Tidy|Perl-tidy]]
-* [[jEdit]]
-* [[Padre|Padre]], The Perl IDE
+There is documented support for Mojolicious for [[TextMate]], [[Vim]], [[jEdit]], [[Padre|Padre]] (The Perl IDE), and [[Perl::Tidy|Perl-tidy]].
 
 ## Deployment
+* Read the official [[Cookbook|http://mojolicio.us/perldoc/Mojolicious/Guides/Cookbook#DEPLOYMENT]] on deployment!
+
 ### Server environments
 * Deploying on [[Apache|Apache deployment]]
 * Deploying on [[Lighttpd|Deploying-on-Lighttpd-with-FastCGI]] with FastCGI
