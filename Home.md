@@ -81,12 +81,11 @@ And don't forget to also check out the [official tutorial and guides](http://moj
 ### Support
 * Official [[Homepage|http://mojolicio.us/]]
 * Official [[Mailing-List|http://groups.google.com/group/mojolicious?pli=1]]
-* IRC-Channel [[#mojo on irc.perl.org|irc://irc.perl.org/#mojo]]
+* IRC-Channel [#mojo on irc.perl.org](irc://irc.perl.org/#mojo)
 * [[Twitter|http://twitter.com/kraih]] account of the main developer
-* [[CPAN|http://search.cpan.org/dist/Mojo/]]
 * [[CPAN|http://search.cpan.org/dist/Mojo/]]
 
 ### Contribution
 You can [[fork Mojolicious on GitHub|Fork on github]] and contribute patches to the code.
 Please follow the [[Coding Guidelines|http://mojolicio.us/perldoc/Mojolicious/Guides/CodingGuidelines]] in these cases! Bug reports and feature requests can be send as issues on GitHub.
-If you have new awesome features in mind, it's a good idea to discuss them in the [[IRC channel|irc://irc.perl.org/#mojo]] before you start coding!
+If you have new awesome features in mind, it's a good idea to discuss them in the [IRC channel](irc://irc.perl.org/#mojo) before you start coding!
