@@ -9,10 +9,6 @@ And don't forget to also check out the [official tutorial and guides](http://moj
 ### Installation
 * [[Installation]]
 
-### Introduction
-* [[A general overview on Mojolicious|Mojolicious overview]]
-* [[FAQ for the Impatient]]
-
 ### Routing
 * [[Routes for non lite apps]]
 
@@ -23,7 +19,6 @@ And don't forget to also check out the [official tutorial and guides](http://moj
 * [[Working with the templating system]]
 * [[Recipes for templates]]
 * [[Working with helpers]]
-* [[Relocating the static directory]]
 
 ### Character Set
 * [[UTF-8 Manipulation]]
@@ -34,7 +29,6 @@ And don't forget to also check out the [official tutorial and guides](http://moj
 
 ### Deployment
 * [[Apache|Apache deployment]]
-* [[Mojolicious and Plack Middleware]]
 * [[Mojolicious on Dreamhost with FastCGI|Dreamhost]]
 * [[Mojolicious on Uberspace with Hypnotoad|Uberspace]]
 * [[Hypnotoad Prefork Web Server]]
@@ -43,9 +37,6 @@ And don't forget to also check out the [official tutorial and guides](http://moj
 ### Distribution
 * [[Portable Web Application]]
 
-### Testing and Debugging
-* [[Testing]]
-
 ### Plugins
 * [[Plugins on CPAN]]
 
@@ -53,7 +44,6 @@ And don't forget to also check out the [official tutorial and guides](http://moj
 * [[Installing https support|Using https]]
 
 ### Examples
-* [[Helpful-Code-Snippets]]
 * [[Websocket chat|Writing websocket chat using Mojolicious Lite]]
 * [[Example applications]]
 
@@ -65,7 +55,6 @@ And don't forget to also check out the [official tutorial and guides](http://moj
 * [[SQLite]]
 * [[MySQL]]
 * [[ORLite|Using ORLite]]
-* [[CouchDB and Mojolicious|Using CouchDB]]
 * [[CouchDB and Mojo::UserAgent|Using-CouchDB-and-Mojo::UserAgent]]
 * [[MongoDB|Using MongoDB]]
 * [[Redis|Using Redis]]
@@ -76,9 +65,6 @@ And don't forget to also check out the [official tutorial and guides](http://moj
 
 ### Form Data Validation
 * [[Validator::Custom]]
-
-### Event Loops
-* [[Mojolicious and AnyEvent]]
 
 ### IDE/Editor support
 * [[TextMate]]
@@ -105,4 +91,3 @@ And don't forget to also check out the [official tutorial and guides](http://moj
 
 ### Contribution
 * [[Fork on github]]
-* [[Wiki and documentation]]
