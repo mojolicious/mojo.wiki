@@ -1,6 +1,6 @@
 While lighttpd may not be in vogue (yes, there are documented memory leak problems - although I've never run into them myself) it is fairly straight forward to wire it up to serve a Mojolicious app via FastCGI.
 
-Since FastCGI is not natively supported with Mojolicious since version 1.98, you have to install [[FastCGI||Installation-of-FastCGI]] separately.
+Since FastCGI is not natively supported with Mojolicious since version 1.98, you have to install [[FastCGI|Installation-of-FastCGI]] separately.
 
 First, make sure that script/my_app has the permissions 755.  Out-of-the-box it seems to have 744, or at least that was the way I found it when I looked.
 
