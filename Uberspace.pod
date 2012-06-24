@@ -3,34 +3,33 @@
 =head1 Description
 
 [[Uberspace|https://uberspace.de/]] is a shared webhosting service in
-Germany, that gives you a huge flexibility in administration.
-You can also install Mojolicious running under hypnotoad with just a
+Germany, giving you huge flexibility in administration.
+You can also install Mojolicious running hypnotoad with just a
 few steps.
 
 =head1 Check for your Perl version
 
-First you should log in to your uberspace via ssh, e.g.
+First you should log in to your uberspace via ssh from your local console, e.g.
 
-  $ ssh {username}@{servername}.uberspace.de
+  > ssh {username}@{servername}.uberspace.de
 
 In your homefolder just check the version of your Perl installation -
 remember: Mojolicious needs at least Perl v5.10.1!
 
-  $ perl -v
+  > perl -v
 
 Maybe you are lucky and you are on a machine with at least Perl v5.10.1.
 Then you can forward to step "Update your CPAN" of this recipe.
-
-Updating your Perl is easy.
+If your luck is out for lunch: Updating your Perl is easy.
 You can check for the most recent version of perl available using
 
   > toast find perl
 
-Then get the latest version installed:
+Then get the latest version installed (v5.16 in this case):
 
   > toast arm perl/5.16.0
 
-After it's build (this can take quite a while),
+After it's built (this can take quite a while),
 you should log out and log in again and check, if it works.
 
   > perl -v
@@ -39,9 +38,8 @@ If you still see your old perl coming up,
 check if there's a perl5.16.0 or somehing in your path.
 Maybe it will help to set an alias for perl in your .bashrc:
 alias perl="..."
-
 Now your perl should be hot. If it still can't be found you
-have to make some shebang fun like "" ... whatever.
+have to make some shebang fun like "#!/home/{username}/.toast/armed/bin/perl5.16.0" ... whatever.
 Shouldn't be complicated.
 
 =head1 Update your CPAN
@@ -56,11 +54,11 @@ Then you should automatically be forced to install your libraries via
 "local::lib" - so everything you do will be installed locally.
 That's cool. Say "yes" to everything until you are in the cpan prompt.
 
-Now upgrade:
+Now upgrade ...
 
   cpan[1]> upgrade
 
-and wait or do some Mojo fun meanwhile or look out of the window -
+... and wait or do some Mojo fun meanwhile or look out of the window -
 there may be a rainbow! Or two!
 
 =head1 Install Mojolicious
@@ -94,7 +92,7 @@ Everything works fine? Great.
 =head1 Bring your app to the web
 
 Now that hypnotoad principally works, you have to modify your
-app to a make hypnotoad listen to a special port.
+app to make hypnotoad listen to a special port.
 Edit your app with
 
   > emacs app/myapp
@@ -106,7 +104,8 @@ and add the following line to your mojo app
   app->config(hypnotoad => {listen => ['http://*:8765']});
 
 Do not use exactly 8765 - any high free port on this server is fine!
-
+If you are using Mojolicious::Plugin::Config, just put this line anywhere in
+your config file.
 Exit the editor (for Emacs with Ctrl-x Ctrl-C) and start hypnotoad:
 
   > hypnotoad app/myapp
@@ -121,7 +120,7 @@ just add a rewrite rule to your .htaccess.
 
 (Just add more rules, for example for your public folder etc.)
 
-Okay ... hypnotoad is running, the rwrite rules are set -
+Okay ... hypnotoad is running, the rewrite rules are set -
 check if everything works as expected! Open your browser and go to your uberspace:
 
   https://{username}.{servername}.uberspace.de/
@@ -170,5 +169,5 @@ and your app will be restarted!
 
 Now have fun with Mojolicious and discover the possibilities of your
 Uberspace, using MongoDB, CouchDB ... even websockets are possible,
-if you ask the administrators to open the port it.
+if you ask the administrators to open the port for it.
 More information can be found on the [[Uberspace Wiki|http://uberspace.de/dokuwiki/]] (in german).
