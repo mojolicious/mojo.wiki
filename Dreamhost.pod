@@ -1,7 +1,5 @@
 =pod
 
-B<Note: These instructions are not relevant for Mojolicious versions 1.98 or higher, as FastCGI support was removed in 1.98.>
-
 =head1 Mojolicious on Dreamhost with FastCGI
 
 Dreamhost is a popular web hosting company that provides various services related to hosting websites, either with private servers or shared hosts.
@@ -77,6 +75,12 @@ After configuring the local::lib module we install Mojolicious with the command:
     [server]$ cpanm Mojolicious
 
 Mojolicious just depends on Perl's core modules, so the installation should be pretty fast.
+
+Since version 1.98, Mojolicious has no native FastCGI support anymore, so we have to install the FastCGI server separately.
+
+    [server]$ cpanm Mojo::Server::FastCGI
+
+See [[Installation of FastCGI]] for more information.
 
 After this we will create our own little test application within the directory which the sub-domain points to. In our case, it's C<test.blabos.org>:
 
