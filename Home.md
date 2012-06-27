@@ -34,7 +34,7 @@ The best point to start on working with Mojolicious is by reading the official [
 Mojolicious is database agnostic. You are free to choose the way you want to store your data.
 * [[Database support]]
 * [[SQLite]]
-* [[MySQL]], also [[non-blocking|Non-blocking MySQL]]
+* [[MySQL]], even [[non-blocking|Non-blocking MySQL]]
 * [[ORMs|O/R Mapper]] for Mojolicious, for example [[ORLite|Using ORLite]]
 * [[CouchDB and Mojo::UserAgent|Using-CouchDB-and-Mojo::UserAgent]]
 * [[MongoDB|Using MongoDB]]
