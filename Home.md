@@ -47,7 +47,7 @@ Mojolicious is database agnostic. You are free to choose the way you want to sto
 * How to [[port CGI applications|Porting CGI-Application]] to Mojolicious?
 
 ### IDE/Editor support
-There is documented support for Mojolicious for [[TextMate]], [[Vim]], [[jEdit]], [[Padre|Padre]] (The Perl IDE), and [[Perl::Tidy|Perl-tidy]].
+There is documented support for Mojolicious for [[TextMate]], [[Vim]], [[Sublime Text 2]], [[jEdit]], [[Padre|Padre]] (The Perl IDE), and [[Perl::Tidy|Perl-tidy]].
 
 ## Deployment
 * Read the official [[Cookbook|http://mojolicio.us/perldoc/Mojolicious/Guides/Cookbook#DEPLOYMENT]] on deployment!
