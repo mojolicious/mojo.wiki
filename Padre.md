@@ -1,1 +1,0 @@
-There is an [[experimental plugin for Padre|http://search.cpan.org/perldoc?Padre::Plugin::Mojolicious]] available. Please test it and give suggestions and feedbacks to garu in #mojo (irc.perl.org)
