@@ -49,4 +49,13 @@ L<Mojolicious::Plugin::Mail> - Mojolicious Plugin for send mail
 =item *
 L<Mojolicious::Plugin::Recaptcha> - Render ReCaptchas 
 
+=item *
+L<Mojolicious::Plugin::EventSource> - Use EventSource with Mojolicious
+
+=item *
+L<Mojolicious::Plugin::BasicAuth> - Basic authorization helper
+
+=item *
+L<Mojolicious::Plugin::SslAuth> - SSL Client Certificate authorization helper
+
 =back
