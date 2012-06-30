@@ -70,7 +70,19 @@ L<Mojolicious::Plugin::Bcrypt> - Bcrypt helper
 =over 2
 
 =item *
+L<Mojolicious::Plugin::Subdispatch> - Create requests to your Mojolicious actions
+
+=item *
 L<Mojolicious::Plugin::Recaptcha> - Render ReCaptchas 
+
+=item *
+L<Mojolicious::Plugin::Toto> - A simple tab and object based site structure
+
+=item *
+L<Mojolicious::Plugin::ValidateTiny> - Form validation
+
+=item *
+L<Mojolicious::Plugin::ValidateMoose> - Validate Moose objects
 
 =item *
 L<Mojolicious::Plugin::EventSource> - Use EventSource with Mojolicious
