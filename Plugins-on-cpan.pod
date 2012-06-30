@@ -31,6 +31,10 @@ L<Mojolicious::Plugin::Mason2Renderer> - Renderer for Mason 2.x templates
 =item *
 L<Mojolicious::Plugin::WriteExcel> - Renderer for Excel spreadsheets
 
+=item *
+
+L<Mojolicious::Plugin::Xslate> - Renderer for Xslate templates
+
 =back
 
 =head2 Email
@@ -39,6 +43,25 @@ L<Mojolicious::Plugin::WriteExcel> - Renderer for Excel spreadsheets
 
 =item *
 L<Mojolicious::Plugin::Mail> - Mojolicious Plugin for send mail
+
+=back
+
+=head2 Authorization
+
+=over 2
+
+=item *
+L<Mojolicious::Plugin::BasicAuth> - Basic authorization helper
+
+=item *
+L<Mojolicious::Plugin::SslAuth> - SSL Client Certificate authorization helper
+
+=item *
+L<Mojolicious::Plugin::ParamsAuth> - Parameter authorization helper
+
+=item *
+
+L<Mojolicious::Plugin::Bcrypt> - Bcrypt helper
 
 =back
 
@@ -53,9 +76,15 @@ L<Mojolicious::Plugin::Recaptcha> - Render ReCaptchas
 L<Mojolicious::Plugin::EventSource> - Use EventSource with Mojolicious
 
 =item *
-L<Mojolicious::Plugin::BasicAuth> - Basic authorization helper
+L<Mojolicious::Plugin::Pedro> - Editor for your browser window
 
 =item *
-L<Mojolicious::Plugin::SslAuth> - SSL Client Certificate authorization helper
+L<Mojolicious::Plugin::ConsoleLogger> - Mojolicious Log messages in the browser console
+
+=item *
+L<Mojolicious::Plugin::Parallol> - Helper for parallel requests
+
+=item *
+L<Mojolicious::Plugin::ShareHelpers> - Helpers for social network sharing 
 
 =back
