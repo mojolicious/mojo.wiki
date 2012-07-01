@@ -165,6 +165,27 @@ you have to restart the service. For this just type in
 
 and your app will be restarted!
 
+=head1 Some pitfalls
+
+Uberspace is pretty well configured for proxy access, but you may
+have to change your program code to work with helpers like C<url_for>.
+Just add the following lines to your app, so C<url_for> knows, where
+your app is located externally.
+
+  app->hook(
+    before_dispatch => sub {
+      my $c = shift;
+      my $req = $c->req;
+      my $h = $req->headers;
+      if ($h->header('X-Forwarded-Host')) {
+        for ($req->url->base) {
+          $_->host(scalar $h->header('X-Forwarded-Host'));
+          $_->port(scalar $h->header('X-Forwarded-Port') || 80);
+        };
+      };
+    });
+
+
 =head1 And ... ?
 
 Now have fun with Mojolicious and discover the possibilities of your
