@@ -52,7 +52,21 @@ It will ask you, if you want to configue everything manually or not
 ... well, you'll be fine wit the default stuff, so just press "enter".
 Then you should automatically be forced to install your libraries via
 "local::lib" - so everything you do will be installed locally.
-That's cool. Say "yes" to everything until you are in the cpan prompt.
+That's cool. Say "yes" to everything until you are in the cpan prompt. 
+
+Alternatively you can adjust the settings in your local cpan configuration file
+that is located at C<~/.cpan/CPAN/MyConfig.pm>. All cpan settings are saved as a 
+key-value pair in the hash reference C<$CPAN::Config> in that file. The two crucial keys are C<makepl_arg> and C<mbuildpl_arg>. They contain the arguments that are passed to C<perl Make.PL> respectively C<perl Build.PL> (for more information see the B<Config Variables> section in the cpan documentation). For me it works with the following set-up:
+
+   'makepl_arg' => q[INSTALLDIRS=perl INSTALLBIN=~/bin/ INSTALLARCHLIB=~/perl5/ INSTALLPRIVLIB=~/perl5/ INSTALLSCRIPT=~/perl5/ INSTALLMAN1DIR=~/man/ INSTALLMAN3DIR=~/man/],
+   'mbuildpl_arg' => q[--install_path lib=~/perl5/ --install_path arch=~/perl5/ --install_path script=~/bin/ --install_path bindoc=~/man/ --install_path libdoc=~/man/],
+
+of course the directories C<~/man>, C<~/perl5> and C<~/bin> must exist. In order that perl find the installed modules i recommend to add the line
+
+    export PERL5LIB=~/perl5
+
+to your C<~/.bashrc>.
+
 
 Now upgrade ...
 
