@@ -64,6 +64,7 @@ There is documented support for Mojolicious for [[TextMate|http://github.com/kra
 
 ### Distribution
 * [[Portable Web Application]]
+* [[App Installation using Module::Build]]
 
 ## Example-Applications
 * [[Websocket chat|Writing websocket chat using Mojolicious Lite]]
