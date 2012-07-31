@@ -12,7 +12,7 @@ You create C<logrotate> config file in your application directory(in this exampl
     cd logrotate
     vi logrotate.conf
 
-The following setting is one example. Current log is copied to ohter file once per week. Logs before 12 weeks
+The following setting is one example. Current log is copied to other file once per week. Logs before 12 weeks
 are deleted.
 
     /home/ken/webapp/log/production.log {
