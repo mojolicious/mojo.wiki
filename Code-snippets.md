@@ -1,6 +1,11 @@
 # Code Snippets
 
+Self-contained chunks of example code, a kind of mini-app-let collection.
+
 ## Mini proxy
+
+From [gist](https://gist.github.com/42c32258713b34f3604e)
+provided by [xaka](http://irclog.perlgeek.de/mojo/2012-08-01)
 
     use Mojo::UserAgent;
     use Mojo::Server::Daemon;
