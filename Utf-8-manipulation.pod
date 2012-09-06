@@ -7,7 +7,7 @@
 If you want to manipulate UTF-8 string, you need enable utf8 pragma
 in all your scripts which contain UTF-8 strings.
 
-    use Mojolciious::Lite;
+    use Mojolicious::Lite;
     
     use utf8;
     
