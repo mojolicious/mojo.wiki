@@ -32,7 +32,8 @@ h2. Companies
 * "Mobile NTB news":http://m.ntb.no - Mobile news reader for norwegian journalists.
 * "NTT/Verio":http://verio.com/ - API/Product deployment
 * "OETIKER+PARTNER AG":http://it.oetiker.ch - Custom and Open Source Software
-* "Opera":http://opera.com
+* "Opera":http://opera.com/
+* "REG.RU":http://www.reg.ru/ -- Russian domain registrar and hoster. Mojolicious used in some subprojects
 * "Scalable Informatics Inc.":http://scalableinformatics.com/
 * "Thoughtpivot":http://www.thoughtpivot.com - A software design and services company that uses Mojolicious for many applications.
 * "YellowBot":http://yellowbot.com - Yellow Pages
