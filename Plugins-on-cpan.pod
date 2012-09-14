@@ -64,9 +64,18 @@ L<Mojolicious::Plugin::ParamsAuth> - Parameter authorization helper
 L<Mojolicious::Plugin::Bcrypt> - Bcrypt helper
 
 =item *
-L<Mojolicious::Plugin::Authentication> - A plugin to make authentication a bit easier 
+
+L<Mojolicious::Plugin::Authorization > - A plugin to make authorization a bit easier 
+
 =back
 
+=head2 Authentication
+
+=item *
+
+L<Mojolicious::Plugin::Authentication> - A plugin to make authentication a bit easier 
+
+=back
 =head2 Utilities
 
 =over 2
