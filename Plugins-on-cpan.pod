@@ -65,7 +65,7 @@ L<Mojolicious::Plugin::Bcrypt> - Bcrypt helper
 
 =item *
 
-L<Mojolicious::Plugin::Authorization > - A plugin to make authorization a bit easier 
+L<Mojolicious::Plugin::Authorization> - A plugin to make authorization a bit easier 
 
 =back
 
