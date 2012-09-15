@@ -61,6 +61,7 @@ There is documented support for Mojolicious for [[TextMate|http://github.com/kra
 * Mojolicious on [[Heroku|http://heroku.com]] (free service) in one easy step - [[mojo deploy heroku|http://tempire.github.com/mojolicious-command-deploy-heroku/]]
 * Mojolicious on [[Dreamhost|Dreamhost]] using FastCGI
 * Mojolicious on [[Uberspace|Uberspace]] using Hypnotoad
+* Mojolicious on [[dotCloud|http://thorsen.pm/perl/2012/09/15/mojo-dotcloud-deploy.html]]
 
 ### Distribution
 * [[Portable Web Application]]
