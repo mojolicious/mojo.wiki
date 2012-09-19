@@ -8,7 +8,7 @@ There are reasonable tools on the market which tests your code and formats it.
 A common one is the Perl module L<Perl::Tidy>. Perl::Tidy let's you specify the
 way your code is being formatted by using a configuration file named
 C<~/.perltidyrc>. The Mojolicious github repository has a nice perltidyrc
-included. Why not using the way the Mojolicious project format the code?
+included. Why not use the way the Mojolicious project formats the code?
 
 =over 2
 
