@@ -38,6 +38,10 @@ Mashup between Github and MetaCPAN: L<http://www.github-meets-cpan.com>
 
 PortableBBS: very portable web application example using CPAN module
 
+=item * L<https://github.com/robhammond/shortylicious>
+
+Shortylicious: minimal URL shortener using Mojolicious & CouchDB
+
 =back
 
 
