@@ -35,6 +35,7 @@ h2. Companies
 * "Opera":http://opera.com/
 * "REG.RU":http://www.reg.ru/ -- Russian domain registrar and hoster. Mojolicious used in some subprojects
 * "Scalable Informatics Inc.":http://scalableinformatics.com/
+* "Stix Utvikling AS":http://www.stix.no/ - Software developer in Norway
 * "Thoughtpivot":http://www.thoughtpivot.com - A software design and services company that uses Mojolicious for many applications.
 * "YellowBot":http://yellowbot.com - Yellow Pages
 * "Zappos.com":http://zappos.com - Shoes, Clothing, and More
