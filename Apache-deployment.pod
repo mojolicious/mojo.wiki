@@ -37,9 +37,9 @@ mod_proxy in Apache.
 
     </VirtualHost>
 
-Note that you must create subdomains for each applications in above way.
-
-and set MOJO_REVERSE_PROXY environment variable to C<1>, redirect_to method can write absolute URL right.
+Note that you must create subdomains for each applications in above way.  and
+set MOJO_REVERSE_PROXY environment variable to C<1>, redirect_to method can
+write absolute URL right.
 
     # Application Class
     sub startup {
@@ -47,13 +47,15 @@ and set MOJO_REVERSE_PROXY environment variable to C<1>, redirect_to method can 
         $ENV{MOJO_REVERSE_PROXY} = 1;
     }
 
-If you see apache "Service Temporarily Unavailable" error, SELinux mode is maybe set to "enforcing".
-Try to change mode or do setting properly.
-
-    vi /etc/selinux/config
+If you see apache "Service Temporarily Unavailable" error, SELinux mode is maybe
+set to "enforcing".  This usually happens on Red Hat based Linux distributions.
+SELinux forbids the Apache webserver to connect to the network. There is a
+certain boolean variable which be set. Please run the following command to allow
+the Apache webserver to connect to network (even it's on the localhost).
     
-    # Setting
-    SELINUX=disabled
+    $ sudo setsebool -P httpd_can_network_connect=1
+
+Please note: There is no need to turn off SELinux completely.
 
 =head2 Apache/mod_proxy (Path)
 
@@ -70,7 +72,8 @@ you can also do the following way using path.
 
     </VirtualHost>
 
-and set MOJO_REVERSE_PROXY environment variable to C<1>, redirect_to method can write absolute URL right.
+and set MOJO_REVERSE_PROXY environment variable to C<1>, redirect_to method can
+write absolute URL right.
 
     # Application Class
     sub startup {
@@ -78,7 +81,8 @@ and set MOJO_REVERSE_PROXY environment variable to C<1>, redirect_to method can 
         $ENV{MOJO_REVERSE_PROXY} = 1;
     }
 
-In this case not like using host name, you must set request base URL path by yourself.
+In this case not like using host name, you must set request base URL path by
+yourself.
 
     app->hook('before_dispatch' => sub {
         my $self = shift;
@@ -138,7 +142,11 @@ In this way you make Apache render static files from /public folder for you.
 
 =head3 Pretty "Web 2.0" URLs
 
-Nobody really likes URLs like C<www.mycompany.com/myapp.cgi/foo/bar>. Instead we want prefer seeing: C<www.mycompany.com/foo/bar>, they are much nicer to use. The following configuration will hide the fact that the application is running from a cgi. Particularly useful if your hosting environment forbids the use of C<ScriptAlias>.
+Nobody really likes URLs like C<www.mycompany.com/myapp.cgi/foo/bar>. Instead we
+want prefer seeing: C<www.mycompany.com/foo/bar>, they are much nicer to use.
+The following configuration will hide the fact that the application is running
+from a cgi. Particularly useful if your hosting environment forbids the use of
+C<ScriptAlias>.
 
      ## .htaccess
      RewriteEngine on
@@ -184,9 +192,10 @@ required for L<Mojolicious> L<PSGI> detection.
 
 =head2 Apache/Shared Hosting
 
-We have a discussion on the mailinglist about setting up mojo in shared environments.
+We have a discussion on the mailinglist about setting up mojo in shared
+environments.
 
 L<https://groups.google.com/group/mojolicious/browse_thread/thread/6f17653fe30ab884>
 
-And here is the actual example working equally well with mod_fastcgi and mod_cgi:
-L<http://github.com/kberov/MYDLjE/blob/master/.htaccess>
+And here is the actual example working equally well with mod_fastcgi and
+mod_cgi: L<http://github.com/kberov/MYDLjE/blob/master/.htaccess>
