@@ -1,0 +1,90 @@
+=head1 Projects and companies using Mojolicious
+
+
+=head2 Projects
+
+=over 4
+
+=item * L<Bootylite|https://github.com/memowe/bootylite> - A simple file based blog
+
+=item * L<Contenticious|http://memowe.github.com/contenticious> - a very simple but user-friendly file based "CMS"
+
+=item * L<dbToria|http://www.dbtoria.org> - A Generic Enduser Database Frontend ("source":https://github.com/oetiker/dbtoria)
+
+=item * L<Extopus|http:/www.extopus.org> - The Monitoring Aggregator ("source":https://github.com/oetiker/extopus)
+
+=item * L<FakeCall.net|http://www.fakecall.net> - Helping polite introverts get their productivity back
+
+=item * L<Gitweb Lite|https://github.com/yuki-kimoto/gitweblite> - Git repository viewer gitweb.cgi clone using Mojolicious
+
+=item * L<Mojocasts|http://mojocasts.com> - Screencasts about Mojolicious, served with Mojolicious
+
+=item * L<MojoExample|https://github.com/tempire/MojoExample> - Mojolicious example with DBIx::Class schema load, deploy, fixtures and tests
+
+=item * L<Mojolicio.us|http://mojolicio.us> - Mojolicious Framework Website
+
+=item * L<MYDLjE|https://github.com/kberov/MYDLjE> - Lightweight Content Management Framework
+
+=item * L<Quelology|http://faui2k3.org:3333/> - book series and translations ("source":https://github.com/moritz/quelology/)
+
+=item * L<remOcular|http://www.remocular.org> - Your Eyes in the cloud ("source":https://github.com/oetiker/remocular)
+
+=item * L<TVS|https://github.com/thoughtpivot/tvs> - An auto-syndicated news portal created by Thoughtpivot, and the code behind televisionsuicide.com
+
+=item * L<Tweetylicious|https://github.com/garu/tweetylicious> - a Twitter-like microblogging app in just one file
+
+=back
+
+=head2 Companies
+
+=over 4
+
+=item * L<ABBYY Language Services|http://abbyy-ls.com/>
+
+=item * L<ActiveState|http://www.activestate.com>
+
+=item * L<After 5|http://www.after5detroit.com> - The After 5 company hired Thoughtpivot to create after5detroit.com, which was written exclusively using Mojolicious::Lite.
+
+=item * L<app.nho.no|http://app.nho.no/> - Norwegian Employer's association Year conference app
+
+=item * L<Bayerischer Rundfunk|http://www.br.de>
+
+=item * L<Betsy|http://www.getbetsy.com> - Bet with friends!
+
+=item * L<Check-Host|http://check-host.net> - Website Monitoring and DNS Tools
+
+=item * L<Craigslist|http://craigslist.com> - Internal tools
+
+=item * L<Etnogenez|http://www.etnogenez.ru/> – Russian Literary Series
+
+=item * L<Frodio|http://frodio.com> – Social Radio System
+
+=item * L<KulturIT|http://www.kulturit.no> - uses Mojolicious for several applications including their "Digital Museum":http://www.digitaltmuseum.no/ search engine
+
+=item * L<Linode|http://www.linode.com> - Virtual Server provider that uses Mojolicious internally
+
+=item * L<Manikaran Power|http://www.manikaranpowerltd.in> - uses a Mojolicious-based bid management system
+
+=item * L<MeeTV|http://meetv.no/> - A scandinavian TV Guide
+
+=item * L<Mobile NTB news|http://m.ntb.no> - Mobile news reader for norwegian journalists.
+
+=item * L<NTT/Verio|http://verio.com/> - API/Product deployment
+
+=item * L<OETIKER+PARTNER AG|http://it.oetiker.ch> - Custom and Open Source Software
+
+=item * L<Opera|http://opera.com/>
+
+=item * L<REG.RU|http://www.reg.ru/> -- Russian domain registrar and hoster. Mojolicious used in some subprojects
+
+=item * L<Scalable Informatics Inc.|http://scalableinformatics.com/>
+
+=item * L<Stix Utvikling AS|http://www.stix.no/> - Software developer in Norway
+
+=item * L<Thoughtpivot|http://www.thoughtpivot.com> - A software design and services company that uses Mojolicious for many applications.
+
+=item * L<YellowBot|http://yellowbot.com> - Yellow Pages
+
+=item * L<Zappos.com|http://zappos.com> - Shoes, Clothing, and More
+
+=back
