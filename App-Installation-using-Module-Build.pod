@@ -1,4 +1,4 @@
-=head1 App Installation using Module Build
+=head1 App Installation using Module::Build
 
 There is an official recipe inside the Mojolicious documentation how to deploy
 your application using L<ExtUtils::MakeMaker>. If you are more familar with

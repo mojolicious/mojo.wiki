@@ -12,8 +12,9 @@ Actually it's just Perl syntax with some special things to take care about. If
 Perl code is being used inside the template it has to been prefixed with a '%'
 sign.  If you want to print the value of a variable the signs <%= $variable %>
 are being used. There is a difference between <%== $variable %> and <% $variable
-%>. Make sure to read [[the documentation|http://mojolicio.us/perldoc/Mojolicious/Guides/Rendering#Embedded_Perl]] about different templating tags, this
-will save you plenty of debugging efforts.
+%>. Make sure to read [[the
+documentation|http://mojolicio.us/perldoc/Mojolicious/Guides/Rendering#Embedded_Perl]]
+about different templating tags, this will save you plenty of debugging efforts.
 
 
 =head2 Embedded templates
@@ -63,4 +64,5 @@ In case the template gets too big, it can easily put into a "real" file.
 
 For further documentation, go to:
 
-[[Embedded Images in Mojolicious Lite|http://www.pkgbox.org/wordpress/2010/09/embedding-files-in-mojoliciouslite-apps/]]
+[[Embedded Images in Mojolicious
+Lite|http://www.pkgbox.org/wordpress/2010/09/embedding-files-in-mojoliciouslite-apps/]]

@@ -1,6 +1,8 @@
 =head1 The way to install newer version perl
 
-If you use CentOS < 6.0 or RedHat Enterprise Linux < 6.0, the Perl version is 5.8.x. Mojolicious doesn't support perl 5.8.x . You will need to install a newer version of perl.
+If you use CentOS < 6.0 or RedHat Enterprise Linux < 6.0, the Perl version is
+5.8.x. Mojolicious doesn't support perl 5.8.x . You will need to install a newer
+version of perl.
 
 Use C<perlbrew>. It is easy to install perl to user directory.
 

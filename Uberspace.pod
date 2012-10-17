@@ -34,13 +34,12 @@ you should log out and log in again and check, if it works.
 
   > perl -v
 
-If you still see your old perl coming up,
-check if there's a perl5.16.0 or somehing in your path.
-Maybe it will help to set an alias for perl in your .bashrc:
-alias perl="..."
-Now your perl should be hot. If it still can't be found you
-have to make some shebang fun like "#!/home/{username}/.toast/armed/bin/perl5.16.0" ... whatever.
-Shouldn't be complicated.
+If you still see your old perl coming up, check if there's a perl5.16.0 or
+somehing in your path.  Maybe it will help to set an alias for perl in your
+.bashrc: alias perl="..." Now your perl should be hot. If it still can't be
+found you have to make some shebang fun like
+"#!/home/{username}/.toast/armed/bin/perl5.16.0" ... whatever.  Shouldn't be
+complicated.
 
 =head1 Update your CPAN
 
@@ -55,13 +54,18 @@ Then you should automatically be forced to install your libraries via
 That's cool. Say "yes" to everything until you are in the cpan prompt. 
 
 Alternatively you can adjust the settings in your local cpan configuration file
-that is located at C<~/.cpan/CPAN/MyConfig.pm>. All cpan settings are saved as a 
-key-value pair in the hash reference C<$CPAN::Config> in that file. The two crucial keys are C<makepl_arg> and C<mbuildpl_arg>. They contain the arguments that are passed to C<perl Make.PL> respectively C<perl Build.PL> (for more information see the B<Config Variables> section in the cpan documentation). For me it works with the following set-up:
+that is located at C<~/.cpan/CPAN/MyConfig.pm>. All cpan settings are saved as a
+key-value pair in the hash reference C<$CPAN::Config> in that file. The two
+crucial keys are C<makepl_arg> and C<mbuildpl_arg>. They contain the arguments
+that are passed to C<perl Make.PL> respectively C<perl Build.PL> (for more
+information see the B<Config Variables> section in the cpan documentation). For
+me it works with the following set-up:
 
    'makepl_arg' => q[INSTALLDIRS=perl INSTALLBIN=~/bin/ INSTALLARCHLIB=~/perl5/ INSTALLPRIVLIB=~/perl5/ INSTALLSCRIPT=~/perl5/ INSTALLMAN1DIR=~/man/ INSTALLMAN3DIR=~/man/],
    'mbuildpl_arg' => q[--install_path lib=~/perl5/ --install_path arch=~/perl5/ --install_path script=~/bin/ --install_path bindoc=~/man/ --install_path libdoc=~/man/],
 
-of course the directories C<~/man>, C<~/perl5> and C<~/bin> must exist. In order that perl find the installed modules i recommend to add the line
+of course the directories C<~/man>, C<~/perl5> and C<~/bin> must exist. In order
+that perl find the installed modules i recommend to add the line
 
     export PERL5LIB=~/perl5
 
@@ -134,17 +138,16 @@ just add a rewrite rule to your .htaccess.
 
 (Just add more rules, for example for your public folder etc.)
 
-Okay ... hypnotoad is running, the rewrite rules are set -
-check if everything works as expected! Open your browser and go to your uberspace:
+Okay ... hypnotoad is running, the rewrite rules are set - check if everything
+works as expected! Open your browser and go to your uberspace:
 
   https://{username}.{servername}.uberspace.de/
 
-Does it work? Great!
-(If it doesn't, maybe you have to change the shebang of your app to find
-your perl  version or something.)
+Does it work? Great!  (If it doesn't, maybe you have to change the shebang of
+your app to find your perl  version or something.)
 
-Everything is fine ... or ... wait a minute?
-What happens, if the process dies or the guys from Uberspace stumble upon a cable??!
+Everything is fine ... or ... wait a minute?  What happens, if the process dies
+or the guys from Uberspace stumble upon a cable??!
 
 First stop your hypnotoad:
 
@@ -152,11 +155,10 @@ First stop your hypnotoad:
 
 =head1 Configure Daemon Tools
 
-Uberspace uses daemon tools to set up your hypnotoad as a service process
-that will be controlled and restarted automatically.
-To the best of my knowledge, this will unfortunately mean:
-No hot deployment anymore, because if the daemon is restarted,
-the workers won't die gracefully ... whatever.
+Uberspace uses daemon tools to set up your hypnotoad as a service process that
+will be controlled and restarted automatically.  To the best of my knowledge,
+this will unfortunately mean: No hot deployment anymore, because if the daemon
+is restarted, the workers won't die gracefully ... whatever.
 
 First create your personal service directory:
 
@@ -202,7 +204,7 @@ your app is located externally.
 
 =head1 And ... ?
 
-Now have fun with Mojolicious and discover the possibilities of your
-Uberspace, using MongoDB, CouchDB ... even websockets are possible,
-if you ask the administrators to open the port for it.
-More information can be found on the [[Uberspace Wiki|http://uberspace.de/dokuwiki/]] (in german).
+Now have fun with Mojolicious and discover the possibilities of your Uberspace,
+using MongoDB, CouchDB ... even websockets are possible, if you ask the
+administrators to open the port for it.  More information can be found on the
+[[Uberspace Wiki|http://uberspace.de/dokuwiki/]] (in german).

@@ -1,7 +1,12 @@
 =head1 Plugins on CPAN (or other places)
 
-A lot of independent developers create plugins for Mojolicious and put them on the internet. They are maintained by their creators - remember this if you ask questions about them on the mailing list or in IRC.
-Some Mojolicious plugins on CPAN have the namespace B<MojoX>. This namespace is deprecated and most plugins within this namespace are not up to date. Always check the recency of the plugins you want to use before installation: They may not work as proclaimed with recent versions of Mojolicious.
+A lot of independent developers create plugins for Mojolicious and put them on
+the internet. They are maintained by their creators - remember this if you ask
+questions about them on the mailing list or in IRC.  Some Mojolicious plugins on
+CPAN have the namespace B<MojoX>. This namespace is deprecated and most plugins
+within this namespace are not up to date. Always check the recency of the
+plugins you want to use before installation: They may not work as proclaimed
+with recent versions of Mojolicious.
 
 =head2 Database
 

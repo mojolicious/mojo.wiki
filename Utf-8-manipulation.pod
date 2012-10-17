@@ -4,8 +4,8 @@
 
 =head2 Enable utf8 pragma
 
-If you want to manipulate UTF-8 string, you need enable utf8 pragma
-in all your scripts which contain UTF-8 strings.
+If you want to manipulate UTF-8 string, you need enable utf8 pragma in all your
+scripts which contain UTF-8 strings.
 
     use Mojolicious::Lite;
     
@@ -13,25 +13,24 @@ in all your scripts which contain UTF-8 strings.
     
     my $name = "おおつか　たろう";
 
-This is basic convention in Perl,
-and you remember to save the script as UTF-8.
+This is basic convention in Perl, and you remember to save the script as UTF-8.
 
 =head2 Request
 
-In L<Mojolicious>, all strings which contain requests are converted
-to Perl internal strings.
+In L<Mojolicious>, all strings which contain requests are converted to Perl
+internal strings.
 
     # Parameter value of "foo" is a Perl internal string
     my $foo = $self->req->param('foo');
 
-If you save it to data storage such as RDBMS, you must encode it
-to a byte string by using C<encode()> from the L<Encode> module.
+If you save it to data storage such as RDBMS, you must encode it to a byte
+string by using C<encode()> from the L<Encode> module.
 
     use Encode 'encode';
     $foo = encode('UTF-8', $foo);
 
-Generally, you can use the DBD feature of converting a Perl internal
-string to byte string if the DBD provides that feature.
+Generally, you can use the DBD feature of converting a Perl internal string to
+byte string if the DBD provides that feature.
 
     # SQLite
     my $dbh = DBI->connect($data_source, undef, undef, {sqlite_unicode => 1});
@@ -39,13 +38,14 @@ string to byte string if the DBD provides that feature.
     # MySQL
     my $dbh = DBI->connect($data_source, $user, $password, {mysql_enable_utf8 => 1});
 
-Please note, that this setting shall to done upon connecting to the database, not in the middle of a connection.
+Please note, that this setting shall to done upon connecting to the database,
+not in the middle of a connection.
 
 =head2 Rendering
 
-In HTML rendering, Perl internal strings are automatically converted
-to UTF-8 byte strings. The character set should be specified
-in HTML header "http-equiv" attribute.
+In HTML rendering, Perl internal strings are automatically converted to UTF-8
+byte strings. The character set should be specified in HTML header "http-equiv"
+attribute.
     
     get '/' => 'index';
     app->start;
@@ -65,17 +65,18 @@ in HTML header "http-equiv" attribute.
 
 =head2 JSON configuration file
 
-When you read configuration from a configuration file as JSON using the C<json_config> plugin,
-the data is converted from a UTF-8 byte string to a Perl internal string,
-so remember to save the configuration file as UTF-8.
+When you read configuration from a configuration file as JSON using the
+C<json_config> plugin, the data is converted from a UTF-8 byte string to a Perl
+internal string, so remember to save the configuration file as UTF-8.
 
     # Load JSON configuration file
     plugin 'json_config';
 
 =head2 JSON Rendering
 
-When you render JSON data, the data is converted from Perl internal strings to UTF-8 byte strings,
-so all strings provided to the renderer must be Perl internal strings (not preencoded to UTF-8 or another charset).
+When you render JSON data, the data is converted from Perl internal strings to
+UTF-8 byte strings, so all strings provided to the renderer must be Perl
+internal strings (not preencoded to UTF-8 or another charset).
 
     # JSON rendering
     $self->render_json($data);
@@ -90,8 +91,9 @@ In test script, you enable utf8 pragma, and save the script as UTF-8.
 
     my $t = Test::Mojo->new(...);
 
-If you want to contain UTF-8 byte string in query string of URL, use C<url_escape()> of L<Mojo::ByteStream>.
-C<b()> is shortcut of Mojo::ByteStream->new.
+If you want to contain UTF-8 byte string in query string of URL, use
+C<url_escape()> of L<Mojo::ByteStream>.  C<b()> is shortcut of
+Mojo::ByteStream->new.
     
     # Test get request 
     my $url = '/foo?name=すずき';
@@ -99,8 +101,9 @@ C<b()> is shortcut of Mojo::ByteStream->new.
     $t->get_ok($url)
       ->status_is(200)
 
-If you want to post form data for test, specify the Character set as the second argument.
-All parameter names and values are converted from Perl internal string to byte string. 
+If you want to post form data for test, specify the Character set as the second
+argument.  All parameter names and values are converted from Perl internal
+string to byte string. 
     
     # Test post request
     $t->post_form_ok('/foo', 'UTF-8' => {name => 'すずき'})

@@ -2,23 +2,33 @@
 
 =head1 Mojolicious on Dreamhost with FastCGI
 
-Dreamhost is a popular web hosting company that provides various services related to hosting websites, either with private servers or shared hosts.
+Dreamhost is a popular web hosting company that provides various services
+related to hosting websites, either with private servers or shared hosts.
 
-Here we address the installation of a Mojolicious application - Mojolicious::Lite to be more precise - using FastCGI on a Dreamhost shared host without any privileged access (such as root password or sudo).
+Here we address the installation of a Mojolicious application -
+Mojolicious::Lite to be more precise - using FastCGI on a Dreamhost shared host
+without any privileged access (such as root password or sudo).
 
 =head2 Creating user and domain
 
-The first step to install a web application on Dreamhost is create a user account with shell access, and a domain pointing to some directory of that account.
+The first step to install a web application on Dreamhost is create a user
+account with shell access, and a domain pointing to some directory of that
+account.
 
-Multiple applications and multiple domains can be configured under the same user account, but in this example we will use both an new account and a new domain to show all steps in detail.
+Multiple applications and multiple domains can be configured under the same user
+account, but in this example we will use both an new account and a new domain to
+show all steps in detail.
 
 =head3 User
 
 A new user can be created through the administrative panel of Dreamhost.
 
-Under B<Type of User Account> we tick B<Shell: Allows SFTP/FTP plus shell access>. This will allow that new user to access the server via ssh.
+Under B<Type of User Account> we tick B<Shell: Allows SFTP/FTP plus shell
+access>. This will allow that new user to access the server via ssh.
 
-This is optional, but we also select the option B<Enhanced security> to leave this account completely isolated, so none of our other user accounts can access the files under this account.
+This is optional, but we also select the option B<Enhanced security> to leave
+this account completely isolated, so none of our other user accounts can access
+the files under this account.
 
 =head3 Domain
 
@@ -26,63 +36,87 @@ A domain or subdomain can also be configured via the control panel of Dreamhost.
 
 In this tutorial we'll use a sub-domain, but it could be any other domain. 
 
-In the option B<Domain to host>, we add the name of the sub-domain that will run the Mojolicious application. In our case, B<test.blabos.org>.
+In the option B<Domain to host>, we add the name of the sub-domain that will run
+the Mojolicious application. In our case, B<test.blabos.org>.
 
-In the option B<Do you want the www in your URL?> we choose B<Remove WWW>. This is a personal choice, it doesn't really matter to the process.
+In the option B<Do you want the www in your URL?> we choose B<Remove WWW>. This
+is a personal choice, it doesn't really matter to the process.
 
-In the option B<PHP mode> we select B<PHP 5 FastCGI>. This is I<really important>, as it enables FastCGI support into the directory that our sub-domain points to.
+In the option B<PHP mode> we select B<PHP 5 FastCGI>. This is I<really
+important>, as it enables FastCGI support into the directory that our sub-domain
+points to.
 
-B<NOTE>: In the Dreamhost wiki they warn users that, unfortunately, they only support FastCGI with PHP. Since we're using FastCGI with Perl, we're on our own. But then again, that's why you're reading this, right? :)
+B<NOTE>: In the Dreamhost wiki they warn users that, unfortunately, they only
+support FastCGI with PHP. Since we're using FastCGI with Perl, we're on our own.
+But then again, that's why you're reading this, right? :)
 
-Under the B<Web directory> option you may configure the directory that better suits your needs. This directory is where the sub-domain will point to and where we will install our Mojolicious application later.
+Under the B<Web directory> option you may configure the directory that better
+suits your needs. This directory is where the sub-domain will point to and where
+we will install our Mojolicious application later.
 
-The DNS update should take a few hours, so make sure to set both the user and the domain in advance (a day or two, for example).
+The DNS update should take a few hours, so make sure to set both the user and
+the domain in advance (a day or two, for example).
 
-After the updates take effect, you will be able to log into the sub-domain via ssh and access it (the directory configured above) via a browser. Yay!
+After the updates take effect, you will be able to log into the sub-domain via
+ssh and access it (the directory configured above) via a browser. Yay!
 
 =head2 Configuring Perl with local::lib
 
-Now it's time to setup local::lib, so we are able to install Perl modules from L<http://cpan.org> directly into the home directory of our regular user. If you don't know how to do that, here's a crash-course:
+Now it's time to setup L<local::lib>, so we are able to install Perl modules
+from L<http://cpan.org> directly into the home directory of our regular user. If
+you don't know how to do that, here's a crash-course:
 
 1. Log into the server with you new user
 
-2. Install "cpanm". This really helps installation under Dreamhost, as the plain "cpan" can be quite heavy in terms of memory/cpu usage, leading Dreamhost's bots to kill it right in the middle of an installation.
+2. Install C<cpanm>. This really helps installation under Dreamhost, as the
+plain "cpan" can be quite heavy in terms of memory/cpu usage, leading
+Dreamhost's bots to kill it right in the middle of an installation.
 
   [server]$ curl -L http://cpanmin.us | perl - App::cpanminus
 
-After that command, cpanm will be installed under $HOME/perl5/bin, but your $PATH and local::lib environment is not set yet.
+After that command, cpanm will be installed under F<$HOME/perl5/bin>, but your
+F<$PATH> and L<local::lib> environment is not set yet.
 
-3. Install local::lib
+3. Install L<local::lib>
 
   [server]$ $HOME/perl5/bin/cpanm local::lib
 
-then add this to your $HOME/.bash_profile file, so local::lib sets up all the required environment variables for local module installation:
+then add this to your F<$HOME/.bash_profile> file, so L<local::lib> sets up all
+the required environment variables for local module installation:
 
   [server]$ echo 'eval $(perl -I$HOME/perl5/lib/perl5 -Mlocal::lib)' >> ~/.bash_profile
 
-B<NOTE>: Usually we add the line above to C<.bashrc>, but for Dreamhost, C<.bash_profile> is what we're aiming for.
+B<NOTE>: Usually we add the line above to F<.bashrc>, but for Dreamhost,
+F<.bash_profile> is what we're aiming for.
 
-4. Start your local::lib environment! Now that we've setup our C<.bash_profile> file, we can just log out and log back in, or simply call it again, like so:
+4. Start your L<local::lib> environment! Now that we've setup our
+F<.bash_profile> file, we can just log out and log back in, or simply call it
+again, like so:
 
   [server]$ . ~/.bash_profile
 
-B<NOTE>: the command above is a dot, then a space, then ~/.bash_profile.
+B<NOTE>: the command above is a dot, then a space, then F<~/.bash_profile>.
 
 =head2 Mojolicious Installation
 
-After configuring the local::lib module we install Mojolicious with the command:
+After configuring the L<local::lib> module we install Mojolicious with the
+command:
 
     [server]$ cpanm Mojolicious
 
-Mojolicious just depends on Perl's core modules, so the installation should be pretty fast.
+Mojolicious just depends on Perl's core modules, so the installation should be
+pretty fast.
 
-Since version 1.98, Mojolicious has no native FastCGI support anymore, so we have to install the FastCGI server separately.
+Since version 1.98, Mojolicious has no native FastCGI support anymore, so we
+have to install the FastCGI server separately.
 
     [server]$ cpanm Mojo::Server::FastCGI
 
-See [[Installation of FastCGI]] for more information.
+See L<Installation of FastCGI|https://github.com/kraih/mojo/wiki/Deploying-on-Lighttpd-with-FastCGI>
+for more information.
 
-After this we will create our own little test application within the directory which the sub-domain points to. In our case, it's C<test.blabos.org>:
+After this we will create our own little test application within the directory
+which the sub-domain points to. In our case, it's C<test.blabos.org>:
 
     [server]$ cd test.blabos.org 
     [server]$ ls 
@@ -109,7 +143,9 @@ Let's create our test application containing only the lines:
     <center><h1><%= $message %></h1></center>
     </body></html>
 
-B<NOTE>: This is our test application. You could either use this, write your own, or just create a new application from the standard templates via the command C<mojo generate lite_app app.pl> on your shell.
+B<NOTE>: This is our test application. You could either use this, write your
+own, or just create a new application from the standard templates via the
+command C<mojo generate lite_app app.pl> on your shell.
 
 Now we need to give permission to execute it:
 
@@ -119,7 +155,8 @@ We can test out Mojolicious application by typing:
 
    [server]$ ./app.pl cgi
 
-This will output the rendered content right on the terminal and let you make sure the app is ok.
+This will output the rendered content right on the terminal and let you make
+sure the app is ok.
 
 We could also test it using Mojolicious' internal web server:
 
@@ -128,19 +165,33 @@ We could also test it using Mojolicious' internal web server:
     listening (http://*:3000)
     Server available at http://*:3000.
 
-And point our browser to http://server.dreamhost.com:3000 (where "server.dreamhost.com" is the DreamHost server where you logged in, B<NOT> your application's domain name). You should note, however, that I<running daemons in your DreamHost shared account might conflict with Dreamhost's policy>, so you're advised against it. We keep this information here as it might be useful for those with a dedicated account.
+And point our browser to L<http://server.dreamhost.com:3000> (where
+C<server.dreamhost.com> is the DreamHost server where you logged in, B<NOT> your
+application's domain name).
+
+B<You should note, however, that running daemons in your DreamHost shared
+account might conflict with Dreamhost's policy, so you're advised against it.>
+
+We keep this information here as it might be useful for those with a dedicated
+account.
 
 =head2 .htaccess file and Application
 
-At this point we only guaranteed that our application does not contain syntax errors and it is fully functional. We still need to configure the FastCGI environment.
+At this point we only guaranteed that our application does not contain syntax
+errors and it is fully functional. We still need to configure the FastCGI
+environment.
 
 =head3 Application
 
-Because of Dreamhost's process management policy on the shared server, the script executable application B<MUST> be renamed from C<app.pl> to C<dispatch.fcgi>:
+Because of Dreamhost's process management policy on the shared server, the
+script executable application B<MUST> be renamed from C<app.pl> to
+C<dispatch.fcgi>:
 
     [server]$ mv app.pl dispatch.fcgi
 
-The application also needs to get explicit paths to the modules that were installed in the user directory. This means we need to add a couple of new lines in our application:
+The application also needs to get explicit paths to the modules that were
+installed in the user directory. This means we need to add a couple of new lines
+in our application:
 
     #!/usr/bin/env perl
     use lib '/home/user/perl5/lib/perl5';  # [new] replace "user" with your username
@@ -163,13 +214,18 @@ The application also needs to get explicit paths to the modules that were instal
     </body></html>
 
 
-Another detail documented in the Dreamhost wiki is that both your C<dispatch.fcgi> application and the directory where it lies need to belong to the same user and group account you created. In addition, both must have write permission enabled for the whole group.
+Another detail documented in the Dreamhost wiki is that both your
+C<dispatch.fcgi> application and the directory where it lies need to belong to
+the same user and group account you created. In addition, both must have write
+permission enabled for the whole group.
 
-In our tests this configuration was irrelevant, but since it's documented, let's keep it: 
+In our tests this configuration was irrelevant, but since it's documented, let's
+keep it: 
 
     [server]$ chmod -R g+w TestApp/
 
-Our directory structure from the root directory of the sub-domain should now be something like:
+Our directory structure from the root directory of the sub-domain should now be
+something like:
 
     [server]$ tree -a
     .
@@ -180,24 +236,39 @@ Our directory structure from the root directory of the sub-domain should now be 
     |-- favicon.ico
     `-- quickstart.html
 
-The files favicon.gif, favicon.ico and quickstart.html are installed by Dreamhost when creating the sub domain and have absolutely nothing to do with our application.
+The files favicon.gif, favicon.ico and quickstart.html are installed by
+Dreamhost when creating the sub domain and have absolutely nothing to do with
+our application.
 
 =head3 .htaccess
 
-To configure the FastCGI environment, we need to create a file called C<.htaccess> in the directory pointed to by our sub-domain (in our case, test.blabos.org). This file allows us to pass custom settings to Dreamhost's web server (Apache) that apply only to our application (that directory tree) and without requiring any administrative access. For details about .htaccess files, see the Apache documentation.
+To configure the FastCGI environment, we need to create a file called
+C<.htaccess> in the directory pointed to by our sub-domain (in our case,
+test.blabos.org). This file allows us to pass custom settings to Dreamhost's web
+server (Apache) that apply only to our application (that directory tree) and
+without requiring any administrative access. For details about F<.htaccess>
+files, see the Apache documentation.
 
 Now begins the tricky part :)
 
-According to the [[FastCGI documentation in the Dreamhost wiki|http://wiki.dreamhost.com/FastCGI]], our .htaccess file must have the content below:
+According to the
+L<FastCGI documentation in the Dreamhost wiki|http://wiki.dreamhost.com/FastCGI>,
+our .htaccess file must have the content below:
 
     Options +FollowSymLinks +ExecCGI
     AddHandler fastcgi-script .fcgi
     RewriteEngine On
     RewriteRule ^(.*)$ TestApp/dispatch.fcgi [QSA,L]
 
-B<NOTE>: Remember, our application is under C<$HOME/test.blabos.org/TestApp>. Replace "TestApp" above with whatever sub-directory you placed your application in.
+B<NOTE>: Remember, our application is under C<$HOME/test.blabos.org/TestApp>.
+Replace "TestApp" above with whatever sub-directory you placed your application
+in.
 
-Although this configuration allows our application startup, it is insufficient to ensure the correct functioning of Mojolicious routes. This may lead to a preliminary false sense of correctness since the application starts. As the complete configuration of mod_rewrite is also beyond the scope of this text, let's just say that the configuration that best behaved for us was:
+Although this configuration allows our application startup, it is insufficient
+to ensure the correct functioning of Mojolicious routes. This may lead to a
+preliminary false sense of correctness since the application starts. As the
+complete configuration of mod_rewrite is also beyond the scope of this text,
+let's just say that the configuration that best behaved for us was:
 
     Options +FollowSymLinks +ExecCGI
     AddHandler fastcgi-script .fcgi
@@ -205,17 +276,24 @@ Although this configuration allows our application startup, it is insufficient t
     RewriteRule ^(TestApp/dispatch\.fcgi/.*)$ - [L]
     RewriteRule ^(.*)$ TestApp/dispatch.fcgi/$1 [QSA,PT,L]
 
-You may explore all other options of configuration, but remember to kill your application whenever you update the .htaccess file. Again, there's a catch. After you kill the process you MUST erase the session files at /tmp directory:
+You may explore all other options of configuration, but remember to kill your
+application whenever you update the .htaccess file. Again, there's a catch.
+After you kill the process you MUST erase the session files at /tmp directory:
 
     [server]$ killall -9 dispatch.fcgi && rm /tmp/sess_* -Rf > /dev/null 2>&1
 
-Missing this will most likely throw you into a deep pit of mess. Don't worry about removing other people's session files on /tmp, since your user won't have permission to do it. Or at least we hope so :)
+Missing this will most likely throw you into a deep pit of mess. Don't worry
+about removing other people's session files on /tmp, since your user won't have
+permission to do it. Or at least we hope so :)
 
-Now the application should be working, and opening "http://yourdomain" should give you that nice and warm "Hello, Dreamhost!" message.
+Now the application should be working, and opening L<http://yourdomain> should
+give you that nice and warm "Hello, Dreamhost!" message.
 
 =head2 Updating your app
 
-If you later decide to expand your Lite application to a full-blown Mojolicious app, remember that you need to touch "dispatch.fcgi" every time you want to restart it:
+If you later decide to expand your Lite application to a full-blown Mojolicious
+app, remember that you need to touch F<dispatch.fcgi> every time you want to
+restart it:
 
    [server]$ touch dispatch.fcgi
 

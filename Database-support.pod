@@ -53,19 +53,29 @@ pure Perl client is provided, too.
 L<http://fallabs.com/kyotocabinet/>
 L<http://fallabs.com/kyototycoon/>
 
-Kyoto Cabinet and its database server Kyoto Tycoon may also be viable NoSQL databases. While there are no Perl bindings for the latter yet its RESTful HTTP interface can be easily accessed using Mojo.
+Kyoto Cabinet and its database server Kyoto Tycoon may also be viable NoSQL
+databases. While there are no Perl bindings for the latter yet its RESTful HTTP
+interface can be easily accessed using Mojo.
 
 =head2 DBIx::Simple + SQL::Abstract
 
-L<DBIx::Simple> in combination with L<SQL::Abstract> is a simple but powerful alternative of a full blown ORM like DBIx::Class. 
+L<DBIx::Simple> in combination with L<SQL::Abstract> is a simple but powerful
+alternative of a full blown ORM like L<DBIx::Class>. 
 
-DBIx::Simple has only one optional dependency, except L<DBI> and the database driver you use - L<Object::Accessor>. It provides per-object (rather than per-class) accessors. Of course you can ignore it if you do not use this feature.
-Note also that Object::Accessor is part of the core Perl distribution since version 5.10.0.
+L<DBIx::Simple> has only one optional dependency, except L<DBI> and the database
+driver you use - L<Object::Accessor>. It provides per-object (rather than
+per-class) accessors. Of course you can ignore it if you do not use this
+feature.  Note also that L<Object::Accessor> is part of the core Perl
+distribution since version 5.10.0.
 
-Although SQL::Abstract looks like having much more dependencies, they are needed only during testing, so you can safely use the module with your application in a shared(hostile) environment. Just unpack it in your C<lib> directory. And you can always use L<cpanm> of course.
+Although L<SQL::Abstract> looks like having much more dependencies, they are
+needed only during testing, so you can safely use the module with your
+application in a shared(hostile) environment. Just unpack it in your C<lib>
+directory. And you can always use L<cpanm> of course.
 
-You can build a Mojolicious plugin and use it in your application. The MYDLjE CMS (L<https://github.com/kberov/MYDLjE>) has a pretty good example. 
-See L<https://github.com/kberov/MYDLjE/blob/master/perl/lib/MYDLjE/Plugin/DBIx.pm> 
+You can build a Mojolicious plugin and use it in your application. The MYDLjE
+CMS (L<https://github.com/kberov/MYDLjE>) has a pretty good example.  See
+L<https://github.com/kberov/MYDLjE/blob/master/perl/lib/MYDLjE/Plugin/DBIx.pm>
 and L<https://github.com/kberov/MYDLjE/blob/master/perl/lib/MYDLjE/M.pm>.
 
 =head2 DBIx::Custom

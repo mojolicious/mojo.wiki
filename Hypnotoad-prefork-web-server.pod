@@ -1,7 +1,8 @@
 =head1 Hypnotoad Prefork Web Server
 
-L<Mojo::Server::Hypnotoad> is built-in prefork web server in production environment.
-C<hypnotoad> is command line interface to run Mojolicious application by L<Mojo::Server::Hypnotoad>.
+L<Mojo::Server::Hypnotoad> is built-in prefork web server in production
+environment.  C<hypnotoad> is command line interface to run Mojolicious
+application by L<Mojo::Server::Hypnotoad>.
 
 =head1 Management
 
@@ -11,8 +12,7 @@ Start Server.
 
     hypnotoad myapp.pl
 
-Server start on port 8080 by default.
-you can access it from web browser.
+Server start on port 8080 by default.  you can access it from web browser.
 
     http://localhost:8080
 
@@ -28,12 +28,13 @@ Process ID file is created in the same directory.
 
     hypnotoad myapp.pl
 
-Hypnotoad will finish responding to existing requests; all new requests will use the reloaded code.
+Hypnotoad will finish responding to existing requests; all new requests will use
+the reloaded code.
 
 =head2 How to start server automatically after OS start on Unix
 
-If you want to run server from root user,
-you switch application user and type C<hypnotoad> command.
+If you want to run server from root user, you switch application user and type
+C<hypnotoad> command.
 
     su - appuser -c 'hypnotoad $HOME/webapp/myapp/myapp.pl'
 
@@ -43,9 +44,9 @@ And you add this into OS startup config file such as rc.local
 
 =head2 How to start server automatically after OS start on Mac OS X
 
-If you are working under Mac OS X, you can use the command C<launchctl> and create
-a corresponding .plist file to run hypnotoad on startup. The following is a working example that
-you can save as
+If you are working under Mac OS X, you can use the command C<launchctl> and
+create a corresponding .plist file to run hypnotoad on startup. The following is
+a working example that you can save as
 
     ~/Library/LaunchAgents/us.mojolicio.hypnotoad.plist
 
@@ -90,13 +91,14 @@ Use the following command to install as autostart item, "unload" to remove.
 
     launchctl load -w ~/Library/LaunchAgents/us.mojolicio.hypnotoad.plist
 
-The format of these files and C<launchctl> is well documented - just google
-for launchctl plist and pick the Apple developer links.
+The format of these files and C<launchctl> is well documented - just google for
+launchctl plist and pick the Apple developer links.
 
 =head2 Access through proxy server
 
-In production deployment, generally proxy server is used to access hypnotoad server.
-The following is apache/mod_proxy config file example using virtual host.
+In production deployment, generally proxy server is used to access hypnotoad
+server.  The following is apache/mod_proxy config file example using virtual
+host.
 
      <VirtualHost *:80>
 
@@ -112,13 +114,14 @@ See [[Apache deployment]] in detail.
 
 =head2 Database connection problem in preforking
 
-If you connect to database before preforking server and you use the connection to execute SQL,
-You see the following error in log or STDERR, for example, in MySQL.
+If you connect to database before preforking server and you use the connection
+to execute SQL, You see the following error in log or STDERR, for example, in
+MySQL.
 
     MySQL server has gone away
 
-The most simple solution is that you connect to database after preforking server.
-so you can establish the following two rules.
+The most simple solution is that you connect to database after preforking
+server.  so you can establish the following two rules.
 
 =over 4
 
@@ -225,7 +228,9 @@ B<Mojolicious::Lite>
 
 =head2 DBIx::Connector
 
-Best way to to solve database connection problem in preforking is using L<DBIx::Connector>. L<DBIx::Connector> is database connection manager. Even if database connection is closed, the connection is automatically reconnected.
+Best way to to solve database connection problem in preforking is using
+L<DBIx::Connector>. L<DBIx::Connector> is database connection manager. Even if
+database connection is closed, the connection is automatically reconnected.
 
     my $connector = DBIx::Connector->new(
         "dbi:mysql:database=$database",
@@ -249,18 +254,4 @@ L<DBIx::Custom> support L<DBIx::Connector>.
         }
     );
     my $dbi = DBIx::Custom->connect(connector => $connector);
-
-
-
-
-
-
-
-  
-
-
-
-
- 
-
 

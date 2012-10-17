@@ -4,7 +4,8 @@
 
 =head3 Serve information about a database with Mojolicious
 
-If you want to see serve information related to a SQLite database(table definitions, rows, etc.), use L<Mojolicious::Plugin::SQLiteViewerLite>
+If you want to see serve information related to a SQLite database(table
+definitions, rows, etc.), use L<Mojolicious::Plugin::SQLiteViewerLite>
 
   # Mojolicious::Lite
   # dbh is a database handle already connected to the database

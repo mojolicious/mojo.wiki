@@ -1,6 +1,7 @@
 =head1 MySQL
 
-MySQL is one of the RDBMS(Relational Database Management System) available. In this document, an overview of the installation process is described. 
+MySQL is one of the RDBMS(Relational Database Management System) available. In
+this document, an overview of the installation process is described. 
 
 =head2 MySQL Installation
 
@@ -12,8 +13,9 @@ CentOS/Fedora come with an installer called C<yum>:
     yum -y install mysql-libs
     yum -y install mysql-devel
 
-In particular, you will need I<mysql-devel>, since it contains the C headers needed by DBD::mysql (see below.)
-(Perhaps I<mysql-libs> and I<mysql> are not needed)
+In particular, you will need I<mysql-devel>, since it contains the C headers
+needed by DBD::mysql (see below.) (Perhaps I<mysql-libs> and I<mysql> are not
+needed)
 
 =head2 Common MySQL operations
 
@@ -39,7 +41,8 @@ Add a database user named B<app1>.
 
     GRANT ALL ON app1.* TO 'app1'@'localhost' IDENTIFIED BY 'password';
 
-This user will have all the privileges on the database, and will log in with the password B<password>.
+This user will have all the privileges on the database, and will log in with the
+password B<password>.
 
 =back
 
@@ -59,7 +62,8 @@ DBD::mysql is the DBD driver used by DBI to access MySQL servers. TO install it:
 
 =head2 Connecting to MySQL server using DBI
 
-To connect to  a local MySQL server to the B<app1> database, as the user B<app1> created above:
+To connect to  a local MySQL server to the B<app1> database, as the user B<app1>
+created above:
 
     use DBI;
     my $database = 'app1';
@@ -71,7 +75,8 @@ To connect to  a local MySQL server to the B<app1> database, as the user B<app1>
 
 =head3 Serve information about a database with Mojolicious
 
-If you want to see serve information related to a MySQL database(table definitions, rows, etc.), use L<Mojolicious::Plugin::MySQLViewerLite>
+If you want to see serve information related to a MySQL database(table
+definitions, rows, etc.), use L<Mojolicious::Plugin::MySQLViewerLite>
 
   # Mojolicious::Lite
   # dbh is a database handle already connected to the database

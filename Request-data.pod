@@ -2,8 +2,10 @@
 
 =head1 Request Data
 
-Request data (GET or POST parameters) can be accessed using the C<param> method of a L<Mojolicious::Controller> object.
-Similarly to the param method in L<CGI>, you can call param without any arguments to get a list of the parameter names, or with an argument to get the value(s) of the parameter with that name:
+Request data (GET or POST parameters) can be accessed using the C<param> method
+of a L<Mojolicious::Controller> object.  Similarly to the param method in
+L<CGI>, you can call param without any arguments to get a list of the parameter
+names, or with an argument to get the value(s) of the parameter with that name:
 
    # Mojolicious::Lite example - :
    post '/form/:test' => sub {
@@ -15,7 +17,8 @@ Similarly to the param method in L<CGI>, you can call param without any argument
      }
    };
 
-Note that the C<param> method of L<Mojolicious::Controller> lets you access parameters from 3 sources:
+Note that the C<param> method of L<Mojolicious::Controller> lets you access
+parameters from 3 sources:
 
 1 - GET parameters (from the query string part of the url)
 
@@ -33,9 +36,15 @@ method on the controller object via
 The request object is an instance of L<Mojo::Message::Request> which inherits
 from L<Mojo::Message>. You might look there for more in depth documentation.
 
-The request object (C<$self-E<gt>req>) provides a C<param> method that works just like the controller's method, I<except> that it only exposes POST and GET parameters.
+The request object (C<$self-E<gt>req>) provides a C<param> method that works
+just like the controller's method, I<except> that it only exposes POST and GET
+parameters.
 
-If you want only the POST or the GET parameters, you can get at them by calling C<$req-E<gt>body_params> (defined in L<Mojo::Message>) or C<$req-E<gt>query_params> (defined in Mojo::Message::Request) respectively. Both methods  provides an instance of L<Mojo::Parameters>, which has a C<param> method that works as described above.
+If you want only the POST or the GET parameters, you can get at them by calling
+C<$req-E<gt>body_params> (defined in L<Mojo::Message>) or
+C<$req-E<gt>query_params> (defined in Mojo::Message::Request) respectively. Both
+methods  provides an instance of L<Mojo::Parameters>, which has a C<param>
+method that works as described above.
 
 =head2 POST Data
 
@@ -67,7 +76,8 @@ L<Mojo::Parameters>.
 
 =head2 Convert Parameters To A Hash Reference
 
-You can convert parameters to a hash reference by calling C<to_hash()> of L<Mojo::Parameters>:
+You can convert parameters to a hash reference by calling C<to_hash()> of
+L<Mojo::Parameters>:
 
     my $param = $self->req->params->to_hash;
 
@@ -76,8 +86,9 @@ This also works on the GET and POST specific methods:
     my $param = $self->req->query_params->to_hash;
     my $param = $self->req->body_params->to_hash;
 
-To create nested data structures from request parameters use one of the following plugins:
-L<Mojolicious::Plugin::GroupedParams>, L<Mojolicious::Plugin::ParamExpand> 
+To create nested data structures from request parameters use one of the
+following plugins: L<Mojolicious::Plugin::GroupedParams>,
+L<Mojolicious::Plugin::ParamExpand> 
 
 =head2 HTTP Headers
 
@@ -110,4 +121,5 @@ You can also get any header by C<header()> of L<Mojo::Headers>
 
 =head2 Further Reading
 
-L<http://corky.net/dotan/programming/mojolicious-request-parameters-example.html> - an even more verbose explanation
+L<http://corky.net/dotan/programming/mojolicious-request-parameters-example.html>
+- an even more verbose explanation

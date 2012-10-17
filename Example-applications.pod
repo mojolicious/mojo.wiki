@@ -1,5 +1,3 @@
-=encoding utf8
-
 =head1 Example applications
 
 There are a number of applications which are powered by Mojolicious. This list

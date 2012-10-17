@@ -36,5 +36,5 @@ where [your_app] is the name of your application.
 in the example above.
 
 Now follow the
-[[Guides|http://github.com/kraih/mojo/tree/master/lib/Mojolicious/Guides/]]
+L<Guides|http://github.com/kraih/mojo/tree/master/lib/Mojolicious/Guides/>
 on Github.

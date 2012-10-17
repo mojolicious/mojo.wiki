@@ -1,19 +1,21 @@
 =head1 logrotate
 
-Log C<production.log> increase little by little after you application is deployed in production environment.
+Log C<production.log> increase little by little after you application is
+deployed in production environment.
 
 If you want to maintain production log on C<CentOS>, C<Debian>, C<Ubuntu> and C<Fedora>,
 it is easy to use C<logrotate>.
 
-You create C<logrotate> config file in your application directory(in this example, webapp)
+You create C<logrotate> config file in your application directory(in this
+example, webapp)
 
     cd ~/webapp
     mkdir logrotate
     cd logrotate
     vi logrotate.conf
 
-The following setting is one example. Current log is copied to other file once per week. Logs before 12 weeks
-are deleted.
+The following setting is one example. Current log is copied to other file once
+per week. Logs before 12 weeks are deleted.
 
     /home/ken/webapp/log/production.log {
       weekly
