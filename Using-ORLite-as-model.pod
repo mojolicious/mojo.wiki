@@ -1,6 +1,4 @@
-=encoding utf8
-
-=head1 Working with ORLite inside Mojolicious
+=head1 Using ORLite as model for Mojolicious
 
 Working with ORLite as a lightweight object relational mapper is really a joy.
 Basically what ORLite does for you is to map functions to tables. You can access
