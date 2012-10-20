@@ -11,6 +11,8 @@ L<Mojo::Server::FastCGI> separately.
   $ cpan
   cpan> install Mojo::Server::FastCGI
 
+=head2 Installation of FastCGI
+
 L<Mojo::Server::FastCGI> is maintained by Árpád Szász.  If you discover any
 problems with it, you can, however, ask for support using the official Mojo
 channels.
