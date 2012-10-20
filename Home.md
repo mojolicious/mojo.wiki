@@ -11,7 +11,7 @@ The best point to start on working with Mojolicious is by reading the official [
 * [[Installation of Mojolicious|Installation]]
 * [[Installation of newer versions of Perl|The way to install newer version perl]]
 * [[Installation of HTTPS support|Using https]]
-* [[Installation of FastCGI support|Installation of FastCGI]]
+* [[Installation of FastCGI support|Deploying on Lighttpd with FastCGI]]
 
 ### Plugins
 * [[Plugins on CPAN]]
@@ -28,15 +28,15 @@ The best point to start on working with Mojolicious is by reading the official [
 * [[Working with the templating system]]
 * [[Recipes for templates]]
 * [[Working with helpers]]
-* [[Form Data Validation|Validator::Custom]]
+* [[Form Data Validation|Validator-Custom]]
 
 ### Databases
 Mojolicious is database agnostic. You are free to choose the way you want to store your data.
 * [[Database support]]
 * [[SQLite]]
 * [[MySQL]], even [[non-blocking|Non-blocking MySQL]]
-* [[ORMs|O/R Mapper]] for Mojolicious, for example [[ORLite|Using ORLite]]
-* [[CouchDB and Mojo::UserAgent|Using-CouchDB-and-Mojo::UserAgent]]
+* [[ORMs|O/R Mapper]] for Mojolicious, for example [[ORLite|Using-ORLite-as-model]]
+* [[CouchDB and Mojo::UserAgent|Using-CouchDB-and-Mojo-UserAgent]]
 * [[MongoDB|Using MongoDB]]
 * Using [[Redis|Using Redis]] as a key/value store, both blocking and non-blocking.
 
@@ -65,7 +65,7 @@ There is documented support for Mojolicious for [[TextMate|http://github.com/kra
 
 ### Distribution
 * [[Portable Web Application]]
-* [[App Installation using Module::Build]]
+* [[App Installation using Module Build]]
 
 ## Example-Applications
 * [[Websocket chat|Writing websocket chat using Mojolicious Lite]]
