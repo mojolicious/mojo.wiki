@@ -1,0 +1,35 @@
+=head1 Mojolicious Quick Starter
+
+This is what helped me to get started with mojo, perhaps it helps you, too. ;-)
+First of all, you need to install Mojolicious (which also installs Mojo)
+
+Easily start your new Mojolicious project:
+
+  $ mojo generate help
+
+gives you a list of options.
+
+  $ mojo generate app
+
+generates "my_mojolicious_app"
+
+  $ mojo generate app hello_world
+
+generates "hello world"
+
+
+You then find a directory structure with a preconfigured application.
+
+The first thing you will need is to start your mojolicious application:
+
+  $ script/[your_app]
+
+where [your_app] is the name of your application.
+
+  $ script/hello_world
+
+in the example above.
+
+Now follow the
+L<Guides|http://github.com/kraih/mojo/tree/master/lib/Mojolicious/Guides/>
+on Github.

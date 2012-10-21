@@ -12,6 +12,7 @@ The best point to start on working with Mojolicious is by reading the official [
 * [[Installation of newer versions of Perl|The way to install newer version perl]]
 * [[Installation of HTTPS support|Using https]]
 * [[Installation of FastCGI support|Deploying on Lighttpd with FastCGI]]
+* [[Quick Start guide for Mojolicious|Quick Start]] 
 
 ### Plugins
 * [[Plugins on CPAN]]

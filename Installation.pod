@@ -1,40 +1,63 @@
-=encoding utf8
+=head1 Installation of Mojolicious
 
-=head1 Installation
+=head2 Using cpanm
 
 This is what helped me to get started with mojo, perhaps it helps you, too. ;-)
-
 First of all, you need to install Mojolicious (which also installs Mojo)
 
-  sudo -s 'curl -L cpanmin.us | perl - Mojolicious'
+  $ sudo -s 'curl -L cpanmin.us | perl - Mojolicious'
 
-Easily start your new Mojolicious project:
+=head2 CPAN client
 
-  mojo generate help
+If you want to install Mojolicious from the shell you can run the command
 
-gives you a list of options.
+  $ cpan Mojolicious
 
-  mojo generate app
+and the Mojolicious framework will be installed.
 
-generates "my_mojolicious_app"
+=head2 Repositories
 
-  mojo generate app hello_world
+=head3 RPM for RHEL/CentOS 6
 
-generates "hello world"
+If you are running Mojolicious on a Red Hat/CentOS based server you might want
+to look for RPM packages. The pkgbox repository provides RPM packages for RHEL
+based installations. Please note - only RHEL 6 will be supported as RHEL 5 is
+lacking a decent version of Perl.
 
 
-You then find a directory structure with a preconfigured application.
+=over 4
 
-The first thing you will need is to start your mojolicious application:
+=item * L<pkgbox|http://www.pkgbox.de/wordpress/packages/>
 
-  script/[your_app]
+=back
 
-where [your_app] is the name of your application.
+=head3 PPM repositories for Windows
 
-  script/hello_world
+If you are using Windows as a development platform you can still use Mojolicious
+with ease. The steps to install Mojolicious on the Windows platfrom differ from
+the previous steps.
 
-in the example above.
+=head4 Cygwin
 
-Now follow the
-L<Guides|http://github.com/kraih/mojo/tree/master/lib/Mojolicious/Guides/>
-on Github.
+Cygwin is nearly complete emulation of Unix on Windows. You can pick one of the
+methods earlier to install Mojolicious.
+
+
+=head4 ActiveState Perl
+
+People with ActiveState Perl can open the Perl Package Manager application and
+can search for Mojolicious inside the search filed.  ActiveState Perl always has
+a current version, sometimes they are a little behind. Just install it from the
+package manager.
+
+You can also use the Windows cmd interpreter to install Mojolicious from the
+command line. Just run the following command to install Mojolicious.
+
+  c:\> ppm install Mojolicious
+
+
+=head4 Strawberry Perl
+
+If you are using Strawberry Perl you can either use the Perl Pakage Manager from
+the command line to install Mojolicious or you can use the CPAN method which is
+described earlier.
