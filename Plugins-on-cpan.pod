@@ -118,4 +118,7 @@ L<Mojolicious::Plugin::Parallol> - Helper for parallel requests
 =item *
 L<Mojolicious::Plugin::ShareHelpers> - Helpers for social network sharing 
 
+=item *
+L<Mojolicious::Plugin::Util::Endpoint> - Use template URIs in Mojolicious
+
 =back
