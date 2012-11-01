@@ -3,8 +3,8 @@
 A lot of independent developers create plugins for Mojolicious and put them on
 the internet. They are maintained by their creators - remember this if you ask
 questions about them on the mailing list or in IRC.  Some Mojolicious plugins on
-CPAN have the namespace B<MojoX>. This namespace is deprecated and most plugins
-within this namespace are not up to date. Always check the recency of the
+CPAN have the namespace B<MojoX>. This namespace was deprecated for a while
+and some plugins within this namespace are not up to date. Always check the recency of the
 plugins you want to use before installation: They may not work as proclaimed
 with recent versions of Mojolicious.
 
@@ -25,13 +25,13 @@ L<Mojolicious::Plugin::SQLiteViewerLite> -  Mojolicious plugin to display C<SQLi
 =over 2
 
 =item *
-L<Mojolicious::Plugin::TtRenderer> - Renderer for Template Toolkit templates
-
-=item *
 L<Mojolicious::Plugin::Mason1Renderer> - Renderer for Mason 1.x templates
 
 =item *
 L<Mojolicious::Plugin::Mason2Renderer> - Renderer for Mason 2.x templates
+
+=item *
+L<Mojolicious::Plugin::TtRenderer> - Renderer for Template Toolkit templates
 
 =item *
 L<Mojolicious::Plugin::WriteExcel> - Renderer for Excel spreadsheets
@@ -56,21 +56,19 @@ L<Mojolicious::Plugin::Mail> - Mojolicious Plugin for send mail
 =over 2
 
 =item *
+L<Mojolicious::Plugin::Authorization> - A plugin to make authorization a bit easier 
+
+=item *
 L<Mojolicious::Plugin::BasicAuth> - Basic authorization helper
 
 =item *
-L<Mojolicious::Plugin::SslAuth> - SSL Client Certificate authorization helper
+L<Mojolicious::Plugin::Bcrypt> - Bcrypt helper
 
 =item *
 L<Mojolicious::Plugin::ParamsAuth> - Parameter authorization helper
 
 =item *
-
-L<Mojolicious::Plugin::Bcrypt> - Bcrypt helper
-
-=item *
-
-L<Mojolicious::Plugin::Authorization> - A plugin to make authorization a bit easier 
+L<Mojolicious::Plugin::SslAuth> - SSL Client Certificate authorization helper
 
 =back
 
@@ -89,19 +87,13 @@ L<Mojolicious::Plugin::Authentication> - A plugin to make authentication a bit e
 =over 2
 
 =item *
-L<Mojolicious::Plugin::Subdispatch> - Create requests to your Mojolicious actions
+L<Mojolicious::Plugin::Cache> - Cache responses of Mojolicious apps
 
 =item *
-L<Mojolicious::Plugin::Recaptcha> - Render ReCaptchas 
+L<Mojolicious::Plugin::CHI> - Use CHI caches within Mojolicious
 
 =item *
-L<Mojolicious::Plugin::Toto> - A simple tab and object based site structure
-
-=item *
-L<Mojolicious::Plugin::ValidateTiny> - Form validation
-
-=item *
-L<Mojolicious::Plugin::ValidateMoose> - Validate Moose objects
+L<Mojolicious::Plugin::ConsoleLogger> - Mojolicious Log messages in the browser console
 
 =item *
 L<Mojolicious::Plugin::EventSource> - Use EventSource with Mojolicious
@@ -110,15 +102,27 @@ L<Mojolicious::Plugin::EventSource> - Use EventSource with Mojolicious
 L<Mojolicious::Plugin::Pedro> - Editor for your browser window
 
 =item *
-L<Mojolicious::Plugin::ConsoleLogger> - Mojolicious Log messages in the browser console
+L<Mojolicious::Plugin::Parallol> - Helper for parallel requests
 
 =item *
-L<Mojolicious::Plugin::Parallol> - Helper for parallel requests
+L<Mojolicious::Plugin::Recaptcha> - Render ReCaptchas 
 
 =item *
 L<Mojolicious::Plugin::ShareHelpers> - Helpers for social network sharing 
 
 =item *
+L<Mojolicious::Plugin::Subdispatch> - Create requests to your Mojolicious actions
+
+=item *
+L<Mojolicious::Plugin::Toto> - A simple tab and object based site structure
+
+=item *
 L<Mojolicious::Plugin::Util::Endpoint> - Use template URIs in Mojolicious
+
+=item *
+L<Mojolicious::Plugin::ValidateMoose> - Validate Moose objects
+
+=item *
+L<Mojolicious::Plugin::ValidateTiny> - Form validation
 
 =back
