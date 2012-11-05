@@ -22,14 +22,10 @@ and the Mojolicious framework will be installed.
 If you are running Mojolicious on a Red Hat/CentOS based server you might want
 to look for RPM packages. The pkgbox repository provides RPM packages for RHEL
 based installations. Please note - only RHEL 6 will be supported as RHEL 5 is
-lacking a decent version of Perl.
+lacking a decent version of Perl. Make sure to install the RPM packages
+perl-Digest-SHA and perl-Time-HiRes as they are not included inside the Perl
+package in RedHat 6.
 
-
-=over 4
-
-=item * L<pkgbox|http://www.pkgbox.de/wordpress/packages/>
-
-=back
 
 =head3 PPM repositories for Windows
 
