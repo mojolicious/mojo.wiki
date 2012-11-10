@@ -17,6 +17,10 @@ L<DBIx::Custom> - DBI extension to execute insert, update, delete, and select ea
 L<DBIx::Simple> - Very complete easy-to-use OO interface to DBI.
 
 =item *
+L<DBIx::Simple::Class> - Advanced object construction for DBIx::Simple which can be used directly 
+or through L<Mojolicious::Plugin::DSC>.
+
+=item *
 
 L<ORLite> - Extremely light weight SQLite-specific ORM.
 L<How to use ORLite with Mojolicious?|https://github.com/kraih/mojo/wiki/Using-orlite>
