@@ -25,7 +25,7 @@ Actively developed ERP system with AJAX/Module support
 
 =item * L<http://github.com/kberov/MYDLjE>
 
-Actively developed Content Management System
+Example monolithic still extensible Content Management System
 
 
 =item * L<https://github.com/plu/github-meets-cpan>
