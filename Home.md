@@ -88,6 +88,4 @@ There is documented support for Mojolicious for [[TextMate|http://github.com/kra
 * [Japanese](https://github.com/yuki-kimoto/mojolicious-guides-japanese/wiki)
 
 ### Contribution
-You can [[fork Mojolicious on GitHub|Fork on github]] and contribute patches to the code.
-Please follow the [[Coding Guidelines|http://mojolicio.us/perldoc/Mojolicious/Guides/CodingGuidelines]] in these cases! Bug reports and feature requests can be send as issues on GitHub.
-If you have new awesome features in mind, it's a good idea to discuss them in the [IRC channel](irc://irc.perl.org/#mojo) before you start coding!
+If you are interested in helping out with the Mojolicious project, please take some time to review the [[contribution guidelines|http://mojolicio.us/perldoc/Mojolicious/Guides/Contributing]]. You can submit bug reports, patches, and feature requests through the project's [[GitHub repository|Fork on github]]. If you are planning to contribute a new feature, it's a good idea to discuss it in the [IRC channel](irc://irc.perl.org/#mojo) before you start coding!
