@@ -64,10 +64,10 @@ When you create a mojolicious (non lite) app through
 
     mojo generate app Hello
 
-a hello.pm file is created in the /hello/lib folder.
+a Hello.pm file is created in the /hello/lib folder.
 
 
-The hello.pm file contains the following route
+The Hello.pm file contains the following route
 
     $r->route('/:controller/:action/:id')->to('example#welcome', id => 1);
 
@@ -94,7 +94,7 @@ should appear on your screen!
 Calling this URL actually calls the welcome method of the example controller
 which is located at
 
-    hello/lib/hello/Example.pm
+    hello/lib/Hello/Example.pm
 
 
 Now lets change the URL a bit
@@ -108,11 +108,11 @@ controller that contains the "me" method.
 
 So create a file 
 
-    hello/lib/hello/Test.pm
+    hello/lib/Hello/Test.pm
 
 which should look like this:
 
-    package hello::Test;
+    package Hello::Test;
     
     use strict;
     use warnings;
@@ -230,17 +230,17 @@ First, create a route
 
     $r->route('/cities/:id/')->to('cities#show');
 
-As explained in the previous example, routes for the "hello" sample app are
+As explained in the previous example, routes for the "Hello" sample app are
 defined in
 
-    /hello/lib/hello.pm
+    /hello/lib/Hello.pm
 
 Also delete the routes created in the previous example, to avoid any conflicts,
 as we start with a fresh new example!
 
-Now add a controller that can handle the route (at /hello/lib/hello/Cities.pm):
+Now add a controller that can handle the route (at /hello/lib/Hello/Cities.pm):
 
-    package hello::Cities;
+    package Hello::Cities;
     
     use strict;
     use warnings;
@@ -260,8 +260,8 @@ Now add a controller that can handle the route (at /hello/lib/hello/Cities.pm):
 Note: make sure that the second part of the package name starts with a capital
 letter:
 
-    package hello::Cities
-    not: package hello::cities.
+    package Hello::Cities
+    not: package Hello::cities.
 
 as the controller file name "Cities.pm" also starts with a capital letter.
 
@@ -336,7 +336,7 @@ Now we want to display information on each city. As we do not want to deal with
 real databases like MySQL at this point, we save all data in a Perl hash. Our
 controller should look like this now:
 
-    package hello::Cities;
+    package Hello::Cities;
     
     use strict;
     use warnings;
@@ -389,7 +389,7 @@ before we learn more about routes.
 
 We will modify our "Cities" controller file once again, now it looks like this:
 
-    package hello::Cities;
+    package Hello::Cities;
     
     use strict;
     use warnings;
@@ -928,7 +928,7 @@ So first of all, install the ResourcefulRoutes plugin
 
 After that, remove all the routes from
 
-    /hello/lib/hello.pm
+    /hello/lib/Hello.pm
 
 and as a replacement, just add these 2 lines to the "startup" method:
 
@@ -937,7 +937,7 @@ and as a replacement, just add these 2 lines to the "startup" method:
 
 Our file should look like this now:
 
-    package hello;
+    package Hello;
     
     use strict;
     use warnings;
@@ -1073,7 +1073,7 @@ You have to include a "_method" parameter in the HTML form. As a result, data is
 actually send via POST, but internally transformed to PUT and DELETE requests by
 the ResourcefulRoutes plugin.
 
-To make things a bit clearer, we now finalize our "hello" application.
+To make things a bit clearer, we now finalize our "Hello" application.
 
 The routes are already working, so let's create an "edit_form" method in our
 "Cities" controller to read the existing data from our database (actually from
