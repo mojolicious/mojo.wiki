@@ -69,6 +69,8 @@
 
 =item * L<Mobile NTB news|http://m.ntb.no> - Mobile news reader for norwegian journalists.
 
+=item * L<Nordaaker|http://nordaaker.com>
+
 =item * L<NTT/Verio|http://verio.com/> - API/Product deployment
 
 =item * L<OETIKER+PARTNER AG|http://it.oetiker.ch> - Custom and Open Source Software
