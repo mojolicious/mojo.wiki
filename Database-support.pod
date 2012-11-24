@@ -98,21 +98,5 @@ L<DBIx::Custom> is light-weight DBI wrapper like L<DBIx::Simple>, but more flexi
     my $result = $dbi->select(table  => 'book', where  => {author => 'Ken'});
     my $rows = $result->all;
 
-L<DBIx::Custom> support model.
-
-    my $book = $dbi->create_model(table => 'book', primary_key => 'id');
-    $book->insert({title => 'Perl', author => 'Ken'});
-    $book->update({title => 'Perl'}, id => 1);
-    $book->delete(id => 1);
-    my $reuslt = $book->select(where => {author => 'Ken'});
-
-You can specify where conditions very flexibly.
-
-    my $result = $book->select(
-        where => [
-            ['and', 'title like :title', 'price > :price'],
-            {title => '%Perl%', price => 2000}
-        ]
-    );
-
-And there are various useful functionalities. See also L<DBIx::Custom::Guide>.
+See L<DBIx::Custom> on CPAN and
+L<DBIx::Custom Documents|https://github.com/yuki-kimoto/DBIx-Custom/wiki>
