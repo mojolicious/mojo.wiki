@@ -49,6 +49,8 @@
 
 =item * L<Bayerischer Rundfunk|http://www.br.de>
 
+=item * L<BetOnMarkets|https://www.betonmarkets.com> - Profit from your Predictions!
+
 =item * L<Betsy|http://www.getbetsy.com> - Bet with friends!
 
 =item * L<Check-Host|http://check-host.net> - Website Monitoring and DNS Tools
