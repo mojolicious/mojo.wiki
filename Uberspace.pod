@@ -47,8 +47,8 @@ Now start cpan.
 
   > cpan
 
-It will ask you, if you want to configue everything manually or not
-... well, you'll be fine wit the default stuff, so just press "enter".
+It will ask you, if you want to configrue everything manually or not
+... well, you'll be fine with the default stuff, so just press "enter".
 Then you should automatically be forced to install your libraries via
 "local::lib" - so everything you do will be installed locally.
 That's cool. Say "yes" to everything until you are in the cpan prompt. 
