@@ -129,3 +129,15 @@ L<Mojolicious::Plugin::ValidateMoose> - Validate Moose objects
 L<Mojolicious::Plugin::ValidateTiny> - Form validation
 
 =back
+
+=head2 Analysis
+
+=over 2
+
+=item *
+L<Mojolicious::Plugin::BlogSpam> - Check your comments using BlogSpam
+
+=item *
+L<Mojolicious::Plugin::Piwik> - Use Piwik in Mojolicious
+
+=back
