@@ -173,9 +173,13 @@ C<mod_perl> is a good example for a L<PSGI> adapter that is used without
 C<plackup>, note that setting the C<PLACK_ENV> environment variable is
 required for L<Mojolicious> L<PSGI> detection.
 
+In shared environments with more than one VirtualHost using mod_perl C<PerlOptions +Parent> is recommended.
+
   <VirtualHost *:80>
     ServerName localhost
     DocumentRoot /home/sri/myapp/public
+
+    PerlOptions +Parent
 
     <Perl>
       $ENV{PLACK_ENV} = 'production';
