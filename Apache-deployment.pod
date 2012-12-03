@@ -185,7 +185,7 @@ required for L<Mojolicious> L<PSGI> detection.
 
     <Location /myapp>
       SetHandler perl-script
-      PerlHandler Plack::Handler::Apache2
+      PerlResponseHandler Plack::Handler::Apache2
       PerlSetVar psgi_app /home/sri/myapp/script/myapp
     </Location>
   </VirtualHost>
