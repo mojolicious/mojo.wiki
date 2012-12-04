@@ -23,6 +23,15 @@ L<Mojolicious::Plugin::DSC> - use DBIx::Simple::Class in your application.
 
 =back
 
+=head2 Router
+
+=over 2
+
+=item *
+L<Mojolicious::Plugin::AutoRoute> - Create routes automatically like C<PHP>
+
+=back
+
 =head2 Renderer
 
 =over 2
