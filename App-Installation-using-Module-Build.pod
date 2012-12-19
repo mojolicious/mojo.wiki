@@ -1,23 +1,15 @@
 =head1 App Installation using Module::Build
 
 There is an official recipe inside the Mojolicious documentation how to deploy
-your application using L<ExtUtils::MakeMaker>. If you are more familar with
-L<Module::Build> the following recipe will be useful.
+your application using L<ExtUtils::MakeMaker>. 
 
-=over
+L<http://mojolicio.us/perldoc/Mojolicious/Guides/Cookbook#Making_your_application_installable>
 
-=item *
-
-L<ExtUtils::MakeMaker|http://p3rl.org/ExtUtils::MakeMaker>
-
-=item *
-
-L<Module::Build|http://p3rl.org/Module::Build>
-
-=back
-
-
-Much as with the original, first we move the C<templates> and C<public>
+If you are more familar with L<Module::Build> the following recipe will be useful. 
+Additionally, I have now generalized this procedure into the module 
+L<Mojolicious::Plugin::ModuleBuild>.
+ 
+Much as with the EUMM example, first we move the C<templates> and C<public>
 directories into the C<lib> directory. This time, though, we move them a little
 deeper.
 
