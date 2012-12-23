@@ -67,6 +67,8 @@
 
 =item * L<Linode|http://www.linode.com> - Virtual Server provider that uses Mojolicious internally
 
+=item * L<Logitech|http://www.logitech.com>
+
 =item * L<Manikaran Power|http://www.manikaranpowerltd.in> - uses a Mojolicious-based bid management system
 
 =item * L<MeeTV|http://meetv.no/> - A scandinavian TV Guide
