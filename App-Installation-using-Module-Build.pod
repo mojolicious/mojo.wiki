@@ -7,7 +7,7 @@ L<http://mojolicio.us/perldoc/Mojolicious/Guides/Cookbook#Making_your_applicatio
 
 If you are more familar with L<Module::Build> the following recipe will be useful. 
 Additionally, I have now generalized this procedure into the module 
-L<Mojolicious::Plugin::ModuleBuild>.
+L<Mojolicious::Plugin::InstallablePaths>.
  
 Much as with the EUMM example, first we move the C<templates> and C<public>
 directories into the C<lib> directory. This time, though, we move them a little
