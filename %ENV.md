@@ -1,7 +1,7 @@
 ! ! ! _ALL GLORY TO GLORIA_ ! ! !
 
 ## List of the environment
-! ! ! Warn: there is no guarantee on list is complete ! ! ! Will be ready as far as possible, dont worry, happy new 2013 year ! ! !
+! ! ! Warn: there is no guarantee on list is complete ! ! ! Dont worry, happy new 2013 year ! ! !
 
 * [**MOJO_HOME**](http://mojolicio.us/perldoc/Mojo/Home#detect) [Mojo::Home, Mojolicious::Commands (command line opt), Mojolicious::Lite] - Home dir for your work.
 * [**MOJO_LOG_LEVEL**](http://mojolicio.us/perldoc/Mojo/Log#level) _/debug|info|warn|error|fatal/_ [Mojo::Log, Test::Mojo] - Active log level.
@@ -21,16 +21,11 @@
 
 ###
 
-* [**MOJO_EXCEPTION_VERBOSE**](http://mojolicio.us/perldoc/Mojo/Exception#verbose) [Mojo::Exception] - Activate verbose rendering, defaults to the value of MOJO_EXCEPTION_VERBOSE or 0.
-* [**MOJO_IOLOOP_DEBUG**](http://mojolicio.us/perldoc//Mojo/IOLoop#DEBUGGING) _bool_ [Mojo::IOLoop] - You can set the MOJO_IOLOOP_DEBUG environment variable to get some advanced diagnostics information printed to STDERR.
-* [**MOJO_EVENTEMITTER_DEBUG**](http://mojolicio.us/perldoc/Mojo/EventEmitter#DEBUGGING) _bool_ [Mojo::EventEmitter] - You can set the MOJO_EVENTEMITTER_DEBUG environment variable to get some advanced diagnostics information printed to STDERR.
-* [**MOJO_DAEMON_DEBUG**](http://mojolicio.us/perldoc/Mojo/Server/Daemon#DEBUGGING) _bool_ [Mojo::Server::Daemon] - You can set the MOJO_DAEMON_DEBUG environment variable to get some advanced diagnostics information printed to STDERR.
-* [**MOJO_TEMPLATE_DEBUG**](http://mojolicio.us/perldoc/Mojo/Template#DEBUGGING) _bool_ [Mojo::Template] - You can set the MOJO_TEMPLATE_DEBUG environment variable to get some advanced diagnostics information printed to STDERR.
-* [**MOJO_WEBSOCKET_DEBUG**](http://mojolicio.us/perldoc/Mojo/Transaction/WebSocket#DEBUGGING) _bool_ [Mojo::Transaction::WebSocket] - You can set the MOJO_WEBSOCKET_DEBUG environment variable to get some advanced diagnostics information printed to STDERR.
-* [**MOJO_BASE_DEBUG**](http://mojolicio.us/perldoc/Mojo/Base#DEBUGGING) _bool_ [Mojo::Base] - You can set the MOJO_BASE_DEBUG environment variable to get some advanced diagnostics information printed to STDERR.
-* [**MOJO_USERAGENT_DEBUG**](http://mojolicio.us/perldoc/Mojo/UserAgent#DEBUGGING) _bool_ [Mojo::UserAgent] - You can set the MOJO_USERAGENT_DEBUG environment variable to get some advanced diagnostics information printed to STDERR.
+* [**MOJO_MAX_MEMORY_SIZE**](http://mojolicio.us/perldoc//Mojo/Asset/Memory#max_memory_size) [Mojo::Asset::Memory] - Maximum size in bytes of data to keep in memory before automatically upgrading to a Mojo::Asset::File object, defaults to the value of the MOJO_MAX_MEMORY_SIZE environment variable or 262144.
+* [**MOJO_TMPDIR**](http://mojolicio.us/perldoc/Mojo/Asset/File#tmpdir) [Mojo::Asset::File] - Temporary directory used to generate path, defaults to the value of the MOJO_TMPDIR environment variable or auto detection.
+* [**MOJO_REACTOR**](http://mojolicio.us/perldoc/Mojo/Reactor#detect) [Mojo::Reactor] - Detect and load the best reactor implementation available, will try the value of the MOJO_REACTOR environment variable, Mojo::Reactor::EV or Mojo::Reactor::Poll.
 
-###
+### Mojo::UserAgent only (ojo also)
 
 * [**MOJO_CA_FILE**](http://mojolicio.us/perldoc/Mojo/UserAgent#ca) [Mojo::UserAgent] - Path to TLS certificate authority file, defaults to the value of the MOJO_CA_FILE environment variable. Also activates hostname verification.
 * [**MOJO_CERT_FILE**](http://mojolicio.us/perldoc/Mojo/UserAgent#cert) [Mojo::UserAgent] - Path to TLS certificate file, defaults to the value of the MOJO_CERT_FILE environment variable.Mojo/UserAgent#cert) [Mojo::UserAgent] - Path to TLS certificate file, defaults to the value of the MOJO_CERT_FILE environment variable.
@@ -39,13 +34,18 @@
 * [**MOJO_MAX_REDIRECTS**](http://mojolicio.us/perldoc/Mojo/UserAgent#max_redirects) [Mojo::UserAgent] - Maximum number of redirects the user agent will follow before it fails, defaults to the value of the MOJO_MAX_REDIRECTS environment variable or 0.
 * [**MOJO_REQUEST_TIMEOUT**](http://mojolicio.us/perldoc/Mojo/UserAgent#request_timeout) [Mojo::UserAgent] - 
  Maximum amount of time in seconds establishing a connection, sending the request and receiving a whole response may take before getting canceled, defaults to the value of the MOJO_REQUEST_TIMEOUT environment variable or 0. Setting the value to 0 will allow the user agent to wait indefinitely. The timeout will reset for every followed redirect.
-* [**MOJO_PROXY**](http://mojolicio.us/perldoc/Mojo/UserAgent#detect_proxy) [Mojo::UserAgent] - Check environment variables HTTP_PROXY, http_proxy, HTTPS_PROXY, https_proxy, NO_PROXY and no_proxy for proxy information. Automatic proxy detection can be enabled with the MOJO_PROXY environment variable.
+* [**MOJO_PROXY**](http://mojolicio.us/perldoc/Mojo/UserAgent#detect_proxy) [Mojo::UserAgent, ojo] - Check environment variables HTTP_PROXY, http_proxy, HTTPS_PROXY, https_proxy, NO_PROXY and no_proxy for proxy information. Automatic proxy detection can be enabled with the MOJO_PROXY environment variable.
 
-###
+### Debugging
 
-* [**MOJO_MAX_MEMORY_SIZE**](http://mojolicio.us/perldoc//Mojo/Asset/Memory#max_memory_size) [Mojo::Asset::Memory] - Maximum size in bytes of data to keep in memory before automatically upgrading to a Mojo::Asset::File object, defaults to the value of the MOJO_MAX_MEMORY_SIZE environment variable or 262144.
-* [**MOJO_TMPDIR**](http://mojolicio.us/perldoc/Mojo/Asset/File#tmpdir) [Mojo::Asset::File] - Temporary directory used to generate path, defaults to the value of the MOJO_TMPDIR environment variable or auto detection.
-* [**MOJO_REACTOR**](http://mojolicio.us/perldoc/Mojo/Reactor#detect) [Mojo::Reactor] - Detect and load the best reactor implementation available, will try the value of the MOJO_REACTOR environment variable, Mojo::Reactor::EV or Mojo::Reactor::Poll.
+* [**MOJO_EXCEPTION_VERBOSE**](http://mojolicio.us/perldoc/Mojo/Exception#verbose) [Mojo::Exception] - Activate verbose rendering, defaults to the value of MOJO_EXCEPTION_VERBOSE or 0.
+* [**MOJO_IOLOOP_DEBUG**](http://mojolicio.us/perldoc//Mojo/IOLoop#DEBUGGING) _bool_ [Mojo::IOLoop] - You can set the MOJO_IOLOOP_DEBUG environment variable to get some advanced diagnostics information printed to STDERR.
+* [**MOJO_EVENTEMITTER_DEBUG**](http://mojolicio.us/perldoc/Mojo/EventEmitter#DEBUGGING) _bool_ [Mojo::EventEmitter] - You can set the MOJO_EVENTEMITTER_DEBUG environment variable to get some advanced diagnostics information printed to STDERR.
+* [**MOJO_DAEMON_DEBUG**](http://mojolicio.us/perldoc/Mojo/Server/Daemon#DEBUGGING) _bool_ [Mojo::Server::Daemon] - You can set the MOJO_DAEMON_DEBUG environment variable to get some advanced diagnostics information printed to STDERR.
+* [**MOJO_TEMPLATE_DEBUG**](http://mojolicio.us/perldoc/Mojo/Template#DEBUGGING) _bool_ [Mojo::Template] - You can set the MOJO_TEMPLATE_DEBUG environment variable to get some advanced diagnostics information printed to STDERR.
+* [**MOJO_WEBSOCKET_DEBUG**](http://mojolicio.us/perldoc/Mojo/Transaction/WebSocket#DEBUGGING) _bool_ [Mojo::Transaction::WebSocket] - You can set the MOJO_WEBSOCKET_DEBUG environment variable to get some advanced diagnostics information printed to STDERR.
+* [**MOJO_BASE_DEBUG**](http://mojolicio.us/perldoc/Mojo/Base#DEBUGGING) _bool_ [Mojo::Base] - You can set the MOJO_BASE_DEBUG environment variable to get some advanced diagnostics information printed to STDERR.
+* [**MOJO_USERAGENT_DEBUG**](http://mojolicio.us/perldoc/Mojo/UserAgent#DEBUGGING) _bool_ [Mojo::UserAgent] - You can set the MOJO_USERAGENT_DEBUG environment variable to get some advanced diagnostics information printed to STDERR.
 
 ***
 
