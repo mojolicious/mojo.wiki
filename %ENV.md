@@ -17,6 +17,7 @@ ALL GLORY TO GLORIA!!!
 * [**MOJO_MAX_LEFTOVER_SIZE**](http://mojolicio.us/perldoc/Mojo/Content#max_leftover_size) [Mojo::Content] - Maximum size in bytes of buffer for pipelined HTTP requests, defaults to the value of the MOJO_MAX_LEFTOVER_SIZE environment variable or 262144.
 * [**MOJO_MAX_LINE_SIZE**](http://mojolicio.us/perldoc/Mojo/Headers#max_line_size) [Mojo::Headers, [Mojo::Message](http://mojolicio.us/perldoc/Mojo/Message#max_line_size)] - Maximum header line size in bytes, defaults to the value of the MOJO_MAX_LINE_SIZE environment variable or 10240.
 
+* [**MOJO_EXCEPTION_VERBOSE**](http://mojolicio.us/perldoc/Mojo/Exception#verbose) [Mojo::Exception] - Activate verbose rendering, defaults to the value of MOJO_EXCEPTION_VERBOSE or 0.
 * [**MOJO_IOLOOP_DEBUG**](http://mojolicio.us/perldoc//Mojo/IOLoop#DEBUGGING) _bool_ [Mojo::IOLoop] - You can set the MOJO_IOLOOP_DEBUG environment variable to get some advanced diagnostics information printed to STDERR.
 * [**MOJO_EVENTEMITTER_DEBUG**](http://mojolicio.us/perldoc/Mojo/EventEmitter#DEBUGGING) _bool_ [Mojo::EventEmitter] - You can set the MOJO_EVENTEMITTER_DEBUG environment variable to get some advanced diagnostics information printed to STDERR.
 * [**MOJO_DAEMON_DEBUG**](http://mojolicio.us/perldoc/Mojo/Server/Daemon#DEBUGGING) _bool_ [Mojo::Server::Daemon] - You can set the MOJO_DAEMON_DEBUG environment variable to get some advanced diagnostics information printed to STDERR.
