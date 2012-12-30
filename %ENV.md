@@ -3,12 +3,12 @@ ALL GLORY TO GLORIA!!!
 ## List of the environment
 ! ! ! list is incomplete ! ! ! Will be ready as far as possible, dont worry, happy new year!!!
 
-* [**MOJO_HOME**](http://mojolicio.us/perldoc/Mojo/Home#detect) [[Mojo::Home](http://mojolicio.us/perldoc/Mojo/Home), Mojolicious::Commands, Mojolicious::Lite] - Home dir for your work.
+* [**MOJO_HOME**](http://mojolicio.us/perldoc/Mojo/Home#detect) [[Mojo::Home](http://mojolicio.us/perldoc/Mojo/Home), Mojolicious::Commands (command line opt), Mojolicious::Lite] - Home dir for your work.
 * [**MOJO_LOG_LEVEL**](http://mojolicio.us/perldoc/Mojo/Log#level) _/debug|info|warn|error|fatal/_ [Mojo::Log, Test::Mojo] - Active log level.
-* [**MOJO_MODE**](http://mojolicio.us/perldoc/Mojolicious#mode) _/'development'|'production'/_ [Mojolicious, Mojolicious::Commands (command line), Mojolicious::Lite, Mojo::Server::Hypnotoad] - The operating mode for your application.
-* **MOJO_HELP** (Mojolicious::Commands (command line)) - print any help.
+* [**MOJO_MODE**](http://mojolicio.us/perldoc/Mojolicious#mode) _/'development'|'production'/_ [Mojolicious, Mojolicious::Commands (command line opt), Mojolicious::Lite, Mojo::Server::Hypnotoad] - The operating mode for your application.
+* **MOJO_HELP** [Mojolicious::Commands (command line opt)] - print any help.
 * [**MOJO_APP**](http://mojolicio.us/perldoc/Mojolicious/Commands#start) [Mojolicious::Commands] - start the command line interface for application from the value of the MOJO_APP environment variable or Mojo::HelloWorld.
-* [**MOJO_CONFIG**](http://mojolicio.us/perldoc/Mojolicious/Plugin/Config#file) [Mojolicious::Plugin::Config, ] - Full path to configuration file, defaults to the value of the MOJO_CONFIG environment variable or myapp.conf in the application home directory.
+* [**MOJO_CONFIG**](http://mojolicio.us/perldoc/Mojolicious/Plugin/Config#file) [Mojolicious::Plugin::Config] - Full path to configuration file, defaults to the value of the MOJO_CONFIG environment variable or myapp.conf in the application home directory.
 * [**MOJO_MAX_MESSAGE_SIZE**](http://mojolicio.us/perldoc/Mojolicious/Lite#File_uploads) [Mojolicious::Lite, [Mojo::Message](http://mojolicio.us/perldoc/Mojo/Message#max_message_size), Mojolicious::Lite] - To protect you from excessively large files there is also a limit of 5MB (5242880) by default, which you can tweak with the MOJO_MAX_MESSAGE_SIZE environment variable.
 * [**MOJO_INACTIVITY_TIMEOUT**](http://mojolicio.us/perldoc/Mojo/Server/Daemon#inactivity_timeout) [Mojo::Server::Daemon, Mojolicious::Command::daemon (command line opt), [Mojo::UserAgent](http://mojolicio.us/perldoc/Mojo/UserAgent#inactivity_timeout)] - Maximum amount of time in seconds a connection can be inactive before getting closed, defaults to the value of the MOJO_INACTIVITY_TIMEOUT environment variable or 15(20 to UserAgent!). Setting the value to 0 will allow connections to be inactive indefinitely.
 * [**MOJO_LISTEN**](http://mojolicio.us/perldoc/Mojo/Server/Daemon#listen) [Mojo::Server::Daemon, Mojolicious::Command::daemon (command line opt)] - Comma separated list of one or more locations to listen on, defaults to the value of the MOJO_LISTEN environment variable or 'http://*:3000'. 
@@ -16,6 +16,8 @@ ALL GLORY TO GLORIA!!!
 * [**MOJO_MAX_BUFFER_SIZE**](http://mojolicio.us/perldoc/Mojo/Content#max_buffer_size) [Mojo::Content] - Maximum size in bytes of buffer for content parser, defaults to the value of the MOJO_MAX_BUFFER_SIZE environment variable or 262144.
 * [**MOJO_MAX_LEFTOVER_SIZE**](http://mojolicio.us/perldoc/Mojo/Content#max_leftover_size) [Mojo::Content] - Maximum size in bytes of buffer for pipelined HTTP requests, defaults to the value of the MOJO_MAX_LEFTOVER_SIZE environment variable or 262144.
 * [**MOJO_MAX_LINE_SIZE**](http://mojolicio.us/perldoc/Mojo/Headers#max_line_size) [Mojo::Headers, [Mojo::Message](http://mojolicio.us/perldoc/Mojo/Message#max_line_size)] - Maximum header line size in bytes, defaults to the value of the MOJO_MAX_LINE_SIZE environment variable or 10240.
+
+###
 
 * [**MOJO_EXCEPTION_VERBOSE**](http://mojolicio.us/perldoc/Mojo/Exception#verbose) [Mojo::Exception] - Activate verbose rendering, defaults to the value of MOJO_EXCEPTION_VERBOSE or 0.
 * [**MOJO_IOLOOP_DEBUG**](http://mojolicio.us/perldoc//Mojo/IOLoop#DEBUGGING) _bool_ [Mojo::IOLoop] - You can set the MOJO_IOLOOP_DEBUG environment variable to get some advanced diagnostics information printed to STDERR.
@@ -26,6 +28,8 @@ ALL GLORY TO GLORIA!!!
 * [**MOJO_BASE_DEBUG**](http://mojolicio.us/perldoc/Mojo/Base#DEBUGGING) _bool_ [Mojo::Base] - You can set the MOJO_BASE_DEBUG environment variable to get some advanced diagnostics information printed to STDERR.
 * [**MOJO_USERAGENT_DEBUG**](http://mojolicio.us/perldoc/Mojo/UserAgent#DEBUGGING) _bool_ [Mojo::UserAgent] - You can set the MOJO_USERAGENT_DEBUG environment variable to get some advanced diagnostics information printed to STDERR.
 
+###
+
 * [**MOJO_CA_FILE**](http://mojolicio.us/perldoc/Mojo/UserAgent#ca) [Mojo::UserAgent] - Path to TLS certificate authority file, defaults to the value of the MOJO_CA_FILE environment variable. Also activates hostname verification.
 * [**MOJO_CERT_FILE**](http://mojolicio.us/perldoc/Mojo/UserAgent#cert) [Mojo::UserAgent] - Path to TLS certificate file, defaults to the value of the MOJO_CERT_FILE environment variable.Mojo/UserAgent#cert) [Mojo::UserAgent] - Path to TLS certificate file, defaults to the value of the MOJO_CERT_FILE environment variable.
 * [**MOJO_KEY_FILE**](http://mojolicio.us/perldoc/Mojo/UserAgent#key) [Mojo::UserAgent] - Path to TLS key file, defaults to the value of the MOJO_KEY_FILE environment variable.
@@ -34,6 +38,8 @@ ALL GLORY TO GLORIA!!!
 * [**MOJO_REQUEST_TIMEOUT**](http://mojolicio.us/perldoc/Mojo/UserAgent#request_timeout) [Mojo::UserAgent] - 
  Maximum amount of time in seconds establishing a connection, sending the request and receiving a whole response may take before getting canceled, defaults to the value of the MOJO_REQUEST_TIMEOUT environment variable or 0. Setting the value to 0 will allow the user agent to wait indefinitely. The timeout will reset for every followed redirect.
 * [**MOJO_PROXY**](http://mojolicio.us/perldoc/Mojo/UserAgent#detect_proxy) [Mojo::UserAgent] - Check environment variables HTTP_PROXY, http_proxy, HTTPS_PROXY, https_proxy, NO_PROXY and no_proxy for proxy information. Automatic proxy detection can be enabled with the MOJO_PROXY environment variable.
+
+###
 
 * [**MOJO_MAX_MEMORY_SIZE**](http://mojolicio.us/perldoc//Mojo/Asset/Memory#max_memory_size) [Mojo::Asset::Memory] - Maximum size in bytes of data to keep in memory before automatically upgrading to a Mojo::Asset::File object, defaults to the value of the MOJO_MAX_MEMORY_SIZE environment variable or 262144.
 * [**MOJO_TMPDIR**](http://mojolicio.us/perldoc/Mojo/Asset/File#tmpdir) [Mojo::Asset::File] - Temporary directory used to generate path, defaults to the value of the MOJO_TMPDIR environment variable or auto detection.
