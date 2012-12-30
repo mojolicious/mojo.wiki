@@ -33,6 +33,8 @@
 
 =item * L<Tweetylicious|https://github.com/garu/tweetylicious> - a Twitter-like microblogging app in just one file
 
+=item * L<Twittie|http://twittie.com> - a full-featured relationship manager for Twitter with focus on location
+
 =back
 
 =head2 Companies
@@ -59,9 +61,11 @@
 
 =item * L<Craigslist|http://craigslist.com> - Internal tools
 
-=item * L<Etnogenez|http://www.etnogenez.ru/> – Russian Literary Series
+=item * L<Etnogenez|http://www.etnogenez.ru/> - Russian Literary Series
 
-=item * L<Frodio|http://frodio.com> – Social Radio System
+=item * L<Foture|http://www.foture.net> - Social Media solutions and consulting
+
+=item * L<Frodio|http://frodio.com> - Social Radio System
 
 =item * L<KulturIT|http://www.kulturit.no> - uses Mojolicious for several applications including their "Digital Museum":http://www.digitaltmuseum.no/ search engine
 
