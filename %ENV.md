@@ -17,7 +17,6 @@ ALL GLORY TO GLORIA!!!
 * [**MOJO_MAX_LEFTOVER_SIZE**](http://mojolicio.us/perldoc/Mojo/Content#max_leftover_size) [Mojo::Content] - Maximum size in bytes of buffer for pipelined HTTP requests, defaults to the value of the MOJO_MAX_LEFTOVER_SIZE environment variable or 262144.
 * [**MOJO_MAX_LINE_SIZE**](http://mojolicio.us/perldoc/Mojo/Headers#max_line_size) [Mojo::Headers, [Mojo::Message](http://mojolicio.us/perldoc/Mojo/Message#max_line_size)] - Maximum header line size in bytes, defaults to the value of the MOJO_MAX_LINE_SIZE environment variable or 10240.
 
-
 * [**MOJO_IOLOOP_DEBUG**](http://mojolicio.us/perldoc//Mojo/IOLoop#DEBUGGING) _bool_ [Mojo::IOLoop] - You can set the MOJO_IOLOOP_DEBUG environment variable to get some advanced diagnostics information printed to STDERR.
 * [**MOJO_EVENTEMITTER_DEBUG**](http://mojolicio.us/perldoc/Mojo/EventEmitter#DEBUGGING) _bool_ [Mojo::EventEmitter] - You can set the MOJO_EVENTEMITTER_DEBUG environment variable to get some advanced diagnostics information printed to STDERR.
 * [**MOJO_DAEMON_DEBUG**](http://mojolicio.us/perldoc/Mojo/Server/Daemon#DEBUGGING) _bool_ [Mojo::Server::Daemon] - You can set the MOJO_DAEMON_DEBUG environment variable to get some advanced diagnostics information printed to STDERR.
@@ -32,6 +31,7 @@ ALL GLORY TO GLORIA!!!
 * [**MOJO_REACTOR**](http://mojolicio.us/perldoc/Mojo/Reactor#detect) [Mojo::Reactor] - Detect and load the best reactor implementation available, will try the value of the MOJO_REACTOR environment variable, Mojo::Reactor::EV or Mojo::Reactor::Poll.
 
 ###
+* [**MOJO_REUSE**]() _private_ [Mojo::IOLoop::Server] - ?
 * **MOJO_EXE** _private_ [Mojolicious::Lite, Mojolicious::Plugin::Config] - executable
 * **MOJO_APP_LOADER** _private bool_ [Mojolicious::Commands] - ?
 * **MOJO_NO_DETECT** _private bool_ [Mojolicious::Commands] - no detect environment (PSGI, CGI, ...)
