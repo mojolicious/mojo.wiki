@@ -24,6 +24,7 @@ ALL GLORY TO GLORIA!!!
 * [**MOJO_TEMPLATE_DEBUG**](http://mojolicio.us/perldoc/Mojo/Template#DEBUGGING) _bool_ [Mojo::Template] - You can set the MOJO_TEMPLATE_DEBUG environment variable to get some advanced diagnostics information printed to STDERR.
 * [**MOJO_WEBSOCKET_DEBUG**](http://mojolicio.us/perldoc/Mojo/Transaction/WebSocket#DEBUGGING) _bool_ [Mojo::Transaction::WebSocket] - You can set the MOJO_WEBSOCKET_DEBUG environment variable to get some advanced diagnostics information printed to STDERR.
 * [**MOJO_BASE_DEBUG**](http://mojolicio.us/perldoc/Mojo/Base#DEBUGGING) _bool_ [Mojo::Base] - You can set the MOJO_BASE_DEBUG environment variable to get some advanced diagnostics information printed to STDERR.
+* [**MOJO_USERAGENT_DEBUG**](http://mojolicio.us/perldoc/Mojo/UserAgent#DEBUGGING) _bool_ [Mojo::UserAgent] - You can set the MOJO_USERAGENT_DEBUG environment variable to get some advanced diagnostics information printed to STDERR.
 
 * [**MOJO_MAX_MEMORY_SIZE**](http://mojolicio.us/perldoc//Mojo/Asset/Memory#max_memory_size) [Mojo::Asset::Memory] - Maximum size in bytes of data to keep in memory before automatically upgrading to a Mojo::Asset::File object, defaults to the value of the MOJO_MAX_MEMORY_SIZE environment variable or 262144.
 * [**MOJO_TMPDIR**](http://mojolicio.us/perldoc/Mojo/Asset/File#tmpdir) [Mojo::Asset::File] - Temporary directory used to generate path, defaults to the value of the MOJO_TMPDIR environment variable or auto detection.
