@@ -26,6 +26,13 @@ ALL GLORY TO GLORIA!!!
 * [**MOJO_BASE_DEBUG**](http://mojolicio.us/perldoc/Mojo/Base#DEBUGGING) _bool_ [Mojo::Base] - You can set the MOJO_BASE_DEBUG environment variable to get some advanced diagnostics information printed to STDERR.
 * [**MOJO_USERAGENT_DEBUG**](http://mojolicio.us/perldoc/Mojo/UserAgent#DEBUGGING) _bool_ [Mojo::UserAgent] - You can set the MOJO_USERAGENT_DEBUG environment variable to get some advanced diagnostics information printed to STDERR.
 
+* [**MOJO_CA_FILE**](http://mojolicio.us/perldoc/Mojo/UserAgent#ca) [Mojo::UserAgent] - Path to TLS certificate authority file, defaults to the value of the MOJO_CA_FILE environment variable. Also activates hostname verification.
+* [**MOJO_CERT_FILE**](http://mojolicio.us/perldoc/Mojo/UserAgent#cert) [Mojo::UserAgent] - Path to TLS certificate file, defaults to the value of the MOJO_CERT_FILE environment variable.Mojo/UserAgent#cert) [Mojo::UserAgent] - Path to TLS certificate file, defaults to the value of the MOJO_CERT_FILE environment variable.
+* [**MOJO_KEY_FILE**](http://mojolicio.us/perldoc/Mojo/UserAgent#key) [Mojo::UserAgent] - Path to TLS key file, defaults to the value of the MOJO_KEY_FILE environment variable.
+* [**MOJO_CONNECT_TIMEOUT**](http://mojolicio.us/perldoc/Mojo/UserAgent#connect_timeout) [Mojo::UserAgent] - Maximum amount of time in seconds establishing a connection may take before getting canceled, defaults to the value of the MOJO_CONNECT_TIMEOUT environment variable or 10.
+* [**MOJO_MAX_REDIRECTS**](http://mojolicio.us/perldoc/Mojo/UserAgent#max_redirects) [Mojo::UserAgent] - Maximum number of redirects the user agent will follow before it fails, defaults to the value of the MOJO_MAX_REDIRECTS environment variable or 0.
+
+
 * [**MOJO_MAX_MEMORY_SIZE**](http://mojolicio.us/perldoc//Mojo/Asset/Memory#max_memory_size) [Mojo::Asset::Memory] - Maximum size in bytes of data to keep in memory before automatically upgrading to a Mojo::Asset::File object, defaults to the value of the MOJO_MAX_MEMORY_SIZE environment variable or 262144.
 * [**MOJO_TMPDIR**](http://mojolicio.us/perldoc/Mojo/Asset/File#tmpdir) [Mojo::Asset::File] - Temporary directory used to generate path, defaults to the value of the MOJO_TMPDIR environment variable or auto detection.
 * [**MOJO_NO_IPV6**](http://mojolicio.us/perldoc/Mojo/IOLoop#DESCRIPTION) _bool_ [Mojo::IOLoop, Mojo::IOLoop::Client, Mojo::IOLoop::Server, Mojo::UserAgent, Mojo::Server::Morbo, Mojo::Server::Daemon, Mojo::Server::Hypnotoad] - false to disable use IO::Socket::IP for IPv6.
