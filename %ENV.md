@@ -16,6 +16,8 @@
 * [**MOJO_MAX_BUFFER_SIZE**](http://mojolicio.us/perldoc/Mojo/Content#max_buffer_size) [Mojo::Content] - Maximum size in bytes of buffer for content parser, defaults to the value of the MOJO_MAX_BUFFER_SIZE environment variable or 262144.
 * [**MOJO_MAX_LEFTOVER_SIZE**](http://mojolicio.us/perldoc/Mojo/Content#max_leftover_size) [Mojo::Content] - Maximum size in bytes of buffer for pipelined HTTP requests, defaults to the value of the MOJO_MAX_LEFTOVER_SIZE environment variable or 262144.
 * [**MOJO_MAX_LINE_SIZE**](http://mojolicio.us/perldoc/Mojo/Headers#max_line_size) [Mojo::Headers, [Mojo::Message](http://mojolicio.us/perldoc/Mojo/Message#max_line_size)] - Maximum header line size in bytes, defaults to the value of the MOJO_MAX_LINE_SIZE environment variable or 10240.
+* [**MOJO_NO_IPV6**](http://mojolicio.us/perldoc/Mojo/IOLoop#DESCRIPTION) _bool_ [Mojo::IOLoop, Mojo::IOLoop::Client, Mojo::IOLoop::Server, Mojo::UserAgent, Mojo::Server::Morbo, Mojo::Server::Daemon, Mojo::Server::Hypnotoad] - false to disable use IO::Socket::IP for IPv6.
+* [**MOJO_NO_TLS**](http://mojolicio.us/perldoc/Mojo/IOLoop#DESCRIPTION) _bool_ [Mojo::IOLoop, Mojo::IOLoop::Client, Mojo::IOLoop::Server, Mojo::UserAgent, Mojo::Server::Morbo, Mojo::Server::Daemon, Mojo::Server::Hypnotoad] - false to disable use  IO::Socket::SSL for SSL.
 
 ###
 
@@ -43,8 +45,6 @@
 
 * [**MOJO_MAX_MEMORY_SIZE**](http://mojolicio.us/perldoc//Mojo/Asset/Memory#max_memory_size) [Mojo::Asset::Memory] - Maximum size in bytes of data to keep in memory before automatically upgrading to a Mojo::Asset::File object, defaults to the value of the MOJO_MAX_MEMORY_SIZE environment variable or 262144.
 * [**MOJO_TMPDIR**](http://mojolicio.us/perldoc/Mojo/Asset/File#tmpdir) [Mojo::Asset::File] - Temporary directory used to generate path, defaults to the value of the MOJO_TMPDIR environment variable or auto detection.
-* [**MOJO_NO_IPV6**](http://mojolicio.us/perldoc/Mojo/IOLoop#DESCRIPTION) _bool_ [Mojo::IOLoop, Mojo::IOLoop::Client, Mojo::IOLoop::Server, Mojo::UserAgent, Mojo::Server::Morbo, Mojo::Server::Daemon, Mojo::Server::Hypnotoad] - false to disable use IO::Socket::IP for IPv6.
-* [**MOJO_NO_TLS**](http://mojolicio.us/perldoc/Mojo/IOLoop#DESCRIPTION) _bool_ [Mojo::IOLoop, Mojo::IOLoop::Client, Mojo::IOLoop::Server, Mojo::UserAgent, Mojo::Server::Morbo, Mojo::Server::Daemon, Mojo::Server::Hypnotoad] - false to disable use  IO::Socket::SSL for SSL.
 * [**MOJO_REACTOR**](http://mojolicio.us/perldoc/Mojo/Reactor#detect) [Mojo::Reactor] - Detect and load the best reactor implementation available, will try the value of the MOJO_REACTOR environment variable, Mojo::Reactor::EV or Mojo::Reactor::Poll.
 
 ***
