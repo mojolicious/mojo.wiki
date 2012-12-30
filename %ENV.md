@@ -33,6 +33,7 @@ ALL GLORY TO GLORIA!!!
 * [**MOJO_MAX_REDIRECTS**](http://mojolicio.us/perldoc/Mojo/UserAgent#max_redirects) [Mojo::UserAgent] - Maximum number of redirects the user agent will follow before it fails, defaults to the value of the MOJO_MAX_REDIRECTS environment variable or 0.
 * [**MOJO_REQUEST_TIMEOUT**](http://mojolicio.us/perldoc/Mojo/UserAgent#request_timeout) [Mojo::UserAgent] - 
  Maximum amount of time in seconds establishing a connection, sending the request and receiving a whole response may take before getting canceled, defaults to the value of the MOJO_REQUEST_TIMEOUT environment variable or 0. Setting the value to 0 will allow the user agent to wait indefinitely. The timeout will reset for every followed redirect.
+* [**MOJO_PROXY**](http://mojolicio.us/perldoc/Mojo/UserAgent#detect_proxy) [Mojo::UserAgent] - Check environment variables HTTP_PROXY, http_proxy, HTTPS_PROXY, https_proxy, NO_PROXY and no_proxy for proxy information. Automatic proxy detection can be enabled with the MOJO_PROXY environment variable.
 
 * [**MOJO_MAX_MEMORY_SIZE**](http://mojolicio.us/perldoc//Mojo/Asset/Memory#max_memory_size) [Mojo::Asset::Memory] - Maximum size in bytes of data to keep in memory before automatically upgrading to a Mojo::Asset::File object, defaults to the value of the MOJO_MAX_MEMORY_SIZE environment variable or 262144.
 * [**MOJO_TMPDIR**](http://mojolicio.us/perldoc/Mojo/Asset/File#tmpdir) [Mojo::Asset::File] - Temporary directory used to generate path, defaults to the value of the MOJO_TMPDIR environment variable or auto detection.
