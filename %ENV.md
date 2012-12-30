@@ -8,9 +8,13 @@ ALL GLORY TO GLORIA!!!
 * [**MOJO_MODE**](http://mojolicio.us/perldoc/Mojolicious#mode) _/'development'|'production'/_ [Mojolicious, Mojolicious::Commands (command line), Mojolicious::Lite, Mojo::Server::Hypnotoad] - The operating mode for your application.
 * **MOJO_HELP** (Mojolicious::Commands (command line)) - print any help.
 * [**MOJO_APP**](http://mojolicio.us/perldoc/Mojolicious/Commands#start) [Mojolicious::Commands] - start the command line interface for application from the value of the MOJO_APP environment variable or Mojo::HelloWorld.
+* [**MOJO_CONFIG**](http://mojolicio.us/perldoc/Mojolicious/Plugin/Config#file) [Mojolicious::Plugin::Config, ] - Full path to configuration file, defaults to the value of the MOJO_CONFIG environment variable or myapp.conf in the application home directory.
 * [**MOJO_MAX_MESSAGE_SIZE**](http://mojolicio.us/perldoc/Mojolicious/Lite#File_uploads) [Mojo::Message, Mojolicious::Lite] - To protect you from excessively large files there is also a limit of 5MB by default, which you can tweak with the MOJO_MAX_MESSAGE_SIZE environment variable.
 * [**MOJO_INACTIVITY_TIMEOUT**](http://mojolicio.us/perldoc/Mojo/Server/Daemon#inactivity_timeout) [Mojo::Server::Daemon, Mojolicious::Command::daemon, [Mojo::UserAgent](http://mojolicio.us/perldoc/Mojo/UserAgent#inactivity_timeout)] - Maximum amount of time in seconds a connection can be inactive before getting closed, defaults to the value of the MOJO_INACTIVITY_TIMEOUT environment variable or 15(20 to UserAgent!). Setting the value to 0 will allow connections to be inactive indefinitely.
 * [**MOJO_REVERSE_PROXY**](http://mojolicio.us/perldoc/Mojo/Server/Hypnotoad#proxy) _bool_ [Mojo::Server::Hypnotoad, Mojolicious::Command::daemon, Mojo::Message::Request, Mojo::Transaction] - Activate reverse proxy support, which allows for the X-Forwarded-For and X-Forwarded-HTTPS headers to be picked up automatically, defaults to the value of the MOJO_REVERSE_PROXY environment variable.
+* [**MOJO_IOLOOP_DEBUG**](http://mojolicio.us/perldoc//Mojo/IOLoop#DEBUGGING) _bool_ [Mojo::IOLoop] - You can set the MOJO_IOLOOP_DEBUG environment variable to get some advanced diagnostics information printed to STDERR.
+* [**MOJO_EVENTEMITTER_DEBUG**](http://mojolicio.us/perldoc/Mojo/EventEmitter#DEBUGGING) [Mojo::EventEmitter] - You can set the MOJO_EVENTEMITTER_DEBUG environment variable to get some advanced diagnostics information printed to STDERR.
+* [**MOJO_TEMPLATE_DEBUG**](http://mojolicio.us/perldoc/Mojo/Template#DEBUGGING) [Mojo::Template] - You can set the MOJO_TEMPLATE_DEBUG environment variable to get some advanced diagnostics information printed to STDERR.
 
 
 
