@@ -60,7 +60,7 @@
 * **HARNESS_ACTIVE** [Mojolicious::Commands] - test
 * **HARNESS_IS_VERBOSE** [Test::Mojo] - test
 
-### TODO (Will be removed on ready)
+### TOOL
 `$ for f in $(`
 `find $(`
 `perl -MMojo -e 'print map {$INC{$_} =~ s/Mojo.pm//; $INC{$_};} grep {/Mojo.pm/} keys %INC;'`
