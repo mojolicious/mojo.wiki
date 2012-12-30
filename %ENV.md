@@ -17,6 +17,8 @@ ALL GLORY TO GLORIA!!!
 * [**MOJO_TEMPLATE_DEBUG**](http://mojolicio.us/perldoc/Mojo/Template#DEBUGGING) [Mojo::Template] - You can set the MOJO_TEMPLATE_DEBUG environment variable to get some advanced diagnostics information printed to STDERR.
 * [**MOJO_MAX_MEMORY_SIZE**](http://mojolicio.us/perldoc//Mojo/Asset/Memory#max_memory_size) [Mojo::Asset::Memory] - Maximum size in bytes of data to keep in memory before automatically upgrading to a Mojo::Asset::File object, defaults to the value of the MOJO_MAX_MEMORY_SIZE environment variable or 262144.
 * [**MOJO_TMPDIR**](http://mojolicio.us/perldoc/Mojo/Asset/File#tmpdir) [Mojo::Asset::File] - Temporary directory used to generate path, defaults to the value of the MOJO_TMPDIR environment variable or auto detection.
+* [**MOJO_NO_IPV6**](http://mojolicio.us/perldoc/Mojo/IOLoop#DESCRIPTION) _bool_ [Mojo::IOLoop, Mojo::IOLoop::Client, Mojo::IOLoop::Server, Mojo::UserAgent, Mojo::Server::Morbo, Mojo::Server::Daemon, Mojo::Server::Hypnotoad] - false to disable use IO::Socket::IP for IPv6.
+* [**MOJO_NO_TLS**](http://mojolicio.us/perldoc/Mojo/IOLoop#DESCRIPTION) _bool_ [Mojo::IOLoop, Mojo::IOLoop::Client, Mojo::IOLoop::Server, Mojo::UserAgent, Mojo::Server::Morbo, Mojo::Server::Daemon, Mojo::Server::Hypnotoad] - false to disable use  IO::Socket::SSL for SSL.
 
 
 ###
