@@ -42,7 +42,7 @@ ALL GLORY TO GLORIA!!!
 * [**MOJO_REACTOR**](http://mojolicio.us/perldoc/Mojo/Reactor#detect) [Mojo::Reactor] - Detect and load the best reactor implementation available, will try the value of the MOJO_REACTOR environment variable, Mojo::Reactor::EV or Mojo::Reactor::Poll.
 
 ###
-* [**MOJO_REUSE**]() _private_ [Mojo::IOLoop::Server] - ?
+* **MOJO_REUSE** _private_ [Mojo::IOLoop::Server] - ?
 * **MOJO_EXE** _private_ [Mojolicious::Lite, Mojolicious::Plugin::Config] - executable
 * **MOJO_APP_LOADER** _private bool_ [Mojolicious::Commands] - ?
 * **MOJO_NO_DETECT** _private bool_ [Mojolicious::Commands] - no detect environment (PSGI, CGI, ...)
