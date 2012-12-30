@@ -47,7 +47,8 @@ ALL GLORY TO GLORIA!!!
 * [**MOJO_NO_TLS**](http://mojolicio.us/perldoc/Mojo/IOLoop#DESCRIPTION) _bool_ [Mojo::IOLoop, Mojo::IOLoop::Client, Mojo::IOLoop::Server, Mojo::UserAgent, Mojo::Server::Morbo, Mojo::Server::Daemon, Mojo::Server::Hypnotoad] - false to disable use  IO::Socket::SSL for SSL.
 * [**MOJO_REACTOR**](http://mojolicio.us/perldoc/Mojo/Reactor#detect) [Mojo::Reactor] - Detect and load the best reactor implementation available, will try the value of the MOJO_REACTOR environment variable, Mojo::Reactor::EV or Mojo::Reactor::Poll.
 
-###
+***
+
 * **MOJO_REUSE** _private_ [Mojo::IOLoop::Server] - ?
 * **MOJO_EXE** _private_ [Mojolicious::Lite, Mojolicious::Plugin::Config] - executable
 * **MOJO_APP_LOADER** _private bool_ [Mojolicious::Commands] - ?
@@ -59,7 +60,6 @@ ALL GLORY TO GLORIA!!!
 * **HARNESS_ACTIVE** [Mojolicious::Commands] - test
 * **HARNESS_IS_VERBOSE** [Test::Mojo] - test
 
-***
 ### TODO (Will be removed on ready)
 `$ for f in $(`
 `find $(`
