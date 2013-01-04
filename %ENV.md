@@ -40,7 +40,7 @@
 
 ### Debugging
 
-* [**MOJO_EXCEPTION_VERBOSE**](http://mojolicio.us/perldoc/Mojo/Exception#verbose) [Mojo::Exception] - Activate verbose rendering, defaults to the value of MOJO_EXCEPTION_VERBOSE or 0.
+* [**MOJO_EXCEPTION_VERBOSE**](http://mojolicio.us/perldoc/Mojo/Exception#verbose) [Mojo::Exception] - Activate verbose rendering, defaults to the value of MOJO_EXCEPTION_VERBOSE environment variable or 0.
 * [**MOJO_IOLOOP_DEBUG**](http://mojolicio.us/perldoc//Mojo/IOLoop#DEBUGGING) _bool_ [Mojo::IOLoop] - You can set the MOJO_IOLOOP_DEBUG environment variable to get some advanced diagnostics information printed to STDERR.
 * [**MOJO_EVENTEMITTER_DEBUG**](http://mojolicio.us/perldoc/Mojo/EventEmitter#DEBUGGING) _bool_ [Mojo::EventEmitter] - You can set the MOJO_EVENTEMITTER_DEBUG environment variable to get some advanced diagnostics information printed to STDERR.
 * [**MOJO_DAEMON_DEBUG**](http://mojolicio.us/perldoc/Mojo/Server/Daemon#DEBUGGING) _bool_ [Mojo::Server::Daemon] - You can set the MOJO_DAEMON_DEBUG environment variable to get some advanced diagnostics information printed to STDERR.
