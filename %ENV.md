@@ -1,7 +1,7 @@
-! ! ! _ALL GLORY TO GLORIA_ ! ! !
+¡ ¡ ¡ _ALL GLORY TO GLORIA_ ! ! !
 
 ## List of the environment
-! ! ! **Warn** ! ! ! There is no guarantee on list is complete ! ! ! Dont worry ! ! ! Happy new 2013 year ! ! !
+! ! ! **Warn** ! ! ! There is no guarantee on the list is always complete ! ! ! Dont worry ! ! ! Happy new 2013 year ! ! !
 
 * [**MOJO_HOME**](http://mojolicio.us/perldoc/Mojo/Home#detect) [Mojo::Home, Mojolicious::Commands (command line opt), Mojolicious::Lite] - Home dir for your work.
 * [**MOJO_LOG_LEVEL**](http://mojolicio.us/perldoc/Mojo/Log#level) _/debug|info|warn|error|fatal/_ [Mojo::Log, Test::Mojo] - Active log level.
