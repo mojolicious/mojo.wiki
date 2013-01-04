@@ -9,6 +9,7 @@
 * **MOJO_HELP** [Mojolicious::Commands (command line opt)] - print any help.
 * [**MOJO_APP**](http://mojolicio.us/perldoc/Mojolicious/Commands#start) [Mojolicious::Commands] - start the command line interface for application from the value of the MOJO_APP environment variable or Mojo::HelloWorld.
 * [**MOJO_CONFIG**](http://mojolicio.us/perldoc/Mojolicious/Plugin/Config#file) [Mojolicious::Plugin::Config] - Full path to configuration file, defaults to the value of the MOJO_CONFIG environment variable or myapp.conf in the application home directory.
+* [**MOJO_NO_DETECT**](http://mojolicio.us/perldoc/Mojolicious/Commands#run) _bool_ [Mojolicious::Commands] - no detect environment (PSGI, CGI, ...). Automatic deployment environment detection can be disabled with the MOJO_NO_DETECT environment variable.
 * [**MOJO_INACTIVITY_TIMEOUT**](http://mojolicio.us/perldoc/Mojo/Server/Daemon#inactivity_timeout) [Mojo::Server::Daemon, Mojolicious::Command::daemon (command line opt), [Mojo::UserAgent](http://mojolicio.us/perldoc/Mojo/UserAgent#inactivity_timeout)] - Maximum amount of time in seconds a connection can be inactive before getting closed, defaults to the value of the MOJO_INACTIVITY_TIMEOUT environment variable or 15(20 to UserAgent!). Setting the value to 0 will allow connections to be inactive indefinitely.
 * [**MOJO_LISTEN**](http://mojolicio.us/perldoc/Mojo/Server/Daemon#listen) [Mojo::Server::Daemon, Mojolicious::Command::daemon (command line opt)] - Comma separated list of one or more locations to listen on, defaults to the value of the MOJO_LISTEN environment variable or 'http://*:3000'. 
 * [**MOJO_REVERSE_PROXY**](http://mojolicio.us/perldoc/Mojo/Server/Hypnotoad#proxy) _bool_ [Mojo::Server::Hypnotoad, Mojolicious::Command::daemon (command line opt), Mojo::Message::Request, Mojo::Transaction] - Activate reverse proxy support, which allows for the X-Forwarded-For and X-Forwarded-HTTPS headers to be picked up automatically, defaults to the value of the MOJO_REVERSE_PROXY environment variable.
@@ -53,7 +54,7 @@
 * **MOJO_REUSE** _private_ [Mojo::IOLoop::Server] - ?
 * **MOJO_EXE** _private_ [Mojolicious::Lite, Mojolicious::Plugin::Config] - executable
 * **MOJO_APP_LOADER** _private bool_ [Mojolicious::Commands] - ?
-* **MOJO_NO_DETECT** _private bool_ [Mojolicious::Commands] - no detect environment (PSGI, CGI, ...)
+
 
 
 ### 
