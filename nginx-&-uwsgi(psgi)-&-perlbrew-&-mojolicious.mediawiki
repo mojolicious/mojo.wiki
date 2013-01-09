@@ -1,4 +1,4 @@
-'''!!! Warn !!! Incomplete still'''
+'''!!! Warn !!! Incomplete still !!!'''
 
 ''Доброго всем !''
 
@@ -20,14 +20,28 @@ $ perlbrew install-cpanm
 $ cpanm App::cpanoutdated
 $ cpanm <Your::Favorite::Modules>
 $ cpanm ...
-$ cpanm Mojo
 
 # регулярно обновляться (regulary run update installed modules)
 $ cpan-outdated | cpanm
-
 </pre>
 
-== uWSGI ==
+== Mojolicious app ==
+<pre>
+$ cpanm Mojo
+$ mojo generate app Service1
+$ service1/script/service1 test
+$ hypnotoad service1/script/service1 start
+</pre>
+
+Go in favorite browser http://localhost:8080/ 
+
+----
+
+Now will install production bundle nginx+uwsgi(psgi) for our Mojolicious application.
+
+== [http://projects.unbit.it/uwsgi/ uWSGI] ==
+Uwsgi daemon will load Mojolicious app in PSGI. No changes in the structure of the our application will not need. Mojolicious will autodetect PSGI mode.
+
 You can compile and install [http://projects.unbit.it/uwsgi/wiki/QuickstartPSGI uwsgi] with psgi support using the "network installer". Make sure perlbrew set right Perl version (perl-5.16.2)
 <pre>
 $ perlbrew info
@@ -36,6 +50,7 @@ $ curl http://uwsgi.it/install | bash -s psgi ~/uwsgi-perl-5.16.2
 The new uwsgi server binary file name indicate linked with appropriate version of perl
 
 == Init script for uwsgi daemon ==
+
 <pre>
 #!/bin/bash
 
@@ -153,24 +168,28 @@ case $ACTION in # был shift!!!
 	    ;;
     esac
     exit 0
-
 </pre>
+
+'''Note.''' Uwsgi have ''--declare-option'' which would be usefull for pass args to the Mojolicious app, but it didnt work on my tests. Configure your app with [http://mojolicio.us/perldoc/Mojolicious/Plugin/Config Mojolicious::Plugin::Config]
 
 == NGINX ==
 The [http://nginx.org/ru/ nginx] config /etc/nginx/conf.d/uwsgi-service1.conf that include /etc/nginx/conf.d/*.conf; in main nginx.conf
 <pre>
 server {
 	listen 80;
-	server_name XXXXX.com;
-	access_log /var/log/nginx/XXXXX.access_log main;
-	error_log /var/log/nginx/XXXXX.error_log info;
+	server_name <your domain>;
+	access_log /var/log/nginx/<your domain>.access_log main;
+	error_log /var/log/nginx/<your domain>.error_log info;
 	location / {
 		include uwsgi_params;
 		uwsgi_pass unix:/tmp/uwsgi.sock.1;
 		uwsgi_modifier1 5;
 	}
 }
-
 </pre>
 
 The nginx interacts with uwsgi daemon through unix socket /tmp/uwsgi.sock.1
+
+Go to http://<your domain>/
+
+Looks awesome!
