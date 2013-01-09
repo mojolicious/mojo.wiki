@@ -23,6 +23,8 @@ $ cpanm ...
 
 # регулярно обновляться (regulary run update installed modules)
 $ cpan-outdated | cpanm
+# crontab
+0 3 * * * perlbrew use perl-5.16.2; cpan-outdated | cpanm
 </pre>
 
 == Mojolicious app ==
