@@ -30,6 +30,7 @@ $ crontab -e
 </pre>
 
 == Mojolicious app ==
+An usual procedure
 <pre>
 $ cpanm Mojo
 $ mojo generate app Service1
