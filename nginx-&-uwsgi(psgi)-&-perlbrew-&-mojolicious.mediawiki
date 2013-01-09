@@ -1,4 +1,6 @@
-!!! Warn !!! Incomplete still
+'''!!! Warn !!! Incomplete still'''
+
+''Доброго всем !''
 
 == NGINX ==
 
@@ -24,7 +26,7 @@ perlbrew use perl-5.16.2
 
 # $ mojo generate app Service1
 SERVICE_ROOT=~/service1
-SERVICE_SCRIPT="$SERVICE_ROOT/script/start.pl"
+SERVICE_SCRIPT="$SERVICE_ROOT/script/service1"
 NAME=uwsgi
 DESC=uwsgi
 
