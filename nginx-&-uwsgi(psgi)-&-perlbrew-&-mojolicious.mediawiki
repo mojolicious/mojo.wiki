@@ -2,23 +2,6 @@
 
 ''Доброго всем !''
 
-== NGINX ==
-The [http://nginx.org/ru/ nginx].conf
-<pre>
-server {
-	listen 80;
-	server_name XXXXX.com;
-	access_log /var/log/nginx/XXXXX.access_log main;
-	error_log /var/log/nginx/XXXXX.error_log info;
-	location / {
-		include uwsgi_params;
-		uwsgi_pass unix:/tmp/uwsgi.sock.1;
-		uwsgi_modifier1 5;
-	}
-}
-
-</pre>
-
 == perlbrew + cpanm + cpan-outdated ==
 
 [http://perlbrew.pl/ perlbrew] is a tool to manage multiple perl installations in your $HOME directory. They are completely isolated perl universes.
@@ -52,7 +35,7 @@ $ curl http://uwsgi.it/install | bash -s psgi ~/uwsgi-perl-5.16.2
 </pre>
 The new uwsgi server binary file name indicate linked with appropriate version of perl
 
-== Init script ==
+== Init script for uwsgi daemon ==
 <pre>
 #!/bin/bash
 
@@ -162,6 +145,7 @@ case $ACTION in # был shift!!!
   status) 
 	# инфа кидается в лог $LOG
 	killall -10 $DAEMON
+	tail -n 100 $LOG
 	;;
       *)  
 	    echo "Usage: $THIS {start|stop|restart|reload|force-reload|status} [options pass to app -- not work :(]" >&2
@@ -171,3 +155,22 @@ case $ACTION in # был shift!!!
     exit 0
 
 </pre>
+
+== NGINX ==
+The [http://nginx.org/ru/ nginx] config /etc/nginx/conf.d/uwsgi-service1.conf that include /etc/nginx/conf.d/*.conf; in main nginx.conf
+<pre>
+server {
+	listen 80;
+	server_name XXXXX.com;
+	access_log /var/log/nginx/XXXXX.access_log main;
+	error_log /var/log/nginx/XXXXX.error_log info;
+	location / {
+		include uwsgi_params;
+		uwsgi_pass unix:/tmp/uwsgi.sock.1;
+		uwsgi_modifier1 5;
+	}
+}
+
+</pre>
+
+The nginx interacts with uwsgi daemon through unix socket /tmp/uwsgi.sock.1
