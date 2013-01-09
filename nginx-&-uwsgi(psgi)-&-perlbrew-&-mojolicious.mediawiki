@@ -2,6 +2,8 @@
 
 ''Доброго всем !''
 
+''¡ ¡ ¡  ALL GLORY TO GLORIA ! ! !''
+
 == perlbrew + cpanm + cpan-outdated ==
 
 [http://perlbrew.pl/ perlbrew] is a tool to manage multiple perl installations in your $HOME directory. They are completely isolated perl universes.
@@ -23,7 +25,7 @@ $ cpanm ...
 
 # регулярно обновляться (regulary run update installed modules)
 $ cpan-outdated | cpanm
-# crontab
+$ crontab -e
 0 3 * * * perlbrew use perl-5.16.2; cpan-outdated | cpanm
 </pre>
 
@@ -33,6 +35,7 @@ $ cpanm Mojo
 $ mojo generate app Service1
 $ service1/script/service1 test
 $ hypnotoad service1/script/service1 start
+# all glory to ...
 </pre>
 
 Go in favorite browser http://localhost:8080/ 
@@ -41,10 +44,10 @@ Go in favorite browser http://localhost:8080/
 
 Now will install production bundle nginx+uwsgi(psgi) for our Mojolicious application.
 
-== [http://projects.unbit.it/uwsgi/ uWSGI] ==
-Uwsgi daemon will load Mojolicious app in PSGI. No changes in the structure of the our application will not need. Mojolicious will autodetect PSGI mode.
+== uWSGI ==
+[http://projects.unbit.it/uwsgi/ Uwsgi] daemon will load Mojolicious app in PSGI. No changes in the structure of the our application will not need. Mojolicious will autodetect PSGI mode.
 
-You can compile and install [http://projects.unbit.it/uwsgi/wiki/QuickstartPSGI uwsgi] with psgi support using the "network installer". Make sure perlbrew set right Perl version (perl-5.16.2)
+You can [http://projects.unbit.it/uwsgi/wiki/QuickstartPSGI compile and install  uwsgi with psgi] support using the "network installer". Make sure perlbrew set right Perl version (perl-5.16.2)
 <pre>
 $ perlbrew info
 $ curl http://uwsgi.it/install | bash -s psgi ~/uwsgi-perl-5.16.2
