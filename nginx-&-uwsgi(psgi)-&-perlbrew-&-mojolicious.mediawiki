@@ -3,12 +3,27 @@
 ''Доброго всем !''
 
 == NGINX ==
+The [http://nginx.org/ru/ nginx].conf
+<pre>
+server {
+	listen 80;
+	server_name XXXXX.com;
+	access_log /var/log/nginx/XXXXX.access_log main;
+	error_log /var/log/nginx/XXXXX.error_log info;
+	location / {
+		include uwsgi_params;
+		uwsgi_pass unix:/tmp/uwsgi.sock.1;
+		uwsgi_modifier1 5;
+	}
+}
 
-== uWSGI ==
+</pre>
 
 == perlbrew + cpanm + cpan-outdated ==
+
+[http://perlbrew.pl/ perlbrew] is a tool to manage multiple perl installations in your $HOME directory. They are completely isolated perl universes.
 <pre>
-$  curl -kL http://install.perlbrew.pl | bash
+$ curl -kL http://install.perlbrew.pl | bash
 $ cat >>  .bash_profile
 source ~/perl5/perlbrew/etc/bashrc
 Ctrl-D
@@ -28,6 +43,15 @@ $ cpanm Mojo
 $ cpan-outdated | cpanm
 
 </pre>
+
+== uWSGI ==
+You can compile and install [http://projects.unbit.it/uwsgi/wiki/QuickstartPSGI uwsgi] with psgi support using the "network installer". Make sure perlbrew set right Perl version (perl-5.16.2)
+<pre>
+$ perlbrew info
+$ curl http://uwsgi.it/install | bash -s psgi ~/uwsgi-perl-5.16.2
+</pre>
+The new uwsgi server binary file name indicate linked with appropriate version of perl
+
 == Init script ==
 <pre>
 #!/bin/bash
@@ -52,7 +76,7 @@ DESC=uwsgi
 
 # uWSGI собирать при соответсвующем Перле!!!
 # $ perlbrew use perl-5.16.2
-# $ curl http://uwsgi.it/install | bash -s psgi ~/uwsgi-perl-v5.16.2
+# $ curl http://uwsgi.it/install | bash -s psgi ~/uwsgi-perl-5.16.2
 DAEMON=~/uwsgi-perl-5.16.2
 LOG="$SERVICE_ROOT/log/$NAME.log"
 PID_FILE="$SERVICE_ROOT/$NAME.pid"
