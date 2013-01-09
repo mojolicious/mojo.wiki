@@ -6,8 +6,28 @@
 
 == uWSGI ==
 
-== perlbrew ==
+== perlbrew + cpanm + cpan-outdated ==
+<pre>
+$  curl -kL http://install.perlbrew.pl | bash
+$ cat >>  .bash_profile
+source ~/perl5/perlbrew/etc/bashrc
+Ctrl-D
+# choose mirror
+$ perlbrew mirror
+$ perlbrew available
+# choose version
+$ perlbrew install perl-5.16.2
+$ perlbrew use perl-5.16.2
+$ perlbrew install-cpanm
+$ cpanm App::cpanoutdated
+$ cpanm <Your::Favorite::Modules>
+$ cpanm ...
+$ cpanm Mojo
 
+# регулярно обновляться (regulary run update installed modules)
+$ cpan-outdated | cpanm
+
+</pre>
 == Init script ==
 <pre>
 #!/bin/bash
