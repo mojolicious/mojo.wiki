@@ -32,20 +32,29 @@ $ crontab -e
 </pre>
 
 == Mojolicious app ==
-An usual procedure
+=== Install Mojolicious ===
 <pre>
 $ cpanm Mojo
+</pre>
+=== Generate app ===
+An usual procedure for new Mojolicious app
+<pre>
 $ mojo generate app Service1
 $ service1/script/service1 test
+$ service1/script/service1 daemon
+# or 
+$ morbo service1/script/service1
+# or
 $ hypnotoad service1/script/service1 start
 # all glory to ...
 </pre>
 
-Go in favorite browser http://localhost:8080/ 
+Go in favorite browser http://127.0.0.1:3000 or http://localhost:8080/ 
 
+And work, work, work on new app...
 ----
 
-Now will install production bundle nginx+uwsgi(psgi) for our Mojolicious application.
+Below will install production bundle nginx+uwsgi(psgi) for our Mojolicious application.
 
 == uWSGI ==
 [http://projects.unbit.it/uwsgi/ Uwsgi] daemon will load Mojolicious app in PSGI. No changes in the structure of the our application will not need. Mojolicious will autodetect PSGI mode.
@@ -199,5 +208,10 @@ server {
 The nginx interacts with uwsgi daemon through unix socket /tmp/uwsgi.sock.1
 
 Go to http://your.domain/
+
+Crontab for reload uwsgi Mojolicious app with every night updated perl modules (see above)
+<pre>
+0 4 * * * ~/service1/<above bash script>.sh reload
+</pre>
 
 Looks awesome!
