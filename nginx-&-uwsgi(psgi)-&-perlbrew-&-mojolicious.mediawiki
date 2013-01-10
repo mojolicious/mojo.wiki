@@ -30,7 +30,7 @@ $ cpan-outdated | cpanm
 === Nigthly update perlbrew and all modules ===
 <pre>
 $ crontab -e
-30 2 * * * perlbrew self-upgrade
+30 2 * * * perlbrew self-upgrade; perlbrew upgrade-perl
 0 3 * * * perlbrew exec --with perl-5.16.2 cpan-outdated | cpanm
 # or
 0 3 * * * perlbrew exec --with perl-5.16.2 perlbrew list-modules | cpanm
