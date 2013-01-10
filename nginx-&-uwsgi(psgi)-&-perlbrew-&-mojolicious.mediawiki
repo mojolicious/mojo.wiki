@@ -214,6 +214,7 @@ The nginx interacts with uwsgi daemon through unix socket /tmp/uwsgi.sock.1
 
 Go to http://your.domain/
 
+=== Nightly reload app ===
 Crontab for reload uwsgi Mojolicious app with every night updated perl modules (see above)
 <pre>
 0 4 * * * ~/service1/<above bash script>.sh reload
