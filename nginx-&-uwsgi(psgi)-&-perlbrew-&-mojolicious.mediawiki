@@ -11,7 +11,7 @@
 $ curl -kL http://install.perlbrew.pl | bash
 $ cat >>  .bash_profile
 source ~/perl5/perlbrew/etc/bashrc
-Ctrl-D
+<Ctrl>+<D>
 # choose mirror
 $ perlbrew mirror
 $ perlbrew available
@@ -27,6 +27,8 @@ $ cpanm ...
 $ cpan-outdated | cpanm
 $ crontab -e
 0 3 * * * perlbrew use perl-5.16.2; cpan-outdated | cpanm
+# or
+0 3 * * * perlbrew use perl-5.16.2; perlbrew list-modules | cpanm
 </pre>
 
 == Mojolicious app ==
