@@ -40,6 +40,10 @@ PortableBBS: very portable web application example using CPAN module
 
 Shortylicious: minimal URL shortener using Mojolicious & CouchDB
 
+=item * L<https://github.com/mugifly/mojo_template>
+
+mojo_template: Templates for quick web development, with perl + Mojolicious.
+
 =back
 
 
