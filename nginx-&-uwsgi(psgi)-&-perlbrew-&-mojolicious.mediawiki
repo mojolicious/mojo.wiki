@@ -194,6 +194,12 @@ case $ACTION in # был shift!!!
 
 '''Note.''' Uwsgi have ''--declare-option'' which would be usefull for pass args to the Mojolicious app, but it didnt work on my tests. Configure your app with [http://mojolicio.us/perldoc/Mojolicious/Plugin/Config Mojolicious::Plugin::Config]
 
+=== Nightly reload app ===
+Crontab for reload uwsgi Mojolicious app with every night updated perl modules (see above)
+<pre>
+0 4 * * * ~/service1/<above bash script>.sh reload
+</pre>
+
 == NGINX ==
 The [http://nginx.org/ru/ nginx] config /etc/nginx/conf.d/uwsgi-service1.conf that include /etc/nginx/conf.d/*.conf; in main nginx.conf
 <pre>
@@ -213,11 +219,5 @@ server {
 The nginx interacts with uwsgi daemon through unix socket /tmp/uwsgi.sock.1
 
 Go to http://your.domain/
-
-=== Nightly reload app ===
-Crontab for reload uwsgi Mojolicious app with every night updated perl modules (see above)
-<pre>
-0 4 * * * ~/service1/<above bash script>.sh reload
-</pre>
 
 Looks awesome!
