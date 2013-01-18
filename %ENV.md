@@ -70,5 +70,5 @@
 `); `
 `do `
 `echo $f; `
-`cat -n  $f | grep "MOJO_" ; `
+`grep -n "MOJO_" $f;`
 `done`
