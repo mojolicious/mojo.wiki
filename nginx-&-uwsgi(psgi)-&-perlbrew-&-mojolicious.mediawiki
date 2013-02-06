@@ -133,6 +133,8 @@ case $ACTION in # был shift!!!
 	    touch $LOG
  	    $DAEMON $DAEMON_OPTS
 	    echo "OK."
+        else 
+	    echo "Its running? Found PID=[$PID]. Check ps ax | grep $PID and then rm $PID_FILE"
         fi
 
 	;;
