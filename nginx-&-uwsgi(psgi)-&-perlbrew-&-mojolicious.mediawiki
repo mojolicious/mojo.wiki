@@ -9,15 +9,13 @@
 [http://perlbrew.pl/ perlbrew] is a tool to manage multiple perl installations in your $HOME directory. They are completely isolated perl universes.
 <pre>
 $ curl -kL http://install.perlbrew.pl | bash
-$ cat >>  .bash_profile
-source ~/perl5/perlbrew/etc/bashrc
-<Ctrl>+<D>
+$ echo 'source ~/perl5/perlbrew/etc/bashrc' >> .bash_profile
 # choose mirror
 $ perlbrew mirror
 $ perlbrew available
 # choose version
 $ perlbrew install perl-5.16.2
-$ perlbrew use perl-5.16.2
+$ perlbrew use perl-5.16.2 # or switch
 $ perlbrew install-cpanm
 $ cpanm App::cpanoutdated
 $ cpanm <Your::Favorite::Modules>
