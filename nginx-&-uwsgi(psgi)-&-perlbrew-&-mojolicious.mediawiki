@@ -210,18 +210,42 @@ Crontab for reload uwsgi Mojolicious app with every night updated perl modules (
 </pre>
 
 == NGINX ==
-The [http://nginx.org/ru/ nginx] config /etc/nginx/conf.d/uwsgi-service1.conf that include /etc/nginx/conf.d/*.conf; in main nginx.conf
+The [http://nginx.org/ru/ nginx] config /etc/nginx/conf.d/uwsgi-service1.conf that included by /etc/nginx/conf.d/*.conf; in main nginx.conf
 <pre>
 server {
 	listen 80;
 	server_name <your domain>;
+
 	access_log /var/log/nginx/<your domain>.access_log main;
 	error_log /var/log/nginx/<your domain>.error_log info;
+
+	rewrite ^/(favicon.ico)$ /images/$1 permanent;
+	rewrite ^/(robots.txt)$ /files/$1 permanent;
+
+
 	location / {
 		include uwsgi_params;
 		uwsgi_pass unix:/tmp/uwsgi.sock.1;
 		uwsgi_modifier1 5;
 	}
+
+	location ~* /(images|css|js|files)/ { # static files in public/<folders>
+		root /home/<user>/service1/public; # A request for "/images/foo.png" will return the file "/home/perl/service1/public/images/foo.png"
+		access_log off;
+		expires 30d; # max
+	}
+
+	location /service1/ { # show your project :-)
+		root /home/<user>;
+		access_log off;
+		expires 1d;
+		autoindex  on;
+		charset utf-8;
+		charset_types *;
+		index  index.html index.htm;
+	}
+
+
 }
 </pre>
 
