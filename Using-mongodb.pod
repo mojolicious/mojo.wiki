@@ -16,6 +16,6 @@ MongoDB connection which is required by the MongoDB driver
 
 =head1 Mongo alternative for Mojolicious
 
-Of course, as of February 2012, you could use the L<Mongo|https://github.com/kraih/mango> experimental Mojolicious spin-off driver by Sebastian Riedel.
+Of course, as of February 2013, you could use the L<Mango|https://github.com/kraih/mango> experimental Mojolicious spin-off driver by Sebastian Riedel.
 
 It's L<Mangolicious|http://blog.kraih.com/mangolicious> - or, very much in sync with Mojolicious logic and implementation. While being experimental, it specifically makes sure not to loose any of your data and to be fully asynchronous, both of which is not exactly true with the MongoDB driver.
