@@ -230,7 +230,7 @@ server {
 	}
 
 	location ~* /(images|css|js|files)/ { # static files in public/<folders>
-		root /home/<user>/service1/public; # A request for "/images/foo.png" will return the file "/home/perl/service1/public/images/foo.png"
+		root /home/<user>/service1/public; # A request for "/images/foo.png" will return the file "/home/<user>/service1/public/images/foo.png"
 		access_log off;
 		expires 30d; # max
 	}
