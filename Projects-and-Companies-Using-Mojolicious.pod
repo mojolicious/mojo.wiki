@@ -93,6 +93,8 @@
 
 =item * L<REG.RU|http://www.reg.ru/> -- Russian domain registrar and hoster. Mojolicious used in some subprojects
 
+=item * L<RT|http://rt.com> -- Russia Today
+
 =item * L<Scalable Informatics Inc.|http://scalableinformatics.com/>
 
 =item * L<Stix Utvikling AS|http://www.stix.no/> - Software developer in Norway
