@@ -12,7 +12,7 @@ Use C<perlbrew>. It is easy to install perl to user directory.
 
 =head2 Install perlbrew
 
-    perl perlbrew install
+    perl perlbrew init
 
 perlbrew is installed in the following directory.
 
