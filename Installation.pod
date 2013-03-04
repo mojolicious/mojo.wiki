@@ -7,6 +7,10 @@ First of all, you need to install Mojolicious (which also installs Mojo)
 
   $ sudo -s 'curl -L cpanmin.us | perl - Mojolicious'
 
+You can also install specified version of Mojolicious
+
+  $ sudo -s 'curl -L cpanmin.us | perl - Mojolicious@3.87'
+
 =head2 CPAN client
 
 If you want to install Mojolicious from the shell you can run the command
