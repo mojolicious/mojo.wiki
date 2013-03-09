@@ -129,6 +129,9 @@ L<Mojolicious::Plugin::Subdispatch> - Create requests to your Mojolicious action
 L<Mojolicious::Plugin::Toto> - A simple tab and object based site structure
 
 =item *
+L<Mojolicious::Plugin::Util::Callback> - Reverse helpers for Mojolicious 
+
+=item *
 L<Mojolicious::Plugin::Util::Endpoint> - Use template URIs in Mojolicious
 
 =item *
