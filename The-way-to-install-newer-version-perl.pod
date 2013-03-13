@@ -32,6 +32,10 @@ Then install one, for example
 
     perlbrew install perl-5.16.3
 
+Or install faster with parallel jobs! Use C<-j #jobs>  
+
+    perlbrew install -j 5 perl-5.16.3
+
 If you can't install perl, use -f option.
 
     perlbrew install -f perl-5.16.3
