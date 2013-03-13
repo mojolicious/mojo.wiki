@@ -18,11 +18,6 @@ A Postfixadmin clone.
 A working protopype of a RESTful service for notes management
 
 
-=item * L<http://github.com/VeroLom/FW>
-
-Actively developed ERP system with AJAX/Module support
-
-
 =item * L<http://github.com/kberov/MYDLjE>
 
 Example monolithic still extensible Content Management System
