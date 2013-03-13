@@ -4,15 +4,11 @@ If you use CentOS < 6.0 or RedHat Enterprise Linux < 6.0, the Perl version is
 5.8.x. Mojolicious doesn't support perl 5.8.x . You will need to install a newer
 version of perl.
 
-Use C<perlbrew>. It is easy to install perl to user directory.
+Use L<perlbrew|http://perlbrew.pl/>. It is easy to install perl to user directory.
 
 =head2 Download perlbrew
 
-    curl -k -L http://xrl.us/perlbrew > perlbrew
-
-=head2 Install perlbrew
-
-    perl perlbrew init
+    curl -kL http://install.perlbrew.pl | bash
 
 perlbrew is installed in the following directory.
 
@@ -26,19 +22,21 @@ Reload ".bashrc"
 
     source ~/.bashrc
 
-=head2 Initialize perlbrew
-
-Initialize perlbrew.
-
-    perlbrew init
-
 =head2 Install perl to user directory
 
-    perlbrew install perl-5.12.3
+Check which Perls can be installed
+
+    perlbrew available
+
+Then install one, for example
+
+    perlbrew install perl-5.16.3
 
 If you can't install perl, use -f option.
 
-    perlbrew install -f perl-5.12.3
+    perlbrew install -f perl-5.16.3
+
+=head2 Using your new Perl
 
 List available perls.
 
@@ -46,12 +44,12 @@ List available perls.
 
 Available perls is displayed.
 
-      perl-5.12.3
+      perl-5.16.3
     * /usr/bin/perl (5.8.8)
 
 Switch perl.
 
-    perlbrew switch perl-5.12.3
+    perlbrew switch perl-5.16.3
 
 =head2 Install cpanm
 
