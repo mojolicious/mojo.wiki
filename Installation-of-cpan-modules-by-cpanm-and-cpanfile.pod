@@ -1,0 +1,40 @@
+You can install CPAN modules easily by L<cpanm> and L<cpanfile>
+
+=head2 Download cpanm 
+
+Donwload L<cpanm>.
+
+  curl -LO http://xrl.us/cpanm
+
+=head2 Write cpanfile
+
+Write L<cpanfile>. L<cpanfile> is file to specify module version. Let's create file which name is L<cpanfile>.
+
+B<Example>:
+
+  requires 'DBI', '== 1.619';
+  requires 'DBD::SQLite', '== 1.36_04';
+  requires 'DBIx::Custom', '== 0.25';
+
+B<Syntax>:
+
+  requires MODULE_NAME VERSION
+
+You can use the following version expression.
+  
+  <MEANING>               <EXPRESION>            <EXAMPLE>
+  equel                   == VERION              == 0.03
+  greater than or equel   VERSION or >= VERSION  0.03 or >= 0.03
+  lower than or equel     <= VERSION             <= 0.03
+  greater than            > VERSION              > 0.03
+  lower than              < VERSION              < 0.03
+
+=head2 Install moudles
+
+You can install modules using L<cpanfile> in current directory by B<--installdeps> option of L<cpanm>.
+
+  perl cpanm --installdeps .
+
+You can also install modules into specified directory by B<-L> option.
+
+  perl cpanm -L extlib --installdeps .
