@@ -49,8 +49,14 @@ L<Mojolicious::Plugin::TtRenderer> - Renderer for Template Toolkit templates
 L<Mojolicious::Plugin::WriteExcel> - Renderer for Excel spreadsheets
 
 =item *
+L<Mojolicious::Plugin::XML::Loy> - XML generation with Mojolicious
 
+=item *
+L<Mojolicious::Plugin::XRD> - Render XRD documents with Mojolicious
+
+=item *
 L<Mojolicious::Plugin::Xslate> - Renderer for Xslate templates
+
 
 =back
 
@@ -108,9 +114,6 @@ L<Mojolicious::Plugin::CHI> - Use CHI caches within Mojolicious
 L<Mojolicious::Plugin::ConsoleLogger> - Mojolicious Log messages in the browser console
 
 =item *
-L<Mojolicious::Plugin::EventSource> - Use EventSource with Mojolicious
-
-=item *
 L<Mojolicious::Plugin::Pedro> - Editor for your browser window
 
 =item *
@@ -139,6 +142,18 @@ L<Mojolicious::Plugin::ValidateMoose> - Validate Moose objects
 
 =item *
 L<Mojolicious::Plugin::ValidateTiny> - Form validation
+
+=back
+
+=head2 Protocols
+
+=over 2
+
+=item *
+L<Mojolicious::Plugin::EventSource> - Use EventSource with Mojolicious
+
+=item *
+L<Mojolicious::Plugin::PubSubHubbub> - Publish and Subscribe with PubSubHubbub
 
 =back
 
