@@ -18,6 +18,9 @@ L<Mojolicious::Plugin::MySQLViewerLite> - Mojolicious plugin to display C<MySQL>
 =item *
 L<Mojolicious::Plugin::SQLiteViewerLite> -  Mojolicious plugin to display C<SQLite> database information on browser
 
+=item *
+L<Mojolicious::Plugin::DBViewer> - Mojolicious plugin to display database infromation(C<MySQL> and C<SQLite>).
+
 =item * 
 L<Mojolicious::Plugin::DSC> - use DBIx::Simple::Class in your application.
 
