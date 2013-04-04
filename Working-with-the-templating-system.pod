@@ -2,33 +2,33 @@
 
 =head1 A word about the templating system (or two)
 
-First thing which is really important: it's all just Perl! You can use Perl in
-your templates where ever you like! There are several options for the developer
-to render its content. Here is a simple rule: if you need output for the outside
-of an application stick it to the view. Don't use print to generate html output.
-The templating system which is being used by L<Mojolicious> is Embedded Perl.
+The first thing to remember, which is really important, is it's all just Perl! 
+You can use Perl in your templates wherever you like! There are several options 
+for the developer to render content. Here is a simple rule: if you need output 
+for the outside of an application stick it in the view. Don't use print to produce
+html output.  The templating system which is being used by L<Mojolicious> is 
+Embedded Perl (EP).
 
-Actually it's just Perl syntax with some special things to take care about. If
-Perl code is being used inside the template it has to been prefixed with a '%'
-sign.  If you want to print the value of a variable the signs <%= $variable %>
-are being used. There is a difference between <%== $variable %> and <% $variable
-%>. Make sure to read [[the
-documentation|http://mojolicio.us/perldoc/Mojolicious/Guides/Rendering#Embedded_Perl]]
-about different templating tags, this will save you plenty of debugging efforts.
+Actually it's just Perl syntax with some special markup. If Perl code is being 
+used inside the template it has to be prefixed with a '%' symbol.  If you want 
+to print the value of a variable the tags <%= $variable %> are used. 
+
+There is a difference between <%== $variable %> and <% $variable %> so make sure 
+to read [[the fine documentation|http://mojolicio.us/perldoc/Mojolicious/Guides/Rendering#Embedded_Perl]]
+about different templating tags.  This will save you plenty of debugging effort and improve your "mojo" using Mojolicious.
 
 
 =head2 Embedded templates
 
-Mojolicious Lite allows you to include templates and image files directly in the
-controller file.
+Mojolicious Lite allows you to include templates and image files directly inside your
+controller file.  As a result, it is possible to deliver a complete website as a single 
+application file.
 
-As a result, it is possible to deliver a complete website as a single file.
+To make embedded templates work, create a C<__DATA__> section at the bottom of
+your Mojolicious Lite application file.
 
-To make embedded templates work, just create a C<__DATA__> section at the bottom of
-your Mojolicious Lite file.
-
-The C<__DATA__> section is then split into seperate files using the '@@'
-characters:
+The C<__DATA__> section is then split into separate files using the '@@'
+tag:
 
 
     # /
@@ -40,7 +40,7 @@ characters:
     # /bar
     get '/bar' => sub {
         my $self = shift;
-        $self->render(text => 'Hi!')
+        $self->render(text => 'Hi!');
     } => 'bar';
 
     __DATA__
@@ -52,17 +52,17 @@ characters:
     @@ foo.html.ep
     <a href="<%= url_for 'index' %>">Home</a>.
 
-There are 3 routes defined in the example above.
+There are three routes defined in the example above.
 
-Entering the home URL of your website (e.g. http://mojolicious.org/) would than
-match the first route (get '/').  This route gets the name 'index'.
+Entering the home URL of your website (e.g., http://mojolicious.org/) would 
+match the first route (i.e., get '/').  Mojolicious automatically assigns 
+the name 'index' to the route.
 
-As there is no code reference following the route that could be executed,
-Mojolicious lite is than looking for an embedded template matching the name of
-the route (index). So the embedded template "index.html.ep" is finally rendered.
-In case the template gets too big, it can easily put into a "real" file.
+Since no code reference is associated with the route Mojolicious Lite looks 
+for an embedded template matching the name of the route (i.e., index).  So 
+the embedded template "index.html.ep" is finally rendered.  If a template gets 
+too large and unwieldy it can easily be moved into a separate file.
 
-For further documentation, go to:
+For more information please reference the official documentation: 
 
-[[Embedded Images in Mojolicious
-Lite|http://www.pkgbox.org/wordpress/2010/09/embedding-files-in-mojoliciouslite-apps/]]
+[[Embedded Perl in Mojolicious|http://mojolicio.us/perldoc/Mojolicious/Guides/Rendering#Embedded_Perl]]
