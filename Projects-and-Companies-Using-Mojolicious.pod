@@ -19,6 +19,8 @@
 
 =item * L<Gitweb Lite|https://github.com/yuki-kimoto/gitweblite> - Git repository viewer gitweb.cgi clone using Mojolicious
 
+=item * L<GitPrep|https://github.com/yuki-kimoto/gitprep> - Github clone. you can install portable github system into unix/linux.
+
 =item * L<KHM.li|http://khm.li/> - German website about fairy tales by the Brothers Grimm, build with Mojolicious and Lucy
 
 =item * L<Mojocasts|http://mojocasts.com> - Screencasts about Mojolicious, served with Mojolicious
