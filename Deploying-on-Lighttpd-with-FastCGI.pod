@@ -1,3 +1,5 @@
+=encoding utf-8
+
 =head1 Deploying on lighttpd with FastCGI
 
 While lighttpd may not be in vogue (yes, there are documented memory leak
