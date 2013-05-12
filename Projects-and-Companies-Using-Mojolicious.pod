@@ -11,6 +11,8 @@
 
 =item * L<dbToria|http://www.dbtoria.org> - A Generic Enduser Database Frontend ("source":https://github.com/oetiker/dbtoria)
 
+=item * L<EatFab.com|http://www.eatfab.com> - Food Ordering and Delivery for Groups of Employees application
+
 =item * L<Extopus|http:/www.extopus.org> - The Monitoring Aggregator ("source":https://github.com/oetiker/extopus)
 
 =item * L<FakeCall.net|http://www.fakecall.net> - Helping polite introverts get their productivity back
