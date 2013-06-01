@@ -171,3 +171,10 @@ L<Mojolicious::Plugin::BlogSpam> - Check your comments using BlogSpam
 L<Mojolicious::Plugin::Piwik> - Use Piwik in Mojolicious
 
 =back
+
+=head2 Content
+
+=over 2
+
+=item *
+L<Mojolicious::Plugin::Blog> - Integrate a blog in Mojolicious.
