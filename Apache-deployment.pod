@@ -61,24 +61,24 @@ Please note: There is no need to turn off SELinux completely.
 
 you can also do the following way using path.
 
-     <VirtualHost *:80>
+  <VirtualHost *:80>
+    ServerName somehost.com
+    <Proxy *>
+      Order deny,allow
+      Allow from all
+    </Proxy>
+    ProxyRequests Off
+    ProxyPreserveHost On
 
-        ServerName somehost.com
-        <Proxy *>
-          Order deny,allow
-          Allow from all
-        </Proxy>
-        ProxyRequests Off
-        ProxyPreserveHost On
+    ProxyPass /app1 http://localhost:3000/app1 keepalive=On
+    ProxyPassReverse /app1 http://localhost:3000/app1
 
-        ProxyPass /app1 http://localhost:3000 keepalive=On
-        ProxyPassReverse /app1 http://localhost:3000
+    ProxyPass /app2 http://localhost:3001/app2 keepalive=On
+    ProxyPassReverse /app2 http://localhost:3001/app2
 
-        ProxyPass /app2 http://localhost:3001 keepalive=On
-        ProxyPassReverse /app2 http://localhost:3001
-
-        RequestHeader set X-Forwarded-HTTPS "0"
-    </VirtualHost>
+    RequestHeader set X-ProxyPassReverse-UsePrefix "On"
+    RequestHeader set X-Forwarded-HTTPS "0"
+  </VirtualHost>
 
 and set MOJO_REVERSE_PROXY environment variable to C<1>, redirect_to method can
 write absolute URL right.
