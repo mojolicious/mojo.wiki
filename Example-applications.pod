@@ -9,6 +9,12 @@ free to add them.
 
 =over 4
 
+=item * L<http://github.com/jberger/Galileo>
+
+Galileo: A simple CMS, designed for ease of deployment.
+
+See a live demo at: L<http://galileo-cms.herokuapp.com>
+
 =item * L<http://github.com/mbethke/Ashafix>
 
 A Postfixadmin clone.
