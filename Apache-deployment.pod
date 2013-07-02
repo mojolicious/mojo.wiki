@@ -76,32 +76,21 @@ you can also do the following way using path.
     ProxyPass /app2 http://localhost:3001/app2 keepalive=On
     ProxyPassReverse /app2 http://localhost:3001/app2
 
-    RequestHeader set X-ProxyPassReverse-UsePrefix "On"
     RequestHeader set X-Forwarded-HTTPS "0"
   </VirtualHost>
 
-and set MOJO_REVERSE_PROXY environment variable to C<1>, redirect_to method can
-write absolute URL right.
-
-    # Application Class
-    sub startup {
-        my $self = shift;
-        $ENV{MOJO_REVERSE_PROXY} = 1;
-    }
-
-In this case not like using host name, you must set request base URL path by
+If C<X-Forwarded-Host> exists, C<url_for> and C<redirect_to> method can
+write absolute URL right. In this case not like using host name, you must set request base URL path by
 yourself.
 
-    app->hook('before_dispatch' => sub {
-        my $self = shift;
-        
-        if ($self->req->headers->header('X-Forwarded-Host')) {
-            ### Proxy Path setting ###
-            my $path = '/app1';
-            
-            $self->req->url->base->path->parse($path);
-        }
-    });
+  $app->hook('before_dispatch' => sub {
+    my $self = shift;
+    if ($self->req->headers->header('X-Forwarded-Host')) {
+      #Proxy Path setting
+      my $path = shift @{$self->req->url->path->parts};
+      push @{$self->req->url->base->path->parts}, $path;
+    }
+  });
 
 =head2 Apache/mod_proxy (Serving static files)
 
