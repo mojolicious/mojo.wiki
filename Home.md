@@ -47,6 +47,7 @@ Mojolicious is database agnostic. You are free to choose the way you want to sto
 * How to change the [[Character set|Character Set Support]] in Mojolicious?
 * How to use [[logrotation|logrotate]] with Mojolicious?
 * How to [[port CGI applications|Porting CGI-Application]] to Mojolicious?
+* How to [[use Mojolicious on Perl 5.8]]
 
 ### IDE/Editor support
 There is documented support for Mojolicious for [[TextMate|http://github.com/kraih/mojo-tmbundle]], [[Vim|http://www.vim.org/scripts/script.php?script_id=3168]], [[Sublime Text 2|https://github.com/SublimeText/Mojolicious]], [[jEdit|https://github.com/kberov/scratches/tree/master/tools/jedit/modes]], [[Padre|http://search.cpan.org/perldoc?Padre::Plugin::Mojolicious]] (The Perl IDE), and [[Perl::Tidy|Perl-tidy]].
