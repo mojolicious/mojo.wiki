@@ -30,7 +30,7 @@ So you can write it like below.
     
     websocket '/echo' => sub {
         my $self = shift;
-            $self->receive_message(sub {
+        $self->on(message => sub {
             my ($self, $message) = @_;
             $self->send("echo: $message");
         });
@@ -58,7 +58,6 @@ and the recieved message to all connected clients.
     use utf8;
     use Mojolicious::Lite;
     use DateTime;
-    use Mojo::JSON;
     
     get '/' => 'index';
     
@@ -71,30 +70,23 @@ and the recieved message to all connected clients.
         my $id = sprintf "%s", $self->tx;
         $clients->{$id} = $self->tx;
     
-        $self->on(message =>
-            sub {
-                my ($self, $msg) = @_;
-    
-                my $json = Mojo::JSON->new;
-                my $dt   = DateTime->now( time_zone => 'Asia/Tokyo');
+        $self->on(message => sub {
+            my ($self, $msg) = @_;
 
-                for (keys %$clients) {
-                    $clients->{$_}->send(
-                        $json->encode({
-                            hms  => $dt->hms,
-                            text => $msg,
-                        })
-                    );
-                }
-            }
-        );
+            my $dt   = DateTime->now( time_zone => 'Asia/Tokyo');
 
-        $self->on(finish =>
-            sub {
-                app->log->debug('Client disconnected');
-                delete $clients->{$id};
+            for (keys %$clients) {
+                $clients->{$_}->send({json => {
+                    hms  => $dt->hms,
+                    text => $msg,
+                }});
             }
-        );
+        });
+
+        $self->on(finish => sub {
+            app->log->debug('Client disconnected');
+            delete $clients->{$id};
+        });
     };
 
     app->start;
