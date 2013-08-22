@@ -122,7 +122,7 @@ which the sub-domain points to. In our case, it's C<test.blabos.org>:
     [server]$ ls 
     favicon.gif quickstart.html favicon.ico 
     [server]$ mkdir TestApp 
-    [server]$ cd TestApp / 
+    [server]$ cd TestApp
     [server]$ vi app.pl 
 
 Let's create our test application containing only the lines: 
