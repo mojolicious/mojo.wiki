@@ -6,6 +6,9 @@ Don't forget to check out the [official tutorial and guides](http://mojolicio.us
 ## Starting point
 The best point to start on working with Mojolicious is by reading the official [[Mojolicious::Lite tutorial|http://mojolicio.us/perldoc/Mojolicious/Lite]]. If you are new to Perl, see the introduction of the official [[Mojolicious documentation|http://mojolicio.us/perldoc#LEARNING_PERL]].
 
+### Screencasts
+You should also take a look at the wonderful [[Mojocasts|http://mojocasts.com/e1]], which, while dated, still contain a lot of valuable information. Just watch out for two things that have changed since the first two screencasts have been produced, `$self->render_text(...)` has become `$self->render(text => ...)` and the relaxed placeholder `/(.foo)` is now `/#foo`.
+
 ## Development
 ### Installation
 * [[Installation of Mojolicious|Installation]]
