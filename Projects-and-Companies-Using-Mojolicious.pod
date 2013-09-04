@@ -129,4 +129,6 @@
 
 =item * L<Zappos.com|http://zappos.com> - Shoes, Clothing, and More
 
+=item * L<djmania.es|http://djmania.es> - Online shop
+
 =back
