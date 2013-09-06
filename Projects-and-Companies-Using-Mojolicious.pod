@@ -83,6 +83,8 @@
 
 =item * L<Craigslist|http://craigslist.com> - Internal tools
 
+=item * L<DJMania.es|http://djmania.es> - Online shop
+
 =item * L<Etnogenez|http://www.etnogenez.ru/> - Russian Literary Series
 
 =item * L<Foture|http://www.foture.net> - Social Media solutions and consulting
@@ -128,7 +130,5 @@
 =item * L<YellowBot|http://yellowbot.com> - Yellow Pages
 
 =item * L<Zappos.com|http://zappos.com> - Shoes, Clothing, and More
-
-=item * L<djmania.es|http://djmania.es> - Online shop
 
 =back
