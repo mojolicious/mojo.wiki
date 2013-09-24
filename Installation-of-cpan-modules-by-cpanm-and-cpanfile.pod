@@ -23,13 +23,13 @@ B<Syntax>:
 You can use the following version expression.
   
   <MEANING>               <EXPRESION>            <EXAMPLE>
-  equel                   == VERION              == 0.03
-  greater than or equel   VERSION or >= VERSION  0.03 or >= 0.03
-  lower than or equel     <= VERSION             <= 0.03
+  equal                   == VERSION              == 0.03
+  greater than or equal   VERSION or >= VERSION  0.03 or >= 0.03
+  lower than or equal     <= VERSION             <= 0.03
   greater than            > VERSION              > 0.03
   lower than              < VERSION              < 0.03
 
-=head2 Install moudles
+=head2 Install modules
 
 You can install modules using L<cpanfile> in current directory by B<--installdeps> option of L<cpanm>.
 
