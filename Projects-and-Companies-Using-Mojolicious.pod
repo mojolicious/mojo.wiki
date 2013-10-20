@@ -37,6 +37,8 @@
 
 =item * L<MYDLjE|https://github.com/kberov/MYDLjE> - Lightweight Content Management Framework
 
+=item * L<Qiqitori|http://qiqitori.com/> - Crowdsourced transcription for language learners
+
 =item * L<Quelology|http://faui2k3.org:3333/> - book series and translations ("source":https://github.com/moritz/quelology/)
 
 =item * L<remOcular|http://www.remocular.org> - Your Eyes in the cloud ("source":https://github.com/oetiker/remocular)
