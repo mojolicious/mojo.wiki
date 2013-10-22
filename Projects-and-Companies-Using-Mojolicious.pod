@@ -115,6 +115,8 @@
 
 =item * L<Opera|http://opera.com/>
 
+=item * L<Oracle|http://oracle.com> - Internal applications
+
 =item * L<REG.RU|http://www.reg.ru/> -- Russian domain registrar and hoster. Mojolicious used in some subprojects
 
 =item * L<RT|http://rt.com> - Russia Today
