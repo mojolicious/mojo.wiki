@@ -45,6 +45,8 @@
 
 =item * L<TaskDeal|https://github.com/yuki-kimoto/taskdeal> - Setup or deploy multiple environments from web browser
 
+=item * L<Tubdio|http://tubdio.com> - Online music player based on YouTube videos
+
 =item * L<TVS|https://github.com/thoughtpivot/tvs> - An auto-syndicated news portal created by Thoughtpivot, and the code behind televisionsuicide.com
 
 =item * L<Tweetylicious|https://github.com/garu/tweetylicious> - a Twitter-like microblogging app in just one file
