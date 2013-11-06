@@ -37,6 +37,8 @@
 
 =item * L<MYDLjE|https://github.com/kberov/MYDLjE> - Lightweight Content Management Framework
 
+=item * L<Perlybook|http://perlybook.org> - CPAN module documentation as ebooks
+
 =item * L<Qiqitori|http://qiqitori.com/> - Crowdsourced transcription for language learners
 
 =item * L<Quelology|http://faui2k3.org:3333/> - book series and translations ("source":https://github.com/moritz/quelology/)
@@ -118,6 +120,8 @@
 =item * L<Opera|http://opera.com/>
 
 =item * L<Oracle|http://oracle.com> - Internal applications
+
+=item * L<Perl-Services.de|http://perl-services.de> - Internal applications, Web based applications for Customers, Perlybook
 
 =item * L<REG.RU|http://www.reg.ru/> -- Russian domain registrar and hoster. Mojolicious used in some subprojects
 
