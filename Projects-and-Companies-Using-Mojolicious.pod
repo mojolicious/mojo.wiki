@@ -29,6 +29,8 @@
 
 =item * L<InfoServant|https://github.com/brianmed/InfoServant-Feeds> - RSS/Atom Reader ("source":https://github.com/brianmed/InfoServant-Feeds)
 
+=item * L<JAGC|http://jagc.org> - Just Another Golf Coding
+
 =item * L<KHM.li|http://khm.li/> - German website about fairy tales by the Brothers Grimm, build with Mojolicious and Lucy
 
 =item * L<Mojocasts|http://mojocasts.com> - Screencasts about Mojolicious, served with Mojolicious
