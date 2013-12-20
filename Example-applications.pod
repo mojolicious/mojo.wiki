@@ -98,6 +98,11 @@ Simple search interface using REST and JSON for Apache Solr, an enterprise searc
 
 Boilerplate example application using HTML5Boilerplate(L<http://html5boilerplate.com/>) and Mojolicious::Lite
 
+=item * L<https://github.com/ovntatar/MicroCMS>
+
+MicroCMS: Mojolicious::Lite and Bootstrap based simple cms
+
+
 =back
 
 
