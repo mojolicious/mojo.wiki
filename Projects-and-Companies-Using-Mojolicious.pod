@@ -129,6 +129,8 @@
 
 =item * L<Perl-Services.de|http://perl-services.de> - Internal applications, Web based applications for Customers, Perlybook
 
+=item * L<Real Unreal|http://www.real-unreal.info> - Social Game, Social Apps
+
 =item * L<REG.RU|http://www.reg.ru/> -- Russian domain registrar and hoster. Mojolicious used in some subprojects
 
 =item * L<RT|http://rt.com> - Russia Today
@@ -146,7 +148,5 @@
 =item * L<YellowBot|http://yellowbot.com> - Yellow Pages
 
 =item * L<Zappos.com|http://zappos.com> - Shoes, Clothing, and More
-
-=item * L<Real Unreal|http://www.real-unreal.info> - Social Game, Social Apps
 
 =back
