@@ -51,6 +51,13 @@ Mojolicious is database agnostic. You are free to choose the way you want to sto
 * [[MongoDB|Using MongoDB]]
 * Using [[Redis|Using Redis]] as a key/value store, both blocking and non-blocking.
 
+### Performance
+Mojolicious has a high performance, built-in non-blocking I/O web server, supporting multiple event loops.  If it appears that your app isn't performing well, it's probably because it's blocking somewhere.
+* [[Check the FAQ|http://mojolicio.us/perldoc/Mojolicious/Guides/FAQ#What_is_the_difference_between_blocking_and_non-blocking_operations]]
+* [[Blocking/Non-blocking 101]]
+* How to [[make your app not block]]
+* [[Benchmarking]]
+
 ### Miscellaneous
 * How to work with [[UTF-8|UTF-8 Manipulation]]?
 * How to change the [[Character set|Character Set Support]] in Mojolicious?
