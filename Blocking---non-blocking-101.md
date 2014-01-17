@@ -1,3 +1,12 @@
+The concept itself isn't particularly hard, compare it to... well let's say this;
+
+1. You put a kettle of water on the stove, and you wait until you see it boiling, then make tea
+2. You put a kettle of water on the stove, and you go to your room and reply to emails on a mailinglist until you hear the kettle whistle, then you go back to the stove, get the kettle, and make tea
+
+The difference is subtle but #1 is blocking and #2 isn't. Figure out what the subtle difference is, and you're well on your way to wrapping your head around non-block-fu :)
+
+---
+
 When an operation is "blocking" what it literally means is that the operation blocks further execution of the program. For example opening a socket with Socket is a blocking operation, since the actual connection attempt blocks until a result is available. This also applies to files and reading data from them.
 
 Non-blocking is a method where you can keep up executing the program; an "old" method of doing this is to use the select() system call. What happens is that instead of reading data from a socket until you run out is that you use select() to find out which file descriptors are "ready" for reading or writing, if a fd is ready for reading you can then read data from it.
@@ -60,3 +69,7 @@ That is non-blocking. The sub will be exited before the the result has been comp
 The above pattern is what you'd use to talk to a backend API over HTTP. You can also do this for MongoDB as long as you use the Mango driver (because sri made it and it's also designed to support non-blocking out of the box); for other things such as ZMQ or RabbitMQ you will have to find a module that implements the appropriate protocol *and* does things in a non-blocking fashion; for example AnyEvent::RabbitMQ can do it for RabbitMQ.
 
 -- Courtesy of [[Ben van Staveren|https://github.com/benvanstaveren]]
+
+It's all about the underlying syscalls, [[here|http://www.sal.ksu.edu/faculty/tim/ossg/Device/blocking.html]] 's a pretty decent explanation i just found.
+
+-- Courtesy of [[Sebastian Riedel|https://github.com/kraih]]
