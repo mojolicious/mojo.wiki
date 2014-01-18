@@ -52,9 +52,12 @@ Mojolicious is database agnostic. You are free to choose the way you want to sto
 * Using [[Redis|Using Redis]] as a key/value store, both blocking and non-blocking.
 
 ### Performance
-Mojolicious has a high performance, built-in non-blocking I/O web server, supporting multiple event loops.  If it appears that your app isn't performing well, it's probably because it's blocking somewhere.
+Mojolicious has a built-in non-blocking I/O web server, supporting multiple event loops.  If it appears that your app isn't performing well, it's probably because it's blocking somewhere, and this doesn't scale well -- or at all.  For example, a single process daemon that blocks doesn't scale past supporting a single connection and a multi-process preforking server that blocks doesn't scale past _n_ connections.  But make your app not block, and a single process daemon will scale to thousands... imagine what a multi-process preforking server will scale to.  [[Are you ready to redesign your app to be scalable|https://github.com/kraih/mojo/wiki#designing-a-scalable-web-app]]?
+
+### Designing a scalable web app
 * [[Why? Why? Why??|http://tempi.re/a-mojolicious-non-blocking-web-service-why-]]
 * Check the [[FAQ|http://mojolicio.us/perldoc/Mojolicious/Guides/FAQ#What_is_the_difference_between_blocking_and_non-blocking_operations]], [[FAQ|http://mojolicio.us/perldoc/Mojolicious/Guides/FAQ#Will_my_code_magically_become_non-blocking_with_Mojolicious]], [[FAQ|http://mojolicio.us/perldoc/Mojolicious/Guides/FAQ#What_is_an_event_loop]]
+* A [[note about performance vs scalability]]
 * Get your non-block-fu with a primer in [[Blocking/Non-blocking 101|Blocking vs non blocking 101]]
 * Consider how to [[make your app not block]]
 * See some real-world evidence by [[benchmarking]]
