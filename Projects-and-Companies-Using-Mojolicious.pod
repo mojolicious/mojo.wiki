@@ -33,6 +33,8 @@
 
 =item * L<KHM.li|http://khm.li/> - German website about fairy tales by the Brothers Grimm, build with Mojolicious and Lucy
 
+=item * L<Konzertgeek|http://konzertgeek.de/> - (German) location search for concerts, with Atom feeds.(L<Repository|https://github.com/moritz/soonish-p5/>)
+
 =item * L<Mojocasts|http://mojocasts.com> - Screencasts about Mojolicious, served with Mojolicious
 
 =item * L<MojoExample|https://github.com/tempire/MojoExample> - Mojolicious example with DBIx::Class schema load, deploy, fixtures and tests
@@ -44,8 +46,6 @@
 =item * L<Perlybook|http://perlybook.org> - CPAN module documentation as ebooks
 
 =item * L<Qiqitori|http://qiqitori.com/> - Crowdsourced transcription for language learners
-
-=item * L<Quelology|http://faui2k3.org:3333/> - book series and translations ("source":https://github.com/moritz/quelology/)
 
 =item * L<remOcular|http://www.remocular.org> - Your Eyes in the cloud ("source":https://github.com/oetiker/remocular)
 
