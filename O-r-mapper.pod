@@ -23,6 +23,6 @@ or through L<Mojolicious::Plugin::DSC>.
 =item *
 
 L<ORLite> - Extremely light weight SQLite-specific ORM.
-L<How to use ORLite with Mojolicious?|https://github.com/kraih/mojo/wiki/Using-orlite>
+L<How to use ORLite with Mojolicious?|https://github.com/kraih/mojo/wiki/Using-ORLite-as-model>
 
 =back
