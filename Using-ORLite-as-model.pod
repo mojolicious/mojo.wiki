@@ -3,7 +3,7 @@
 Working with ORLite as a lightweight object relational mapper is really a joy.
 Basically what ORLite does for you is to map functions to tables. You can access
 the tables later by using the object and the function in old style Perl syntax.
-https://github.com/kraih/mojo/wiki/Using-orlite/_edit#
+
 Let's have a short application.
 
     #!/usr/bin/env perl
