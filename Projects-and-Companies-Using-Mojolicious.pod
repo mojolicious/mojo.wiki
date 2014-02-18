@@ -45,6 +45,8 @@
 
 =item * L<Perlybook|http://perlybook.org> - CPAN module documentation as ebooks
 
+=item * L<Perl Tweet Time Line News(Japanese)|http://perltweetjp.info/> - The web site to see Perl news posted to twitter
+
 =item * L<Qiqitori|http://qiqitori.com/> - Crowdsourced transcription for language learners
 
 =item * L<remOcular|http://www.remocular.org> - Your Eyes in the cloud ("source":https://github.com/oetiker/remocular)
