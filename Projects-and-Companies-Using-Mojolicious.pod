@@ -87,6 +87,8 @@
 
 =item * L<BetterServers|http://www.betterservers.com>
 
+=item * L<Bitk.in|https://bitk.in> - Shop at Amazon with Bitcoin
+
 =item * L<Bokete|http://bokete.jp>
 
 =item * L<Boot52 Poker|https://boot52.nl> - Bitcoin Poker
