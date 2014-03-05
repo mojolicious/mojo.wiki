@@ -125,7 +125,7 @@
 
 =item * L<NTT/Verio|http://verio.com/> - API/Product deployment
 
-=item * L<OETIKER+PARTNER AG|http://it.oetiker.ch> - Custom and Open Source Software
+=item * L<OETIKER+PARTNER AG|http://www.oetiker.ch/home-en> - Custom and Open Source Software
 
 =item * L<Opera|http://opera.com/>
 
