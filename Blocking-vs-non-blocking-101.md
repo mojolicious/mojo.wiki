@@ -53,7 +53,8 @@ Now try this on for size:
       my $self = shift;
 
       $self->render_later;
-          $self->ua->get('http://www.superhugepage.com/blah.html' => sub {
+
+      $self->ua->get('http://www.superhugepage.com/blah.html' => sub {
         my ($ua, $tx) = (@_);
 
         if(my $res = $tx->success) {
