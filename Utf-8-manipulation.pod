@@ -101,10 +101,10 @@ Mojo::ByteStream->new.
     $t->get_ok($url)
       ->status_is(200)
 
-If you want to post form data for test, specify the Character set as the second
-argument.  All parameter names and values are converted from Perl internal
+If you want to post form data for test, form data is encoded as UTF-8 by default.
+All parameter names and values are converted from Perl internal
 string to byte string. 
     
     # Test post request
-    $t->post_form_ok('/foo', 'UTF-8' => {name => 'すずき'})
+    $t->post_ok('/foo', form => {name => 'すずき'})
       ->status_is(200)
