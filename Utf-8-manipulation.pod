@@ -79,7 +79,7 @@ UTF-8 byte strings, so all strings provided to the renderer must be Perl
 internal strings (not preencoded to UTF-8 or another charset).
 
     # JSON rendering
-    $self->render_json($data);
+    $self->render(json => $data);
 
 =head2 Testing
 
