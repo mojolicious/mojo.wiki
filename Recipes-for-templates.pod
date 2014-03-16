@@ -34,7 +34,7 @@ Here is a small code snippet about passing variables to the stash.
         <body><%== content %></body>
     </html>
 
-=head2 Passing an array to the stash
+=head2 Passing an array to the stash (by reference)
 
     #!/usr/bin/env perl
      
@@ -52,7 +52,7 @@ Here is a small code snippet about passing variables to the stash.
      
     @@ index.html.ep
     % layout 'default';
-    <p>Hello <%= @$names[0] %></p>
+    <p>Hello <%= $names->[0] %></p>
      
     <p>List of array members:
     <ul>
