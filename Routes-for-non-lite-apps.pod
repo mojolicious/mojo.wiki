@@ -122,7 +122,7 @@ which should look like this:
     sub me {
         my $self = shift;
 
-        $self->render_text('The me method from controller test is called!');
+        $self->render(text => 'The me method from controller test is called!');
     }
 
     1;
@@ -196,7 +196,7 @@ To make things a bit more clear, we change the Test.pm controller a bit:
     sub me {
         my $self = shift;
     
-        $self->render_text(
+        $self->render(text => 
             'The me method from controller test is called, '.
             'the passed id is:'.$self->stash('id')
         );
@@ -252,7 +252,7 @@ Now add a controller that can handle the route (at /hello/lib/Hello/Cities.pm):
     
         my $city_info = $self->stash('id');
 
-        $self->render_text($city_info);
+        $self->render(text => $city_info);
     }
     
     1;
@@ -287,10 +287,10 @@ used in the "show" method of the "Cities" controller:
 
     my $city_info = $self->stash('id');
 
-    $self->render_text($city_info);
+    $self->render(text => $city_info);
 
 In our example, the value contained in :id is just saved in C<$city_info> and
-than printed via render_text.
+than printed via C<render> with the C<text> stash value.
 
 Enter
 
@@ -316,7 +316,7 @@ For testing purposes, we modify the "show" method in the "Cities" controller
 
         my $city_info = $self->stash('id');
         my $format    = $self->stash('format') || 'no special format';
-        $self->render_text($city_info.' format:'.$format);
+        $self->render(text => $city_info.' format:'.$format);
 
 Now the name of the city and the format should be displayed on your screen: 
 
@@ -354,10 +354,10 @@ controller should look like this now:
         my $city_info = $cities{ $self->stash('id') };
 
         if ( $city_info ){
-            $self->render_text($city_info);
+            $self->render(text => $city_info);
         }
         else {
-            $self->render_text('City not found!');
+            $self->render(text => 'City not found!');
         }
     }
     
@@ -384,7 +384,7 @@ and "New York is famous for its Statue of Liberty." should appear on your
 screen!
 
 
-As the render_text method is really "boring", we will set up templates first,
+Since simply rendering text is really "boring", we will set up templates first,
 before we learn more about routes.
 
 We will modify our "Cities" controller file once again, now it looks like this:
@@ -406,7 +406,7 @@ We will modify our "Cities" controller file once again, now it looks like this:
 
         my $city_info = $cities{ $self->stash('id') };
 
-        $self->render_text('City not found') unless $city_info;
+        $self->render(text => 'City not found') unless $city_info;
 
         $self->stash( our_data => $city_info );
 
@@ -414,7 +414,7 @@ We will modify our "Cities" controller file once again, now it looks like this:
     
     1;
 
-Instead of using the render_text method (in case that city information exists),
+Instead of renderring text (in case that city information exists),
 we now just put our C<$city_info>  as
 a hash into the stash (hash key is "our_data", hash value is
 C<$city_info>). Do not try to load the URL right now! To get the whole thing
@@ -1129,7 +1129,7 @@ our "Cities" controller, so that our app knows what to do!
             $self->redirect_to('cities_show', id => $self->param('name') );
         }
         else {
-            $self->render_text('city not found');
+            $self->render(text => 'city not found');
         }
     }
 

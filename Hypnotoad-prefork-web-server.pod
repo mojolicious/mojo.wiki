@@ -186,7 +186,7 @@ You use C<dbh> from controller.
         
         $sth->execute;
         
-        $self->render_text('Hello');
+        $self->render(text => 'Hello');
     }
 
     1;
@@ -221,7 +221,7 @@ B<Mojolicious::Lite>
         
         $sth->execute;
         
-        $self->render_text('Hello');
+        $self->render(text => 'Hello');
     };
     
     app->start;
