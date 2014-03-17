@@ -95,6 +95,8 @@
 
 =item * L<Check-Host|http://check-host.net> - Website Monitoring and DNS Tools
 
+=item * L<Companies House|http://www.companieshouse.gov.uk/>
+
 =item * L<Craigslist|http://craigslist.com> - Internal tools
 
 =item * L<DJMania.es|http://djmania.es> - Online shop
