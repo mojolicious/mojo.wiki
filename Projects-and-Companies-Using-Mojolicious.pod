@@ -5,6 +5,8 @@
 
 =over 4
 
+=item * L<Ado|https://github.com/kberov/Ado> - a rapid active commotion (framework for web projects on Mojolicious)
+
 =item * L<Bootylite|https://github.com/memowe/bootylite> - A simple file based blog
 
 =item * L<Contenticious|http://memowe.github.com/contenticious> - a very simple but user-friendly file based "CMS"
