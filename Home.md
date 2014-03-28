@@ -13,8 +13,8 @@ You should also take a look at the wonderful [[Mojocasts|http://mojocasts.com/e1
 * the relaxed placeholder `/(.foo)` is now `/#foo`
 * the image `http://mojolicio.us/mojolicious-black.png` has been moved to `http://mojolicio.us/mojo/logo-black.png`
 * Twitter changed their API
-* `$ua->post_form(...)` has been replaced with the form generator `$ua->post(... => form => ...)`.
-* `app->secret(...)` has been replaced with `app->secrets([...])`.
+* `$ua->post_form(...)` has been replaced with the form generator `$ua->post(... => form => ...)`
+* `app->secret(...)` has been replaced with `app->secrets([...])`
 
 ## Development
 ### Installation
