@@ -1,6 +1,6 @@
 Non-blocking Mojolicious applications have the potential to scale to thousands of concurrent connections. 
 
-However, most operating systems are not configured to handle that sort of work out-of-the-box. This page details some of the tweaks your server will likely need before it can successfully handle very high concurrent loads. 
+However, most operating systems are not configured to handle that sort of work out-of-the-box. This page details some of the tweaks your server will likely need before it can successfully handle very high concurrent loads. Note that if any part of your application blocks, much of this advice is premature optimization or even irrelevant.
 
 #### Disclaimer
 These tuning parameters are **not** a substitute for a sane load balancing scheme: they will help get the most out of a single server, but any single machine _can_ and _will_ fall over eventually. One benefit of Mojolicious/hypnotoad is that the multi-process model encourages an application architecture that can be easily scaled across servers (horizontally), and any serious application deployment should be doing exactly that. 
@@ -24,6 +24,15 @@ Known values (from [gevent documentation](http://www.gevent.org/intro.html#event
 ***
 
 ## Recipes
+### hypnotoad/Mojo::IOLoop (system agnostic)
+##### Max clients
+In addition to system limits on open file descriptors, hypnotoad has a `clients` [config setting](http://mojolicio.us/perldoc/Mojo/Server/Hypnotoad#clients), which defaults to 1000 per worker process. Internally, hypnotoad (via `Mojo::Server::Prefork` and `Mojo::Server::Daemon`) uses `Mojo::IOLoop->max_connections` to specify the maximum number of connections a single worker can handle. While the default setting is reasonably generous, if your architecture depends on a small number of powerful servers, this may become an issue.
+
+##### Number of Workers
+Hypnotoad is a preforking server: a supervisor process spawns a set of worker processes, and then delegates work to them as connections arrive. The number of workers that hypnotoad spawns is configurable, and should be [adapted to the number of CPUs on your server](http://mojolicio.us/perldoc/Mojo/Server/Hypnotoad#workers) (hypnotoad docs) for best results. 
+
+These two settings are strongly interconnected: a big change in one value without adjusting the other is likely to lead to surprises sooner or later.
+
 ### Linux
 ##### System-wide file descriptor limits
     $ sudo vi /etc/sysctl.conf
@@ -60,7 +69,7 @@ Here's an example of running a one-off Mojolicious app with appropriate settings
     $ ulimit -n 20480 # tell bash to allow this shell/its children up to 20480 open fds
     $ LIBEV_FLAGS=8 perl c10k.pl # tell libev to use the kqueue backend
 
-Source: sri's [c10k websocket example](https://gist.github.com/kraih/5551292).
+Source: sri's [c10k websocket example](https://gist.github.com/kraih/5551292). This gist also demonstrates raising Mojo::IOLoop's max_connections to accommodate a high benchmarking load.
 
 ### Windows
 ???
