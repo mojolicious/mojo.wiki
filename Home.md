@@ -63,6 +63,7 @@ Mojolicious has a built-in non-blocking I/O web server, supporting multiple even
 * Consider how to [[make your app not block]]
 * See some real-world evidence by [[benchmarking]]
 
+
 ### Miscellaneous
 * How to work with [[UTF-8|UTF-8 Manipulation]]?
 * How to change the [[Character set|Character Set Support]] in Mojolicious?
@@ -80,6 +81,7 @@ And [[here is a tiny project|https://github.com/kberov/ctags]] for extending Exu
 
 ## Deployment
 * Read the official [[Cookbook|http://mojolicio.us/perldoc/Mojolicious/Guides/Cookbook#DEPLOYMENT]] on deployment!
+* [[Tuning servers for high concurrency workloads]]
 
 ### Server environments
 * Deploying on [[Apache|Apache deployment]]
