@@ -173,8 +173,8 @@ required for L<Mojolicious> L<PSGI> detection.
 In shared environments with more than one VirtualHost using C<mod_perl> C<PerlOptions +Parent> is recommended. Otherwise there can be namespace conflicts.
 
   <VirtualHost *:80>
-    ServerName localhost
-    DocumentRoot /home/sri/myapp/public
+    ServerName myapp.local
+    DocumentRoot /home/sri/myapp
 
     PerlOptions +Parent
 
@@ -184,7 +184,7 @@ In shared environments with more than one VirtualHost using C<mod_perl> C<PerlOp
       $ENV{MOJO_MODE} = 'deployment';
     </Perl>
 
-    <Location /myapp>
+    <Location />
       SetHandler perl-script
       PerlResponseHandler Plack::Handler::Apache2
       PerlSetVar psgi_app /home/sri/myapp/script/myapp
