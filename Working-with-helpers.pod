@@ -90,6 +90,4 @@ STEP 4: Modify one of your templates and include the following code.
 Now restart your webserver and load the page.  You should see the message. 'I am
 your helper and I live in a plugin!'.
 
-[ TODO: show use of parameters in helpers. ]
-
 Enjoy your new plugins. 
