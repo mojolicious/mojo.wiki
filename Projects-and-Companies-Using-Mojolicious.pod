@@ -151,6 +151,8 @@
 
 =item * L<Stix Utvikling AS|http://www.stix.no/> - Software developer in Norway
 
+=item * L<SUSE Linux GmbH|https://www.suse.com/> - OpenQA
+
 =item * L<The Tyee|http://thetyee.ca>
 
 =item * L<Thoughtpivot|http://www.thoughtpivot.com> - A software design and services company that uses Mojolicious for many applications.
