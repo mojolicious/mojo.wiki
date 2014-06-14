@@ -63,12 +63,9 @@
 * **HARNESS_IS_VERBOSE** [Test::Mojo] - test
 
 ### TOOL
-`$ for f in $(`
-`find $(`
-`perl -MMojo -e 'print map {$INC{$_} =~ s/Mojo.pm//; $INC{$_};} grep {/Mojo.pm/} keys %INC;'`
-`) -name '*.pm' -path '*ojo*'`
-`); `
-`do `
-`echo $f; `
-`grep -n "MOJO_" $f;`
-`done`
+```bash
+for f in $(find $(perl -MMojo -e 'print map { $INC{$_} =~ s/Mojo.pm//; $INC{$_} } grep /Mojo.pm/, keys %INC') -name '*.pm' -path '*ojo*')
+do 
+  echo $f;
+  grep -n "MOJO_" $f;
+done
