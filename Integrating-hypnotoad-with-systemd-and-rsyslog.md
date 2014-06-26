@@ -25,6 +25,8 @@ Systemd service config sample `/lib/systemd/system/my-app.service`:
     ExecStop=/usr/bin/hypnotoad -s /path/to/app/script/my-app
     ExecReload=/usr/bin/hypnotoad /path/to/app/script/my-app
 
+Don't forget `sudo systemctl --system daemon-reload` after creating new systemd service config.
+
 Rsyslog config sample `/etc/rsyslog.d/my-app.conf`:
 
     if $programname == 'my-app' then /var/log/my-app.log
