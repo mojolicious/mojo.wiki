@@ -21,9 +21,9 @@ Systemd service config sample `/lib/systemd/system/my-app.service`:
     RemainAfterExit=yes
     SyslogIdentifier=my-app
     PIDFile=/path/to/app/pid/file/my-app.pid
-    ExecStart=/usr/bin/hypnotoad /path/to/app/script/mya-app -f
-    ExecStop=/usr/bin/hypnotoad -s /path/to/app/script/mya-app
-    ExecReload=/usr/bin/hypnotoad /path/to/app/script/mya-app
+    ExecStart=/usr/bin/hypnotoad /path/to/app/script/my-app -f
+    ExecStop=/usr/bin/hypnotoad -s /path/to/app/script/my-app
+    ExecReload=/usr/bin/hypnotoad /path/to/app/script/my-app
 
 Rsyslog config sample `/etc/rsyslog.d/my-app.conf`:
 
