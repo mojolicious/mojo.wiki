@@ -45,7 +45,7 @@ Silly example time; imagine you want to write a little proxy that just grabs a s
       }
     }
 
-That will not be non-blocking - mostly because Mojo::UserAgent is built do allow both styles and if you never pass it a callback it will assume you want to block. The above example also is the typical way of doing it with LWP (except you substitute the self->ua->get bit for the appropriate LWP incantations).
+That will _not_ be non-blocking - mostly because Mojo::UserAgent is built to allow both styles and if you never pass it a callback it will assume you want to block. The above example also is the typical way of doing it with LWP (except you substitute the self->ua->get bit for the appropriate LWP incantations).
 
 Now try this on for size:
 
