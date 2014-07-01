@@ -149,6 +149,8 @@
 
 =item * L<Scalable Informatics Inc.|http://scalableinformatics.com/>
 
+=item * L<Shutterstock|http://www.shutterstock.com/>
+
 =item * L<Stix Utvikling AS|http://www.stix.no/> - Software developer in Norway
 
 =item * L<SUSE Linux GmbH|https://www.suse.com/> - OpenQA
