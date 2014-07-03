@@ -111,6 +111,10 @@ MicroCMS: Mojolicious::Lite and Bootstrap based simple cms
 
 PostgreSQL backed RSS news feed aggregator
 
+=item * L<https://github.com/mikeplem/gallery>
+
+A simple single script photo gallery
+
 =back
 
 
