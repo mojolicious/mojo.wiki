@@ -71,6 +71,8 @@
 
 =item * L<WebDBViewer|http://perlcodesample.sakura.ne.jp/webdbviewer-site> - Database viewer to see database information on web browser, MySQL and SQLite(L<Repository|https://github.com/yuki-kimoto/webdbviewer>)
 
+=item * L<mojolicious stream upload|https://github.com/iakuf/mojolicious-stream-upload> - Large files all platforms "breakpoint resume" upload project
+
 =back
 
 =head2 Companies
