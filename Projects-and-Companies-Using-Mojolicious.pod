@@ -117,6 +117,8 @@
 
 =item * L<IBM|http://ibm.com>
 
+=item * L<InfoSiftr|http://infosiftr.com>
+
 =item * L<Keukens.NL|http://www.keukens.nl>
 
 =item * L<KulturIT|http://www.kulturit.no> - uses Mojolicious for several applications including their "Digital Museum":http://www.digitaltmuseum.no/ search engine
