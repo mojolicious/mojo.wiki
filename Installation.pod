@@ -58,6 +58,6 @@ command line. Just run the following command to install Mojolicious.
 
 =head4 Strawberry Perl
 
-If you are using Strawberry Perl you can either use the Perl Pakage Manager from
+If you are using Strawberry Perl you can either use the Perl Package Manager from
 the command line to install Mojolicious or you can use the CPAN method which is
 described earlier.
