@@ -159,6 +159,8 @@
 
 =item * L<SUSE Linux GmbH|https://www.suse.com/> - OpenQA
 
+=item * L<taz.de|https://taz.de/>
+
 =item * L<The Tyee|http://thetyee.ca>
 
 =item * L<Thoughtpivot|http://www.thoughtpivot.com> - A software design and services company that uses Mojolicious for many applications.
