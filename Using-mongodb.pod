@@ -11,7 +11,7 @@ C<$self->db> from your controller
     $self->helper('db' => sub { shift->app->db });
 
 
-The reason for the C<attr> approach is so that each child will init it's own
+The reason for the C<attr> approach is so that each child will init its own
 MongoDB connection which is required by the MongoDB driver
 
 =head1 Mongo alternative for Mojolicious
