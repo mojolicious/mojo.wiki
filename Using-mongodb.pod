@@ -1,7 +1,7 @@
 =head1 Using MongoDB in Mojolicious
 
 Make a helper in startup to access the schema so you can do something like
-C<$self->db> from your controller
+C<$self-E<gt>db> from your controller
 
     $self->attr(db => sub { 
         MongoDB::Connection
