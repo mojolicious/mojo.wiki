@@ -103,6 +103,7 @@ And [[here is a tiny project|https://github.com/kberov/ctags]] for extending Exu
 
 ## Users
 * [[Projects and Companies using Mojolicious]]
+* [[User quotes]]
 
 ## Support and Contribution
 
