@@ -2,7 +2,7 @@ Here we are collecting quotes from our users, which we will soon add to a specia
 
 <table>
   <tr>
-    <th>Company logo</th>
+    <th>Company</th>
     <th>Quotes</th>
   </tr>
   <tr>
