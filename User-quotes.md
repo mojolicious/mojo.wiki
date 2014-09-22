@@ -1,4 +1,4 @@
-Here we are collecting quotes from our users.
+Here we are collecting quotes from our users, which we will soon add to a moderated page on the [official website](http://mojolicious). Please add yours!
 
 <table>
   <tr>
@@ -6,11 +6,11 @@ Here we are collecting quotes from our users.
     <th>Quotes</th>
   </tr>
   <tr>
-    <td><img src="http://mojolicio.us/mojo/logo-black.png"></td>
+    <td><a href="http://mojolicio.us"><img src="http://mojolicio.us/mojo/logo-black.png"></a></td>
     <td>"lalala" --Some Minion</td>
   </tr>
   <tr>
-    <td><img src="http://mojolicio.us/mojo/logo-black.png"></td>
+    <td><a href="http://mojolicio.us"><img src="http://mojolicio.us/mojo/logo-black.png"></a></td>
     <td>"lalala" --Another Minion</td>
   </tr>
 </table>
