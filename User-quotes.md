@@ -3,7 +3,7 @@ Here we are collecting quotes from our users, which we will soon add to a specia
 <table>
   <tr>
     <th>Company</th>
-    <th>Quotes</th>
+    <th>Quote</th>
   </tr>
   <tr>
     <td><a href="http://mojolicio.us"><img src="http://mojolicio.us/mojo/logo-black.png"></a></td>
