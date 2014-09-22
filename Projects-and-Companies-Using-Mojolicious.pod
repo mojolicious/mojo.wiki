@@ -39,6 +39,10 @@
 
 =item * L<Konzertgeek|http://konzertgeek.de/> - (German) location search for concerts, with Atom feeds.(L<Repository|https://github.com/moritz/soonish-p5/>)
 
+=item * L<Lstu|http://lstu.fr> - URL shortener (L<Repository|https://github.com/ldidry/lstu/>)
+
+=item * L<Lutim|https://lut.im/> - Free, fast and simple image service (L<Repository|https://github.com/ldidry/lutim/>)
+
 =item * L<Mojocasts|http://mojocasts.com> - Screencasts about Mojolicious, served with Mojolicious
 
 =item * L<MojoExample|https://github.com/tempire/MojoExample> - Mojolicious example with DBIx::Class schema load, deploy, fixtures and tests
