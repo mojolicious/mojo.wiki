@@ -7,7 +7,7 @@ Here we are collecting quotes from [our users](https://github.com/kraih/mojo/wik
   </tr>
   <tr>
     <td><a href="http://mojolicio.us"><img src="http://mojolicio.us/mojo/logo-black.png"></a></td>
-    <td>"lalala" --Some Minion</td>
+    <td>"lalala" -- Some Minion</td>
   </tr>
   <tr>
     <td><a href="http://stix.no"><img src="http://stix.no/img/title.png"></a></td>
