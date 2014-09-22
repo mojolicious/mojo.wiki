@@ -1,4 +1,4 @@
-Here we are collecting quotes from our users, which we will soon add to a special page on the [official website](http://mojolicious). Please add yours!
+Here we are collecting quotes from our users, which we will soon add to a special page on the [Mojolicious website](http://mojolicious). Please feel free to add yours.
 
 <table>
   <tr>
