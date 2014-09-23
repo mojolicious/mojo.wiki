@@ -1,3 +1,5 @@
+## User quotes
+
 Here we are collecting quotes from [our users](https://github.com/kraih/mojo/wiki/Projects-and-Companies-Using-Mojolicious), which we will soon add to a special page on the [Mojolicious website](http://mojolicio.us). Please feel free to add yours.
 
 <table>
@@ -29,6 +31,13 @@ Here we are collecting quotes from [our users](https://github.com/kraih/mojo/wik
     <td>"Keystone Technologies is a new company with a mission to improve quality of life through technology. Mojolicious is a critical behind-the-scenes tool to enable the executive team to define objectives and set goals by allowing for extremely rapid development of solutions for meeting these objectives and goals.  We have even engineered an entire cloud infrastructure around Mojolicious as the center of our design." -- Stefan Adams, Chief Technology Officer, Keystone Technologies</td>
   </tr>
 
+</table>
+
+## Alternatives
+
+Some alternative quotes from those that have used Mojolicious in multiple roles.
+
+<table>
   <tr>
     <td><a href="http://keystone-it.com"><img src="http://keystone-it.com/sites/default/files/KeystoneLogo.gif"></a></td>
     <td>"Keystone IT is a very fast growing IT consulting firm specializing in healthcare and education.  Mojolicious is used frequently for prototyping ideas discussed in meetings that take our areas of specialty to the next level.  Moreover, we often build internal tools based on Mojolicious for reporting, administration, and data collecting that some or all of the company uses on a regular basis." -- Stefan Adams, Vice President of Research and Development, Keystone IT</td>
@@ -38,5 +47,4 @@ Here we are collecting quotes from [our users](https://github.com/kraih/mojo/wik
     <td><a href="http://borgia.com"><img src="http://www.mshsaa.org/Resources/UploadedFiles/DistrictWinners/TeamPhotos/St__Francis_Borgia_High_SchoolLogo634032169930255499.jpg"></a></td>
     <td>"Beyond just the framework of Mojolicious is the development team, the communication with the user community, the 5-star documentation, the development methods and cycles, etc...  I have never seen a better run open source project and I am proud and ecstatic to be able to take back so many principles and lessons that I learn every day from this project and its community to my students in class and in the related extra-curricular club." -- Stefan Adams, Systems Administrator and Computer Science and Engineering instructor, St. Francis Borgia Regional High School</td>
   </tr>
-
 </table>
