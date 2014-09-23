@@ -1,4 +1,4 @@
-Here we are collecting quotes from [our users](https://github.com/kraih/mojo/wiki/Projects-and-Companies-Using-Mojolicious), which we will soon add to a special page on the [Mojolicious website](http://mojolicio.us). Please feel free to add yours.
+Here we are collecting quotes from [our users](https://github.com/kraih/mojo/wiki/Projects-and-Companies-Using-Mojolicious), which will eventually be added to a special page on the [Mojolicious website](http://mojolicio.us). Please feel free to add yours.
 
 <table>
   <tr>
