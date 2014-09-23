@@ -1,5 +1,3 @@
-## User quotes
-
 Here we are collecting quotes from [our users](https://github.com/kraih/mojo/wiki/Projects-and-Companies-Using-Mojolicious), which we will soon add to a special page on the [Mojolicious website](http://mojolicio.us). Please feel free to add yours.
 
 <table>
@@ -33,7 +31,7 @@ Here we are collecting quotes from [our users](https://github.com/kraih/mojo/wik
 
 </table>
 
-## Alternatives
+### Alternatives
 
 Some alternative quotes from those that have used Mojolicious in multiple roles.
 
