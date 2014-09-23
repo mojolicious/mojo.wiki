@@ -137,6 +137,8 @@
 
 =item * L<MeeTV|http://meetv.no/> - A scandinavian TV Guide
 
+=item * L<Mitel Networks|http://mitel.com/> - Administrative UIs
+
 =item * L<Mobile NTB news|http://m.ntb.no> - Mobile news reader for norwegian journalists.
 
 =item * L<Nordaaker|http://nordaaker.com>
