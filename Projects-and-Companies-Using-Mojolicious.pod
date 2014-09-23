@@ -105,6 +105,8 @@
 
 =item * L<Boot52 Poker|https://boot52.nl> - Bitcoin Poker
 
+=item * L<Brown Bear Software|http://www.brownbearsw.com> - Internal tools
+
 =item * L<Check-Host|http://check-host.net> - Website Monitoring and DNS Tools
 
 =item * L<Companies House|http://www.companieshouse.gov.uk/>
