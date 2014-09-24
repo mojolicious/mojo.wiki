@@ -25,6 +25,11 @@ Here we are collecting quotes from [our users](https://github.com/kraih/mojo/wik
     <td>"Keystone Technologies is a new company with a mission to improve quality of life through technology. Mojolicious is a critical behind-the-scenes tool to enable the executive team to define objectives and set goals by allowing for extremely rapid development of solutions for meeting these objectives and goals.  We have even engineered an entire cloud infrastructure around Mojolicious as the center of our design." -- Stefan Adams, Chief Technology Officer, Keystone Technologies</td>
   </tr>
 
+  <tr>
+     <td><a href="http://evolvethinking.com"><img src="http://evolvethinking.com/wp-content/uploads/2013/04/3d-480-web.png" width="250px"></a></td>
+     <td>"Mojolicious allowed us to bring our <a href="https://github.com/evolvethinking/delta_reporting">Delta Reporting</a> application to market faster than we thought possible. Mojolicious' ready-to-use testing framework allows us to quickly and confidently test, build, and deploy new features. All hail Mojolicious!" -- Neil Watson, Sr. Partner, Evolve Thinking</td>
+  </tr>
+
 </table>
 
 ### Alternatives
