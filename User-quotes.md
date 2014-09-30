@@ -29,7 +29,10 @@ Here we are collecting quotes from [our users](https://github.com/kraih/mojo/wik
      <td><a href="http://evolvethinking.com"><img src="http://evolvethinking.com/wp-content/uploads/2013/04/3d-480-web.png" width="250px"></a></td>
      <td>"Mojolicious allowed us to bring our <a href="https://github.com/evolvethinking/delta_reporting">Delta Reporting</a> application to market faster than we thought possible. Mojolicious' ready-to-use testing framework allows us to quickly and confidently test, build, and deploy new features. All hail Mojolicious!" -- Neil Watson, Sr. Partner, Evolve Thinking</td>
   </tr>
-
+<tr>
+     <td><a href="http://scalableinformatics.com"><img src="" width="250px"></a></td>
+     <td>Scalable Informatics is a leading provider of converged/tightly coupled computing and storage systems, used by the most demanding data and computationally intensive users.  Our Scalable OS technology allows us to easily create <a href="http://scalableinformatics.com/fastpath">software defined appliances</a> for our customers.  Scalable OS rests upon several excellent technologies, including Mojolicious, which enables us to perform boot-time configuration of machines and VMs, on the fly.  The power of Mojolicious allows us to rapidly create internal services and support capabilities that are robust, secure, and fast to deploy.  The Mojolicous environment does not get in your way, it helps you move faster.  This is why we use, and will continue to use it, for our internal projects, our web sites, our monitoring tools ... -- <a href="http://www.linkedin.com/in/joelandman/">Joe Landman</a>, CEO, <a href="https://scalableinformatics.com">Scalable Informatics</a>  </td>
+  </tr>
 </table>
 
 ### Alternatives
@@ -38,7 +41,7 @@ Some alternative quotes from those that have used Mojolicious in multiple roles.
 
 <table>
   <tr>
-    <td><a href="http://keystone-it.com"><img src="http://keystone-it.com/sites/default/files/KeystoneLogo.gif" width="250px"></a></td>
+    <td><a href="http://keystone-it.com"><img src="http://keystone-it.com/sites/default/files/KeystoneLogo.gif"></a></td>
     <td>"Keystone IT is a very fast growing IT consulting firm specializing in healthcare and education.  Mojolicious is used frequently for prototyping ideas discussed in meetings that take our areas of specialty to the next level.  Moreover, we often build internal tools based on Mojolicious for reporting, administration, and data collecting that some or all of the company uses on a regular basis." -- Stefan Adams, Vice President of Research and Development, Keystone IT</td>
   </tr>
 
