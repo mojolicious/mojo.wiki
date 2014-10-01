@@ -37,6 +37,15 @@ Here we are collecting quotes from [our users](https://github.com/kraih/mojo/wik
      <td><a href="http://scalableinformatics.com"><img src="https://scalableinformatics.com/images/logos/si-logo_pd.png"></a></td>
      <td>Scalable Informatics is a leading provider of converged/tightly coupled computing and storage systems, used by the most demanding data and computationally intensive users.  Our Scalable OS technology allows us to easily create <a href="http://scalableinformatics.com/fastpath">software defined appliances</a> for our customers.  Scalable OS rests upon several excellent technologies, including Mojolicious, which enables us to perform boot-time configuration of machines and VMs, on the fly.  The power of Mojolicious allows us to rapidly create internal services and support capabilities that are robust, secure, and fast to deploy.  The Mojolicous environment does not get in your way, it helps you move faster.  This is why we use, and will continue to use it, for our internal projects, our web sites, our monitoring tools ... -- <a href="http://www.linkedin.com/in/joelandman/">Joe Landman</a>, CEO, <a href="https://scalableinformatics.com">Scalable Informatics</a>  </td>
   </tr>
+
+<tr>
+  <td><a href="http://purplewire.com/"><img src="http://purplewire.com/img/logo_216.png"/></a>
+  <td>
+    "Mojolicious has become our "go to" framework for everything from product prototypes to REST apis for legacy applications to custom development jobs for clients. Mojolicious applications are easy to grow, test, scale, and maintain. And the framework's flexibility allows us to easily integrate with our existing systems and tools." -- Jay Mortensen, CTO, Purplewire
+  </td>
+</tr>
+
+
 </table>
 
 ### Alternatives
