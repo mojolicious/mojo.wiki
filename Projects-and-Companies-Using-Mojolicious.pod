@@ -91,6 +91,8 @@
 
 =item * L<app.nho.no|http://app.nho.no/> - Norwegian Employer's association Year conference app
 
+=item * L<Bank of America|https://www.bankofamerica.com/>
+
 =item * L<Bayerischer Rundfunk|http://www.br.de>
 
 =item * L<BetOnMarkets|https://www.betonmarkets.com> - Profit from your Predictions!
