@@ -103,6 +103,8 @@
 
 =item * L<Bitk.in|https://bitk.in> - Shop at Amazon with Bitcoin
 
+=item * L<Bivee|http://bivee.com.br>
+
 =item * L<Bokete|http://bokete.jp>
 
 =item * L<Boot52 Poker|https://boot52.nl> - Bitcoin Poker
