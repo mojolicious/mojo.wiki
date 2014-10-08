@@ -44,7 +44,12 @@ Here we are collecting quotes from [our users](https://github.com/kraih/mojo/wik
     "Mojolicious has become our "go to" framework for everything from product prototypes to REST apis for legacy applications to custom development jobs for clients. Mojolicious applications are easy to grow, test, scale, and maintain. And the framework's flexibility allows us to easily integrate with our existing systems and tools." -- Jay Mortensen, CTO, Purplewire
   </td>
 </tr>
-
+<tr>
+  <td><a href="https://opmantek.com/"><img src="https://opmantek.com/wp-content/themes/opmantek-theme/images/logo.png"/></a></td>
+  <td>
+    "Mojolicious strikes a perfect balance allowing us to easily port our perl CGI code and give it new life in a full featured web framework with great performance and a vibrant community.  Our code is now easier to maintain, features are easier to add, API's are cleaner and all with no dependencies!" -- Keith Sinclair, CTO, Opmantek
+  </td>
+</tr>
 
 </table>
 
