@@ -31,6 +31,8 @@
 
 =item * L<GitPrep|http://perlcodesample.sakura.ne.jp/gitprep-site/> - Github clone. you can install portable github system into unix/linux(L<Repository|https://github.com/yuki-kimoto/gitprep>).
 
+=item * L<Google at Home|http://intellihome.github.io/Google-at-Home> -  a "complete", easy and affordable solution for your home control (L<Repository|https://github.com/IntelliHome/Google-at-Home>).
+
 =item * L<InfoServant|https://github.com/brianmed/InfoServant-Feeds> - RSS/Atom Reader (L<Repository|https://github.com/brianmed/InfoServant-Feeds>)
 
 =item * L<JAGC|http://jagc.org> - Just Another Golf Coding
