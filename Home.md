@@ -57,7 +57,7 @@ Mojolicious has a built-in non-blocking I/O web server, supporting multiple even
 
 ### Designing a scalable web app
 * [[Why? Why? Why??|http://tempi.re/a-mojolicious-non-blocking-web-service-why-]]
-* Check the [[FAQ|http://mojolicio.us/perldoc/Mojolicious/Guides/FAQ#What_is_the_difference_between_blocking_and_non-blocking_operations]], [[FAQ|http://mojolicio.us/perldoc/Mojolicious/Guides/FAQ#Will_my_code_magically_become_non-blocking_with_Mojolicious]], [[FAQ|http://mojolicio.us/perldoc/Mojolicious/Guides/FAQ#What_is_an_event_loop]]
+* Check the [[FAQ|http://mojolicio.us/perldoc/Mojolicious/Guides/FAQ#What-is-the-difference-between-blocking-and-non-blocking-operations]], [[FAQ|http://mojolicio.us/perldoc/Mojolicious/Guides/FAQ#Will-my-code-magically-become-non-blocking-with-Mojolicious]], [[FAQ|http://mojolicio.us/perldoc/Mojolicious/Guides/FAQ#What-is-an-event-loop]]
 * A [[note about performance vs scalability]]
 * Get your non-block-fu with a primer in [[Blocking/Non-blocking 101|Blocking vs non blocking 101]]
 * Consider how to [[make your app not block]]
