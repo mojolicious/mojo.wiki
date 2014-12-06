@@ -42,6 +42,58 @@ And you add this into OS startup config file such as rc.local
 
     /etc/rc.d/rc.local
 
+=head2 How to start server automatically after OS start on Mac OS X
+
+If you are working under Mac OS X, you can use the command C<launchctl> and
+create a corresponding .plist file to run hypnotoad on startup. The following is
+a working example that you can save as
+
+    ~/Library/LaunchAgents/us.mojolicio.hypnotoad.plist
+
+Here is the script:
+
+ <?xml version="1.0" encoding="UTF-8"?>
+ <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://
+ www.apple.com/DTDs/PropertyList-1.0.dtd">
+ <plist version="1.0">
+  <dict>
+
+    <key>Label</key>
+    <string>us.mojolicio.hypnotoad.plist</string>
+
+    <key>RunAtLoad</key>
+    <true/>
+    <key>ProgramArguments</key>
+    <array>
+        <string>hypnotoad</string>
+        <string>myapp.pl</string>
+    </array>
+
+    <key>WorkingDirectory</key>
+    <string>/Path/to/app/rootfolder</string>
+
+    <key>EnvironmentVariables</key>
+    <dict>
+           <key>PATH</key>
+           <string>.:/opt/local/bin:$PATH</string>
+    </dict>
+
+    <key>StandardErrorPath</key>
+    <string>/Path/to/app/rootfolder/log/output.log</string>
+
+    <key>StandardOutPath</key>
+    <string>/Path/to/app/rootfolder/log/output.log</string>
+
+  </dict>
+ </plist>
+
+Use the following command to install as autostart item, "unload" to remove.
+
+    launchctl load -w ~/Library/LaunchAgents/us.mojolicio.hypnotoad.plist
+
+The format of these files and C<launchctl> is well documented - just google for
+launchctl plist and pick the Apple developer links.
+
 =head2 Access through proxy server
 
 In production deployment, generally proxy server is used to access hypnotoad
