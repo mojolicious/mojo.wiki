@@ -68,11 +68,6 @@ Helpers.pm would look something like this...
 
   1;
 
-STEP 2: Now, in your Myapp.pl  (or just Myapp) file you will need to call that
-package, like this...
-
-  use Myapp::Helpers;
-
 STEP 3: Then, somewhere in your Myapp.pl (or Myapp) file you need to register
 that plugin.  Like this...
 
