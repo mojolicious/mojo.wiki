@@ -41,11 +41,9 @@ registered before use  Registering and using plugins requires 4 steps.
 
 1) Create the package file that will hold the plugin(s)  
 
-2) Call (use) that package in your application  
+2) Register the plugin with Mojolicious  
 
-3) Register the plugin with Mojolicious  
-
-4) Add some markup to your template to call that helper  
+3) Add some markup to your template to call that helper  
 
  
 STEP 1: Create a new file to hold your helpers.  Let's assume our application is
@@ -68,12 +66,12 @@ Helpers.pm would look something like this...
 
   1;
 
-STEP 3: Then, somewhere in your Myapp.pl (or Myapp) file you need to register
-that plugin.  Like this...
+STEP 2: Then, somewhere in your Myapp.pl (or Myapp) file you need to register
+that plugin. Mojolicious will load it automatically.
 
   $self->plugin('MyApp::Helpers');
 
-STEP 4: Modify one of your templates and include the following code.
+STEP 3: Modify one of your templates and include the following code.
 
   <%= mypluginhelper  %>
 
