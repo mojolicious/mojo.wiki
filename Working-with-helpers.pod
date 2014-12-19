@@ -55,10 +55,6 @@ Helpers.pm would look something like this...
 
 
   package Myapp::Helpers;
-
-  use strict;
-  use warnings;
-
   use base 'Mojolicious::Plugin';
 
   sub register {
