@@ -13,7 +13,7 @@ Actually it's just Perl syntax with some special markup. If Perl code is being
 used inside the template it has to be prefixed with a '%' symbol.  If you want 
 to print the value of a variable the tags <%= $variable %> are used. 
 
-There is a difference between <%== $variable %> and <% $variable %> so make sure 
+There is a difference between <%== $variable %> and <%= $variable %> so make sure 
 to read [[the fine documentation|http://mojolicio.us/perldoc/Mojolicious/Guides/Rendering#Embedded_Perl]]
 about different templating tags.  This will save you plenty of debugging effort and improve your "mojo" using Mojolicious.
 
