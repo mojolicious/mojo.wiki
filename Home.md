@@ -91,10 +91,11 @@ And [[here is a tiny project|https://github.com/kberov/ctags]] for extending Exu
 ### Auto-start at system boot up
 * Using [[upstart|Upstart]] (standard on Ubuntu)
 
-### Services
+### Cloud-based Services
 * Mojolicious on [[Heroku|http://heroku.com]] (free service) in one easy step - [[mojo deploy heroku|http://tempire.github.com/mojolicious-command-deploy-heroku/]]
 * Mojolicious on [[Dreamhost|Dreamhost]] using FastCGI
 * Mojolicious on [[Uberspace|Uberspace]] using Hypnotoad
+* Mojolicious on [[DigitalOcean|DigitalOcean]]
 * Mojolicious on [[dotCloud (404 atm)|http://thorsen.pm/perl/2012/09/15/mojo-dotcloud-deploy.html]]
 
 ### Distribution
