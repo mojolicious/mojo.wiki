@@ -1,7 +1,11 @@
 =head1 Mojolicious Quick Starter
 
 This is what helped me to get started with mojo, perhaps it helps you, too. ;-)
-First of all, you need to install Mojolicious (which also installs Mojo)
+First of all, you need to L<install Mojolicious|https://github.com/kraih/mojo/wiki/Installation> (which also installs Mojo)
+
+Test that you can run and access a Mojolicious app (runs the default HelloWorld app on port 3000):
+
+  $ mojo daemon
 
 Easily start your new Mojolicious project:
 
@@ -11,11 +15,11 @@ gives you a list of options.
 
   $ mojo generate app
 
-generates "my_mojolicious_app"
+generates "my_app"
 
   $ mojo generate app hello_world
 
-generates "hello world"
+generates "hello_world"
 
 
 You then find a directory structure with a preconfigured application.
