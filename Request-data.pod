@@ -61,6 +61,10 @@ previous example. Just use the array context:
 Calling C<$self-E<gt>req-E<gt>body_params> provides an instance of
 L<Mojo::Parameters>. You might look there for more in depth documentation.
 
+It's also worth pointing out that you can get a hashref of POSTed JSON data with:
+
+    my $json = $self->req->json;
+
 =head2 GET Data
 
 For GET data, use the query_params method of the request:
