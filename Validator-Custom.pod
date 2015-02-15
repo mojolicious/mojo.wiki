@@ -1,3 +1,7 @@
+=head1 Built-in Mojolicious::Validator
+
+L<See the official Rendering Guide|http://mojolicio.us/perldoc/Mojolicious/Guides/Rendering#Form-validation>
+
 =head1 Validator::Custom
 
 Validator::Custom is validation tool. You can validate form data easily.
