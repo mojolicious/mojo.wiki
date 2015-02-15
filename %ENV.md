@@ -3,6 +3,8 @@
 ## List of the environment
 ! ! ! **Warn** ! ! ! There is no guarantee on the list is always complete ! ! ! Dont worry ! ! ! Happy new 2014 year ! ! !
 
+[[Full, unsorted, unexplained list as of 5.79|%ENV_list]]
+
 * [**MOJO_HOME**](http://mojolicio.us/perldoc/Mojo/Home#detect) [Mojo::Home, Mojolicious::Commands (command line opt), Mojolicious::Lite] - Home dir for your work.
 * [**MOJO_LOG_LEVEL**](http://mojolicio.us/perldoc/Mojo/Log#level) _/debug|info|warn|error|fatal/_ [Mojo::Log, Test::Mojo] - Active log level.
 * [**MOJO_MODE**](http://mojolicio.us/perldoc/Mojolicious#mode) _/'development'|'production'/_ [Mojolicious, Mojolicious::Commands (command line opt), Mojolicious::Lite, Mojo::Server::Hypnotoad] - The operating mode for your application.
