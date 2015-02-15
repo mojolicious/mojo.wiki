@@ -88,6 +88,9 @@ And [[here is a tiny project|https://github.com/kberov/ctags]] for extending Exu
 * Deploying on [[Lighttpd|Deploying-on-Lighttpd-with-FastCGI]] with FastCGI
 * Using the [[Hypnotoad Prefork Web Server]]
 
+### Auto-start at system boot up
+* Using [[upstart|Upstart]] (standard on Ubuntu)
+
 ### Services
 * Mojolicious on [[Heroku|http://heroku.com]] (free service) in one easy step - [[mojo deploy heroku|http://tempire.github.com/mojolicious-command-deploy-heroku/]]
 * Mojolicious on [[Dreamhost|Dreamhost]] using FastCGI
