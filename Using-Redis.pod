@@ -1,5 +1,9 @@
 =head1 Using Redis in Mojolicious 
 
+=head2 Asynchronous using Mojo::Redi2
+
+L<See also Mojo::Redis2|mojolicio.us/perldoc/Mojo/Redis2>
+
 =head2 Asynchronous using MojoX::Redis
 
 MojoX::Redis can be used for asynchronous communication with Redis.
