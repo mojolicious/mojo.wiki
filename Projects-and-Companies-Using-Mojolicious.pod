@@ -89,7 +89,7 @@
 
 =item * L<ABBYY Language Services|http://abbyy-ls.com/>
 
-=item * L<ABC Nyheter|http://abcnyheter.no> - top 10 nes site in Norway
+=item * L<ABC Nyheter|http://abcnyheter.no> - top 10 news site in Norway
  
 =item * L<ActiveState|http://www.activestate.com>
 
