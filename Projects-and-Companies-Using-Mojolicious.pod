@@ -89,6 +89,8 @@
 
 =item * L<ABBYY Language Services|http://abbyy-ls.com/>
 
+=item * L<ABC Nyheter|http://abcnyheter.no> - top 10 nes site in Norway
+ 
 =item * L<ActiveState|http://www.activestate.com>
 
 =item * L<After 5|http://www.after5detroit.com> - The After 5 company hired Thoughtpivot to create after5detroit.com, which was written exclusively using Mojolicious::Lite.
