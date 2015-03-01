@@ -26,7 +26,8 @@ A working protopype of a RESTful service for notes management
 
 =item * L<http://github.com/kberov/MYDLjE>
 
-Example monolithic still extensible Content Management System
+Example monolithic still extensible Content Management System - abandonned, 
+see L<Ado|https://github.com/kberov/Ado>
 
 
 =item * L<https://github.com/plu/github-meets-cpan>
