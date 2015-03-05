@@ -1,5 +1,5 @@
 ## Upstart 
-I encouncted some issues with running hypnotoad as per below - Upstart would constantly be re-calling the start command due to the Fork shifting process ID's, and upstart losing track of the running process.
+I encouncted some issues with running hypnotoad via upstart - Upstart would constantly be re-calling the start command due to the Fork shifting process ID's, and upstart losing track of the running process.
 
 To avoid this, the following can be used - executing hypnotoad with -f will keep the manager running in the foreground for upstart to monitor correctly.  Setuid should also be used to switch to an unprivileged user first.
 
