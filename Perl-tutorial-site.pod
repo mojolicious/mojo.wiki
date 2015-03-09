@@ -1,7 +1,0 @@
-Mojolicious is Perl framework. If you are newbie to Perl, see tutorial site.
-
-=over 4
-
-=item * L<Master Perl Basic Syntax Fastest|http://d.hatena.ne.jp/perlcodesampleen/20091226/1264257759> - Learn Perl quickly
-
-=back
