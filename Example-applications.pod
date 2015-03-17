@@ -11,7 +11,7 @@ free to add them.
 
 =item * L<https://github.com/kraih/mojo-pg/tree/master/examples>
 
-The Mojo::Pg distribution contains a few very clean example applications.
+The Mojo::Pg distribution contains a few very clean and minimalistic example applications.
 
 =item * L<http://github.com/jberger/Galileo>
 
@@ -65,7 +65,7 @@ Digest Login Form, SQLite database, MarkdownRenderer, Routes plugin, Semantic UI
 
 =item * L<https://github.com/kraih/mojo-pg/tree/master/examples>
 
-The Mojo::Pg distribution contains a few very clean example applications.
+The Mojo::Pg distribution contains a few very clean and minimalistic example applications.
 
 =item * L<https://github.com/tempire/app-dirserve/blob/master/dirserve>
 
@@ -135,7 +135,7 @@ The following examples don't work out of the box or are related to older version
 
 =item * L<https://github.com/kraih/mojo-pg/tree/master/examples>
 
-The Mojo::Pg distribution contains a few very clean example applications.
+The Mojo::Pg distribution contains a few very clean and minimalistic example applications.
 
 =item * L<http://github.com/vti/mojomber>
 
