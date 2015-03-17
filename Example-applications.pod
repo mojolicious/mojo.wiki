@@ -9,6 +9,10 @@ free to add them.
 
 =over 4
 
+=item * L<https://github.com/kraih/mojo-pg/tree/master/examples>
+
+The Mojo::Pg distribution contains a few very clean example applications.
+
 =item * L<http://github.com/jberger/Galileo>
 
 Galileo: A simple CMS, designed for ease of deployment.
@@ -58,6 +62,10 @@ Digest Login Form, SQLite database, MarkdownRenderer, Routes plugin, Semantic UI
 
 
 =over 4
+
+=item * L<https://github.com/kraih/mojo-pg/tree/master/examples>
+
+The Mojo::Pg distribution contains a few very clean example applications.
 
 =item * L<https://github.com/tempire/app-dirserve/blob/master/dirserve>
 
@@ -124,6 +132,10 @@ A simple single script photo gallery
 The following examples don't work out of the box or are related to older version of Mojolicious. Use this code as references but read the current documentation!
 
 =over 4
+
+=item * L<https://github.com/kraih/mojo-pg/tree/master/examples>
+
+The Mojo::Pg distribution contains a few very clean example applications.
 
 =item * L<http://github.com/vti/mojomber>
 
