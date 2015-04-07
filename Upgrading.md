@@ -25,7 +25,7 @@ The deprecated Mojolicious::Controller methods `render_exception` and `render_no
 The accept mutex behavior was removed from Mojo::IOLoop and Mojo::Server::Prefork for better performance, along with the related attributes and options:
 * Mojo::IOLoop: `accept_interval`, `lock`, and `unlock`
 * Mojo::Server::Prefork: `accept_interval`, `lock_file`, and `lock_timeout`
-* prefork command -a/--accept-interval, --lock-file and -L/--lock-timeout options
+* prefork command `-a/--accept-interval`, `--lock-file` and `-L/--lock-timeout` options
 * Hypnotoad settings `accept_interval`, `lock_file`, and `lock_timeout`
 
 ## Other removals
