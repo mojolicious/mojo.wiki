@@ -61,3 +61,26 @@ Mojo::DOM methods have been reorganized to better match the DOM spec.
 * Mojo::Parameters: `params` => `pairs`
 * prefork command switch: `-A` => `-a`
 * Hypnotoad option: `keep_alive_requests` => `requests`
+
+# Upgrading to Mojolicious 5.73
+
+## Removed Mojo::JSON object-oriented API
+The Mojo::JSON object-oriented API has been removed, `encode_json` and `decode_json` functions should be used instead.
+
+## Mojo::Collection changes
+Mojo::Collection stringification support has been removed, use the `join` method instead. Mojo::Collection also no longer uses AUTOLOAD; the `map` method should be used for this functionality (as well as to replace the removed `pluck` method).
+
+## Mojo::DOM changes
+Mojo::DOM no longer uses AUTOLOAD, the `children` method should be used instead. The `val` method has also been removed.
+
+## Mojo::JSON::Pointer data arguments
+Mojo::JSON::Pointer methods no longer take a `$data` argument to specify the data structure to traverse, and only uses its `data` attribute.
+
+# Upgrading to Mojolicious 5.69
+
+## Static rendering
+The `render_static` method of Mojolicious::Controller has been removed, use the `$c->reply->static` helper instead.
+
+## Removed methods
+* Mojo::EventEmitter: `emit_safe`
+* Mojolicious::Routes::Route: `has_conditions`
