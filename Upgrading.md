@@ -99,3 +99,4 @@ Methods that previously worked differently in scalar than in list context now al
  * `param` / `every_param`
  * `signed_cookie` / `every_signed_cookie`
 * Mojolicious::Validator::Validation: `param` / `every_param`
+This change addresses a security vulnerability when working with context-sensitive functions in perl; see [here](https://groups.google.com/forum/#!msg/mojolicious/aJTYjRCPjOE/QJZB6ORfYJAJ) for more information.
