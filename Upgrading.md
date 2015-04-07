@@ -9,6 +9,9 @@ Multi-name support was removed from various methods that retrieved parameters by
 ## Removed Mojo::Log methods
 The `log` method was removed from Mojo::Log; use the individual logging methods instead (e.g. `debug`, `info`). The `is_level` method was also removed, use `is_debug` and similar methods to test the log level. The `is_fatal` method was removed because fatal logging is always enabled.
 
+## Mojo::UserAgent::CookieJar return values
+The `all` and `find` methods now return arrayrefs instead of lists.
+
 ## Removed Mojo::UserAgent custom socket support
 Don't know what this was? Neither do we!
 
@@ -23,14 +26,9 @@ The accept mutex behavior was removed from Mojo::IOLoop and Mojo::Server::Prefor
 * Mojo::IOLoop `accept_interval`, `lock`, and `unlock`
 * Mojo::Server::Prefork `accept_interval`, `lock_file`, and `lock_timeout`.
 
-## Route bridge
-The deprecated Mojolicious::Routes::Route `bridge` method has been removed, use `under` instead.
-
-## Mojo::UserAgent::CookieJar return values
-The `all` and `find` methods now return arrayrefs instead of lists.
-
 ## Other removed deprecations
-Mojo::Reactor `is_readable` method has been removed.
+* Mojo::Reactor `is_readable` method
+* Mojolicious::Routes::Route `bridge` method - use `under` instead
 
 ## Mojo::DOM renaming
 Mojo::DOM methods have been reorganized to better match the DOM spec.
@@ -58,5 +56,5 @@ Mojo::DOM methods have been reorganized to better match the DOM spec.
 * Mojolicious::Routes::Pattern: `pattern` => `unparsed`
 * Mojo::UserAgent::Proxy: `inject` => `prepare`
 * Mojo::Parameters: `params` => `pairs`
-* prefork command: `-A` => `-a`
+* prefork command switch: `-A` => `-a`
 * Hypnotoad option: `keep_alive_requests` => `requests`
