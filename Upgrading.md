@@ -84,3 +84,18 @@ The `render_static` method of Mojolicious::Controller has been removed, use the 
 ## Removed methods
 * Mojo::EventEmitter: `emit_safe`
 * Mojolicious::Routes::Route: `has_conditions`
+
+# Upgrading to Mojolicious 5.48
+
+## Context sensitivity
+Methods that previously worked differently in scalar than in list context now always assume scalar context, and new methods (`every_*`) have been added to cover the list context functionality, returning an arrayref.
+* Mojo::Message:
+ * `cookie` / `every_cookie`
+ * `upload` / `every_upload`
+* Mojo::Message::Request: `param` / `every_param`
+* Mojo::Parameters: `param` / `every_param`
+* Mojolicious::Controller:
+ * `cookie` / `every_cookie`
+ * `param` / `every_param`
+ * `signed_cookie` / `every_signed_cookie`
+* Mojolicious::Validator::Validation: `param` / `every_param`
