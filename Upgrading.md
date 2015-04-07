@@ -34,15 +34,15 @@ Mojo::Reactor `is_readable` method has been removed.
 
 ## Mojo::DOM renaming
 Mojo::DOM methods have been reorganized to better match the DOM spec.
-* `all_contents` -> `descendant_nodes`
-* `contents` -> `child_nodes`
-* `match` -> `matches` (also renamed in Mojo::DOM::CSS)
-* `following_siblings` -> `following_nodes`
-* `preceding_siblings` -> `preceding_nodes`
-* `next_sibling` -> `next_node`
-* `previous_sibling` -> `previous_node`
-* `siblings` -> Replaced by `following` and `preceding` methods
-* `node` -> `type`
-* `type` -> `tag`
+* `all_contents` => `descendant_nodes`
+* `contents` => `child_nodes`
+* `match` => `matches` (also renamed in Mojo::DOM::CSS)
+* `following_siblings` => `following_nodes`
+* `preceding_siblings` => `preceding_nodes`
+* `next_sibling` => `next_node`
+* `previous_sibling` => `previous_node`
+* `siblings` => Replaced by `following` and `preceding` methods
+* `node` => `type`
+* `type` => `tag`
 
 ## Other renaming
