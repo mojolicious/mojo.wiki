@@ -29,6 +29,9 @@ The deprecated Mojolicious::Routes::Route `bridge` method has been removed, use 
 ## Hypnotoad keep_alive_requests setting
 This setting was removed, use `requests` instead.
 
+## Mojo::UserAgent::CookieJar return values
+The `all` and `find` methods now return arrayrefs instead of lists.
+
 ## Other removed deprecations
 Mojo::Reactor `is_readable` method has been removed.
 
@@ -46,3 +49,16 @@ Mojo::DOM methods have been reorganized to better match the DOM spec.
 * `type` => `tag`
 
 ## Other renaming
+* Mojo::UserAgent::CookieJar
+** `extracting` => `collecting`
+** `extract` => `collect`
+** `inject` => `prepare`
+* Mojo::Template - `template` => `unparsed`
+* Mojolicious::Types - `types` => `mapping`
+* Mojolicious::Routes::Match
+** `current` => `position`
+** `match` => `find`
+* Mojolicious::Routes::Pattern - `pattern` => `unparsed`
+* Mojo::UserAgent::Proxy - `inject` => `prepare`
+* Mojo::Parameters - `params` => `pairs`
+* prefork command: `-A` => `-a`
