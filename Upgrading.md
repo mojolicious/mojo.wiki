@@ -10,6 +10,7 @@ Multi-name support was removed from various methods that retrieved parameters by
 The `log` method was removed from Mojo::Log; use the individual logging methods instead (e.g. `debug`, `info`). The `is_level` method was also removed, use `is_debug` and similar methods to test the log level. The `is_fatal` method was removed because fatal logging is always enabled.
 
 ## Removed Mojo::UserAgent custom socket support
+Don't know what this was? Neither do we!
 
 ## Removed Mojo::Loader object-oriented API
 The Mojo::Loader OO API has been removed, use the exported-on-demand functions `data_section`, `find_modules`, and `load_class` directly instead.
@@ -18,6 +19,7 @@ The Mojo::Loader OO API has been removed, use the exported-on-demand functions `
 The deprecated Mojolicious::Controller methods `render_exception` and `render_not_found` have been removed, use the helpers `$c->reply->exception` and `$c->reply->not_found` instead.
 
 ## Removed accept mutex
+The accept mutex behavior was removed from Mojo::IOLoop and Mojo::Server::Prefork for better performance, along with the related attributes: Mojo::IOLoop `accept_interval`, `lock`, and `unlock`; Mojo::Server::Prefork `accept_interval`, `lock_file`, and `lock_timeout`.
 
 ## Route bridge
 The deprecated Mojolicious::Routes::Route `bridge` method has been removed, use `under` instead.
