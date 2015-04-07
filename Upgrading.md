@@ -46,17 +46,17 @@ Mojo::DOM methods have been reorganized to better match the DOM spec.
 * `type` => `tag`
 
 ## Other renaming
-* Mojo::UserAgent::CookieJar
+* Mojo::UserAgent::CookieJar:
  * `extracting` => `collecting`
  * `extract` => `collect`
  * `inject` => `prepare`
-* Mojo::Template - `template` => `unparsed`
-* Mojolicious::Types - `types` => `mapping`
-* Mojolicious::Routes::Match
+* Mojo::Template: `template` => `unparsed`
+* Mojolicious::Types: `types` => `mapping`
+* Mojolicious::Routes::Match:
  * `current` => `position`
  * `match` => `find`
-* Mojolicious::Routes::Pattern - `pattern` => `unparsed`
-* Mojo::UserAgent::Proxy - `inject` => `prepare`
-* Mojo::Parameters - `params` => `pairs`
+* Mojolicious::Routes::Pattern: `pattern` => `unparsed`
+* Mojo::UserAgent::Proxy: `inject` => `prepare`
+* Mojo::Parameters: `params` => `pairs`
 * prefork command: `-A` => `-a`
 * Hypnotoad option: `keep_alive_requests` => `requests`
