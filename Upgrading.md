@@ -47,14 +47,14 @@ Mojo::DOM methods have been reorganized to better match the DOM spec.
 
 ## Other renaming
 * Mojo::UserAgent::CookieJar
-** `extracting` => `collecting`
-** `extract` => `collect`
-** `inject` => `prepare`
+ * `extracting` => `collecting`
+ * `extract` => `collect`
+ * `inject` => `prepare`
 * Mojo::Template - `template` => `unparsed`
 * Mojolicious::Types - `types` => `mapping`
 * Mojolicious::Routes::Match
-** `current` => `position`
-** `match` => `find`
+ * `current` => `position`
+ * `match` => `find`
 * Mojolicious::Routes::Pattern - `pattern` => `unparsed`
 * Mojo::UserAgent::Proxy - `inject` => `prepare`
 * Mojo::Parameters - `params` => `pairs`
