@@ -26,9 +26,10 @@ The accept mutex behavior was removed from Mojo::IOLoop and Mojo::Server::Prefor
 * Mojo::IOLoop `accept_interval`, `lock`, and `unlock`
 * Mojo::Server::Prefork `accept_interval`, `lock_file`, and `lock_timeout`.
 
-## Other removed deprecations
+## Other removals
 * Mojo::Reactor `is_readable` method
 * Mojolicious::Routes::Route `bridge` method - use `under` instead
+* Mojolicious::Routes `auto_render` method
 
 ## Mojo::DOM renaming
 Mojo::DOM methods have been reorganized to better match the DOM spec.
@@ -43,7 +44,7 @@ Mojo::DOM methods have been reorganized to better match the DOM spec.
 * `node` => `type`
 * `type` => `tag`
 
-## Other renaming
+## Other renames
 * Mojo::UserAgent::CookieJar:
  * `extracting` => `collecting`
  * `extract` => `collect`
