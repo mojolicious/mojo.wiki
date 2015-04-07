@@ -88,7 +88,7 @@ The `render_static` method of Mojolicious::Controller has been removed, use the 
 # Upgrading to Mojolicious 5.48
 
 ## Context sensitivity
-Methods that previously worked differently in scalar than in list context now always assume scalar context, and new methods (`every_*`) have been added to cover the list context functionality, returning an arrayref.
+Methods that previously worked differently in scalar than in list context now always assume scalar context, and new methods (`every_*`) have been added to cover the list context functionality, returning an arrayref. For example, `my @things = $c->param('thing')` should now be written `my @things = @{$c->every_param('thing')}`.
 * Mojo::Message:
  * `cookie` / `every_cookie`
  * `upload` / `every_upload`
