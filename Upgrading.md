@@ -19,11 +19,30 @@ The Mojo::Loader OO API has been removed, use the exported-on-demand functions `
 The deprecated Mojolicious::Controller methods `render_exception` and `render_not_found` have been removed, use the helpers `$c->reply->exception` and `$c->reply->not_found` instead.
 
 ## Removed accept mutex
-The accept mutex behavior was removed from Mojo::IOLoop and Mojo::Server::Prefork for better performance, along with the related attributes: Mojo::IOLoop `accept_interval`, `lock`, and `unlock`; Mojo::Server::Prefork `accept_interval`, `lock_file`, and `lock_timeout`.
+The accept mutex behavior was removed from Mojo::IOLoop and Mojo::Server::Prefork for better performance, along with the related attributes:
+* Mojo::IOLoop `accept_interval`, `lock`, and `unlock`
+* Mojo::Server::Prefork `accept_interval`, `lock_file`, and `lock_timeout`.
 
 ## Route bridge
 The deprecated Mojolicious::Routes::Route `bridge` method has been removed, use `under` instead.
 
-## Other removed deprecations
+## Hypnotoad keep_alive_requests setting
+This setting was removed, use `requests` instead.
 
-## Method renaming
+## Other removed deprecations
+Mojo::Reactor `is_readable` method has been removed.
+
+## Mojo::DOM renaming
+Mojo::DOM methods have been reorganized to better match the DOM spec.
+* `all_contents` -> `descendant_nodes`
+* `contents` -> `child_nodes`
+* `match` -> `matches` (also renamed in Mojo::DOM::CSS)
+* `following_siblings` -> `following_nodes`
+* `preceding_siblings` -> `preceding_nodes`
+* `next_sibling` -> `next_node`
+* `previous_sibling` -> `previous_node`
+* `siblings` -> Replaced by `following` and `preceding` methods
+* `node` -> `type`
+* `type` -> `tag`
+
+## Other renaming
