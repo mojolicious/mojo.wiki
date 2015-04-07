@@ -26,9 +26,6 @@ The accept mutex behavior was removed from Mojo::IOLoop and Mojo::Server::Prefor
 ## Route bridge
 The deprecated Mojolicious::Routes::Route `bridge` method has been removed, use `under` instead.
 
-## Hypnotoad keep_alive_requests setting
-This setting was removed, use `requests` instead.
-
 ## Mojo::UserAgent::CookieJar return values
 The `all` and `find` methods now return arrayrefs instead of lists.
 
@@ -62,3 +59,4 @@ Mojo::DOM methods have been reorganized to better match the DOM spec.
 * Mojo::UserAgent::Proxy - `inject` => `prepare`
 * Mojo::Parameters - `params` => `pairs`
 * prefork command: `-A` => `-a`
+* Hypnotoad option: `keep_alive_requests` => `requests`
