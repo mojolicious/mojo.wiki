@@ -13,7 +13,7 @@ The `log` method was removed from Mojo::Log; use the individual logging methods 
 The `all` and `find` methods now return arrayrefs instead of lists.
 
 ## Removed Mojo::UserAgent custom socket support
-Don't know what this was? Neither do we!
+Mojo::Transaction no longer supports receiving a prepared socket in `$tx->connection`, which means the UserAgent cannot be coerced into using a special socket. This is only relevant to you if you rely on [UA over Unix domain sockets](https://github.com/kanatohodets/mojo-useragent-unixsocket) or similar. Sri has indicated that a patch to factor out some UA internals into Mojo::UserAgent::ConnectionPool might be a reasonable way to restore this, if you're interested.
 
 ## Removed Mojo::Loader object-oriented API
 The Mojo::Loader OO API has been removed, use the exported-on-demand functions `data_section`, `find_modules`, and `load_class` directly instead.
