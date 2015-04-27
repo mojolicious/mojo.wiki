@@ -6,7 +6,7 @@ Support for switching user and group in Mojo::Server has been removed as it was 
 * Mojo::Server::Hypnotoad: `user` and `group` configuration settings
 * daemon and prefork commands: `user` and `group` switches
 
-There are several possible alternatives to this functionality such as the [SetUserGroup](https://metacpan.org/pod/Mojolicious::Plugin::SetUserGroup) plugin, see https://groups.google.com/forum/#!topic/mojolicious/M_xB_Vy7e8g for more information.
+There are several possible alternatives to this functionality such as the [SetUserGroup](https://metacpan.org/pod/Mojolicious::Plugin::SetUserGroup) plugin, see [here](https://groups.google.com/forum/#!topic/mojolicious/M_xB_Vy7e8g) for more information.
 
 # Upgrading to Mojolicious 6.0
 
