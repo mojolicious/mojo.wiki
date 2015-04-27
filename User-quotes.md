@@ -6,6 +6,12 @@ Here we are collecting quotes from [our users](https://github.com/kraih/mojo/wik
     <th>Quote</th>
   </tr>
   <tr>
+    <td><a href="http://telenor.no"><img src="https://veiviser.telenor.no/image/walled-garden/telenor-logo-mojo-user-quotes.jpg" width="250px"></a></td>
+    <td>"At Telenor we use many components from the Mojolicious ecosystem to create REST and SOAP APIs, query web services, get SNMP data, run CLI commands on routers, and communicate with our databases. Mojolicious allow us to focus on the business logic, while the ecosystem makes the rest plug and play."
+-- Jan Henning Thorsen, System developer, Telenor Norge ASA.
+    </td>
+  </tr>
+  <tr>
     <td><a href="http://stix.no"><img src="http://stix.no/img/title.png" width="250px"></a></td>
     <td>"At Stix we create software for both the private and public sector. Reliability, scalability, low cost of ownership and low cost of maintenance are all prime concerns. Mojolicious delivers on all of these. When using Mojolicious we are sure that our customers get the reliability they demand and that we have the opportunity to quickly adapt our applications to shifting demands." -- Christopher Rasch-Olsen Raa, CEO, Stix Utvikling AS</td>
   </tr>
