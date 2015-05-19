@@ -10,10 +10,6 @@ Validator::Custom is validation tool. You can validate form data easily.
 
 [[Validator::Custom|http://search.cpan.org/dist/Validator-Custom/lib/Validator/Custom.pm]] - CPAN Distribution.
 
-=head2 Guide
-
-[[Validator::Custom::Guide|http://search.cpan.org/~kimoto/Validator-Custom/lib/Validator/Custom/Guide.pod]] - Validator::Custom Guide, description of various usage. 
-
 =head2 Wiki
 
 [[Validator::Custom Wiki|https://github.com/yuki-kimoto/Validator-Custom/wiki]] - Validator::Custom wiki, contains many exampes.
