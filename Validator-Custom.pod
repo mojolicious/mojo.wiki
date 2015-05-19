@@ -40,14 +40,9 @@ There are two text box, "name" and "content". These items must be not blank. Fra
         my $param = $self->req->params->to_hash;
         
         # Validation Rule
-        my $rule = [
-            name => {message => 'Input Name'} => [
-                'not_blank'
-            ],
-            content => {message => 'Input Content'} => [
-                'not_blank'
-            ]
-        ];
+        my $rule = $vc->create_rule;
+        $rule->require('name')->check('not_blank')->message('Input Name');
+        $rule->require('content')->check('not_blank')->message('Input Content');
         
         # Validate
         my $vresult = $vc->validate($param, $rule);
