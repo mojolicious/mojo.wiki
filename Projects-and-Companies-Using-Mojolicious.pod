@@ -7,6 +7,8 @@
 
 =item * L<Ado|https://github.com/kberov/Ado> - a rapid active commotion (framework for web projects on Mojolicious)
 
+=item * L<ASKA BBS(Mojolicious version)|https://github.com/yuki-kimoto/kent-aska-mojo> - BBS application which can be run by CGI and embdded web server.
+
 =item * L<Bootylite|https://github.com/memowe/bootylite> - A simple file based blog
 
 =item * L<Contenticious|http://memowe.github.com/contenticious> - a very simple but user-friendly file based "CMS"
