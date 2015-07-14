@@ -56,6 +56,10 @@ Here we are collecting quotes from [our users](https://github.com/kraih/mojo/wik
     "Mojolicious strikes a perfect balance allowing us to easily port our perl CGI code and give it new life in a full featured web framework with great performance and a vibrant community.  Our code is now easier to maintain, features are easier to add, API's are cleaner and all with no dependencies!" -- Keith Sinclair, CTO, Opmantek
   </td>
 </tr>
+<tr>
+  <td><a href="https://wordtothewise.com/"><img src="https://wordtothewise.com/logo.png"></a></td>
+  <td>"Mojolicious + Postgresql + CPAN is our default framework for web services and both internal and <a href="http://tools.wordtothewise.com/">external</a> web apps. It's simple enough, and has good enough docs and community, for a new developer to produce simple apps fast yet also flexible and stable enough for more complex production apps." -- Steve Atkins, CTO, <a href="https://wordtothewise.com/">Word to the Wise</a>
+</tr>
 
 </table>
 
