@@ -65,7 +65,7 @@
 
 =item * L<Razdalje.si|http://razdalje.si> - Slovenian distance calculator
 
-=item * L<remOcular|http://www.remocular.org> - Your Eyes in the cloud ("source":https://github.com/oetiker/remocular)
+=item * L<remOcular|http://www.remocular.org> - Your Eyes in the cloud  (L<Repository|https://github.com/oetiker/remocular>)
 
 =item * L<TaskDeal|https://github.com/yuki-kimoto/taskdeal> - Setup or deploy multiple environments from web browser
 
