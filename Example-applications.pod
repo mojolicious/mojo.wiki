@@ -67,6 +67,10 @@ Digest Login Form, SQLite database, MarkdownRenderer, Routes plugin, Semantic UI
 
 The Mojo::Pg distribution contains a few very clean and minimalistic example applications.
 
+=item * L<https://github.com/groovy9/sqlite4ember>
+
+A standalone RESTful interface to the SQLite database for developing with the Ember MVC framework
+
 =item * L<https://github.com/tempire/app-dirserve/blob/master/dirserve>
 
 App::Dirserve serves and navigates listings of static directory trees
