@@ -73,7 +73,7 @@ Mojolicious has a built-in non-blocking I/O web server, supporting multiple even
 * How to [[upgrade|Upgrading]] Mojolicious
 
 ### IDE/Editor support
-There is documented support for Mojolicious for [[Atom|https://atom.io/packages/language-mojolicious]], [[TextMate|http://github.com/kraih/mojo-tmbundle]], [[Vim|http://www.vim.org/scripts/script.php?script_id=3168]], [[Sublime Text 2|https://github.com/SublimeText/Mojolicious]], [[jEdit|https://github.com/kberov/scratches/tree/master/tools/jedit/modes]], [[Padre|http://search.cpan.org/perldoc?Padre::Plugin::Mojolicious]] (The Perl IDE), [[Emacs Web Mode|http://web-mode.org/]] , and [[Perl::Tidy|Perl-tidy]].
+There is documented support for Mojolicious for [[Atom|https://atom.io/packages/language-mojolicious]], [[TextMate|http://github.com/kraih/mojo-tmbundle]], [[Vim|http://www.vim.org/scripts/script.php?script_id=3168]], [[Sublime Text 2|https://github.com/SublimeText/Mojolicious]], [[jEdit|https://github.com/kberov/scratches/tree/master/tools/jedit/modes]], [[Padre|http://search.cpan.org/perldoc?Padre::Plugin::Mojolicious]] (The Perl IDE), [[Emacs Web Mode|http://web-mode.org/]], [[Camelcade|https://plugins.jetbrains.com/plugin/7796]] (IntelliJ IDEA plguin) and [[Perl::Tidy|Perl-tidy]].
 And [[here is a tiny project|https://github.com/kberov/ctags]] for extending Exuberant Ctags support for Mojolicious.
 
 ## Deployment
