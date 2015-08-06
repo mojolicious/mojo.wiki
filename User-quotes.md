@@ -27,7 +27,7 @@ Here we are collecting quotes from [our users](https://github.com/kraih/mojo/wik
   </tr>
 
   <tr>
-    <td><a href="http://keystone-technologies.com"><img src="http://keystone-technologies.com/wp-content/themes/KeystoneTechnologies/img/logo.png" width="250"></a></td>
+    <td><a href="http://keystone-technologies.com"><img src="http://cdn2.hubspot.net/hub/444326/file-2282246605-png/images/home/keystone-technologies.png?t=1438798114655&width=250" width="250"></a></td>
     <td>"Keystone Technologies is a new company with a mission to improve quality of life through technology. Mojolicious is a critical behind-the-scenes tool to enable the executive team to define objectives and set goals by allowing for extremely rapid development of solutions for meeting these objectives and goals.  We have even engineered an entire cloud infrastructure around Mojolicious as the center of our design." -- Stefan Adams, Chief Technology Officer, Keystone Technologies</td>
   </tr>
 
