@@ -58,9 +58,12 @@ Here we are collecting quotes from [our users](https://github.com/kraih/mojo/wik
 </tr>
 <tr>
   <td><a href="https://wordtothewise.com/"><img src="https://wordtothewise.com/logo.png"></a></td>
-  <td>"Mojolicious + Postgresql + CPAN is our default framework for web services and both internal and <a href="http://tools.wordtothewise.com/">external</a> web apps. It's simple enough, and has good enough docs and community, for a new developer to produce simple apps fast yet also flexible and stable enough for more complex production apps." -- Steve Atkins, CTO, <a href="https://wordtothewise.com/">Word to the Wise</a>
+  <td>"Mojolicious + Postgresql + CPAN is our default framework for web services and both internal and <a href="http://tools.wordtothewise.com/">external</a> web apps. It's simple enough, and has good enough docs and community, for a new developer to produce simple apps fast yet also flexible and stable enough for more complex production apps." -- Steve Atkins, CTO, <a href="https://wordtothewise.com/">Word to the Wise</a></td>
 </tr>
-
+<tr>
+  <td><a href="http://www.firewall-services.com/"><img src="http://extranet.firewall-services.com/images/logo_firewall.gif"></a></td>
+  <td>"We use Mojolicious for several projects, including our WebRTC app <a href="https://vroom.im">VROOM!</a>. It really is a great framework both for quick prototyping a project and for production use." -- Daniel Berteaud, Technical Manager, <a href="http://www.firewall-services.com">Firewall Services</a></td>
+</tr>
 </table>
 
 ### Alternatives
