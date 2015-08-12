@@ -128,6 +128,10 @@ PostgreSQL or SQLite backed RSS news feed aggregator
 
 A simple single script photo gallery
 
+=item * L<https://github.com/bfaist/Quick-Annotations>
+
+A simple text document annotation app using SQLite
+
 =back
 
 
