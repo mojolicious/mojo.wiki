@@ -64,6 +64,10 @@ Here we are collecting quotes from [our users](https://github.com/kraih/mojo/wik
   <td><a href="http://www.firewall-services.com/"><img src="http://extranet.firewall-services.com/images/logo_firewall.gif"></a></td>
   <td>"We use Mojolicious for several projects, including our WebRTC app <a href="https://vroom.im">VROOM!</a>. It really is a great framework both for quick prototyping a project and for production use." -- Daniel Berteaud, Technical Manager, <a href="http://www.firewall-services.com">Firewall Services</a></td>
 </tr>
+<tr>
+  <td><a href="http://vaarakirjastot.fi/"><img src="http://vaarakirjastot.fi/documents/1344370/1415833/vaara-kirjastot-logo.png/8ff8bc86-8d6a-4420-a60b-b340b8e83956?t=1399439941847"></a></td>
+  <td>"We are part of the international <a href="http://koha-community.org/">Koha-community</a>, using a 100% FOSS library system to power our library consortium. Mojolicious drives our new REST(ful?) API and it works great with <a href="http://search.cpan.org/perldoc?Mojolicious%3A%3APlugin%3A%3ASwagger2">Mojolicious::Plugin::Swagger2</a>. I heartily recommend both!</td>
+</tr>
 </table>
 
 ### Alternatives
