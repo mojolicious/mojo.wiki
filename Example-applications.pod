@@ -55,6 +55,16 @@ mojo_template: Templates for quick web development, with perl + Mojolicious.
 Ado: a framework for web projects that adds some expected features like
 Digest Login Form, SQLite database, MarkdownRenderer, Routes plugin, Semantic UI, minimal dependencies. Extending Ado is easy with Mojolicious and Ado-specific plugins. Available on CPAN.
 
+=item * L<https://git.framasoft.org/luc/lstu>
+
+Lstu: open source URL shortener service  
+see L<https://lstu.fr>
+
+=item * L<https://git.framasoft.org/luc/lutim>
+
+Lutim: Image hosting service  
+see L<https://lut.im>
+
 =back
 
 
