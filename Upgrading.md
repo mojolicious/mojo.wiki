@@ -1,3 +1,8 @@
+# Upgrading to Mojolicious 6.15
+
+## Removed build_body/build_headers from Mojo::Content
+The methods `build_body` and `build_headers` have been removed from Mojo::Content. Instead, use `get_header_chunk`, `get_body_chunk`, `header_contains`, or `body_contains`.
+
 # Upgrading to Mojolicious 6.10
 
 ## Removed User/Group switching
