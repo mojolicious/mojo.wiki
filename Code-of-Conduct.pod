@@ -48,6 +48,6 @@ If you believe someone is violating the code of conduct, we ask that you report 
 
 =back
 
-Original text courtesy of the L<Speak Up!|http://speakup.io/coc.html> project.
+Original text courtesy of the L<Speak Up! project|http://speakup.io/coc.html>.
 
 =cut
