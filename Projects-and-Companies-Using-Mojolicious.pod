@@ -83,7 +83,7 @@
 
 =item * L<mojolicious stream upload|https://github.com/iakuf/mojolicious-stream-upload> - Large files all platforms "breakpoint resume" upload project
 
-=item * L<XTaTIK|http://xtatik.org/>—Rapid-Deployment, Multi-Website eCommerce System
+=item * L<XTaTIK|http://xtatik.org/> - Rapid-Deployment, Multi-Website eCommerce System
 
 =back
 
