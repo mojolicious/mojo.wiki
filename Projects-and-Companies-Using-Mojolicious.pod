@@ -163,6 +163,8 @@
 
 =item * L<OETIKER+PARTNER AG|http://www.oetiker.ch/home-en> - Custom and Open Source Software
 
+=item * L<On This Platform|https://onthisplatform.com> - A petitioning site for software ports
+
 =item * L<Opera|http://opera.com/>
 
 =item * L<Oracle|http://oracle.com> - Internal applications
