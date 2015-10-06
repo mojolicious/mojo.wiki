@@ -38,7 +38,7 @@ byte string if the DBD provides that feature.
     # MySQL
     my $dbh = DBI->connect($data_source, $user, $password, {mysql_enable_utf8 => 1});
 
-Please note, that this setting shall to done upon connecting to the database,
+Please note, that this setting shall be done upon connecting to the database,
 not in the middle of a connection.
 
 =head2 Rendering
