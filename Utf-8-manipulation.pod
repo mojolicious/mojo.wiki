@@ -4,7 +4,7 @@
 
 =head2 Enable utf8 pragma
 
-If you want to manipulate UTF-8 string, you need enable utf8 pragma in all your
+If you want to manipulate UTF-8 string, you need to enable utf8 pragma in all your
 scripts which contain UTF-8 strings.
 
     use Mojolicious::Lite;
