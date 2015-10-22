@@ -27,7 +27,7 @@ your home directory.
 =item *
 
 C<perltidy> will use the default configuration file named C<~/.perltidyrc> if no
-further options are give. You can use a different C<perltidyrc> file using the
+further options are given. You can use a different C<perltidyrc> file using the
 command option C<-pro=<perltidyrc>>.
 
 =item *
