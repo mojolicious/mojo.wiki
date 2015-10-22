@@ -2,7 +2,7 @@
 
 Keeping code well formatted is not vital, however, it reduces the cost of
 maintainance and it raises acceptance among co-workers. Whenever someone looks
-into code snippets which vary all over the place the results are unpredicatable.
+into code snippets which vary all over the place the results are unpredictable.
 There are reasonable tools on the market which tests your code and formats it.
 
 A common one is the Perl module L<Perl::Tidy>. Perl::Tidy let's you specify the
