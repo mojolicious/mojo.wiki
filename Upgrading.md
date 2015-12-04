@@ -1,3 +1,8 @@
+# Upgrading to Mojolicious 6.35
+
+## Removed collecting from Mojo::UserAgent::CookieJar
+The method `collecting` has been removed from Mojo::UserAgent::CookieJar. Use the `ignore` attribute instead.
+
 # Upgrading to Mojolicious 6.15
 
 ## Removed build_body/build_headers from Mojo::Content
