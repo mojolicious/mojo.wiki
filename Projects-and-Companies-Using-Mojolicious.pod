@@ -35,6 +35,8 @@
 
 =item * L<Google at Home|http://intellihome.github.io/Google-at-Home> -  a "complete", easy and affordable solution for your home control (L<Repository|https://github.com/IntelliHome/Google-at-Home>).
 
+=item * L<Hearthstone-news|http://www.hearthstone-news.com/> - Hearthstone news aggregator and more  
+
 =item * L<InfoServant|https://github.com/brianmed/InfoServant-Feeds> - RSS/Atom Reader (L<Repository|https://github.com/brianmed/InfoServant-Feeds>)
 
 =item * L<JAGC|http://jagc.org> - Just Another Golf Coding
