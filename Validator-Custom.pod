@@ -88,13 +88,13 @@ There are two text box, "name" and "age". "name" must have length. "age" must be
       <form method="post" action="<%= url_for '/register' %>" >
         <div>
           Name: <input type="text" name="name">
-          % if ($validation && $validation->is_valid('name')) {
+          % if ($validation && !$validation->is_valid('name')) {
             <span style="color:red"><%= $validation->message('name') %></span>
           % }
         </div>
         <div>
           Age: <input type="text" name="age">
-          % if ($validation && $validation->is_valid('age')) {
+          % if ($validation && !$validation->is_valid('age')) {
             <span style="color:red"><%= $validation->message('age') %></span>
           % }
         </div>
