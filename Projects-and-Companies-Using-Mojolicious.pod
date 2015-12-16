@@ -101,6 +101,8 @@
 
 =item * L<After 5|http://www.after5detroit.com> - The After 5 company hired Thoughtpivot to create after5detroit.com, which was written exclusively using Mojolicious::Lite.
 
+=item * L<Alibaba Group|http://alibabagroup.com>
+
 =item * L<app.nho.no|http://app.nho.no/> - Norwegian Employer's association Year conference app
 
 =item * L<Bank of America|https://www.bankofamerica.com/>
