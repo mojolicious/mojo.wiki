@@ -15,7 +15,7 @@
 
 =item * L<Convos|http://convos.by> - Convos is the simplest way to use IRC
 
-=item * L<D2P2|http://d2p2.pro> - A bioinformatics database resource providing disordered protein predictions. ("source":https://github.com/MattOates/d2p2.pro)
+=item * L<D2P2|http://d2p2.pro> - A bioinformatics database resource providing disordered protein predictions. (L<source|https://github.com/MattOates/d2p2.pro>)
 
 =item * L<dbToria|http://www.dbtoria.org> - A Generic Enduser Database Frontend (L<source|https://github.com/oetiker/dbtoria>)
 
@@ -147,7 +147,7 @@
 
 =item * L<Keukens.NL|http://www.keukens.nl>
 
-=item * L<KulturIT|http://www.kulturit.no> - uses Mojolicious for several applications including their "Digital Museum":http://www.digitaltmuseum.no/ search engine
+=item * L<KulturIT|http://www.kulturit.no> - uses Mojolicious for several applications including their L<Digital Museum|http://www.digitaltmuseum.no/> search engine
 
 =item * L<Linode|http://www.linode.com> - Virtual Server provider that uses Mojolicious internally
 
