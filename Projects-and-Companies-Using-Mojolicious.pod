@@ -69,6 +69,8 @@
 
 =item * L<remOcular|http://www.remocular.org> - Your Eyes in the cloud  (L<Repository|https://github.com/oetiker/remocular>)
 
+=item * L<sudokugarden.de|https://sudokugarden.de/en/online/today> - Bilingual Sudoku website (de/en), including online play and hiscores (ported from CGI.pm + HTML::Template + SSI to Mojolicious)
+
 =item * L<TaskDeal|https://github.com/yuki-kimoto/taskdeal> - Setup or deploy multiple environments from web browser
 
 =item * L<Tubdio|http://tubdio.com> - Online music player based on YouTube videos
