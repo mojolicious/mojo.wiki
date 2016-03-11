@@ -65,6 +65,10 @@ see L<https://lstu.fr>
 Lutim: Image hosting service  
 see L<https://lut.im>
 
+=item * L<https://octalfutures.com>
+
+OctalFutures: An information service providing reports based on latest daily trading figures from the London Stock Exchange.  Server-side built on Mojolicious / DBIx::Class / Postgres.
+ 
 =back
 
 
