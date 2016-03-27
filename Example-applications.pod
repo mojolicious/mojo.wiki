@@ -68,6 +68,10 @@ see L<https://lut.im>
 =item * L<https://octalfutures.com>
 
 OctalFutures: An information service providing reports based on latest daily trading figures from the London Stock Exchange.  Server-side built on Mojolicious / DBIx::Class / Postgres.
+
+=item * L<https://bitbucket.org/BorisBaldassari/alambic/>
+
+L<Alambic|http://castalia.camp/alambic> is an open-source platform for the management and visualisation of software engineering data. See the L<Eclipse forge instance|http://eclipse.castalia.camp>. Published website and REST API built on Mojolicious + Minion.
  
 =back
 
