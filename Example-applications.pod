@@ -71,7 +71,7 @@ OctalFutures: An information service providing reports based on latest daily tra
 
 =item * L<https://bitbucket.org/BorisBaldassari/alambic/>
 
-L<Alambic|http://castalia.camp/alambic> is an open-source platform for the management and visualisation of software engineering data. See the L<Eclipse forge instance|http://eclipse.castalia.camp>. Published website and REST API built on Mojolicious + Minion.
+L<Alambic|http://castalia.camp/alambic> is an open-source platform and service for the management and visualisation of software engineering data. See the L<Eclipse forge demonstration instance|http://eclipse.castalia.camp>. Published website and REST API built on Mojolicious + Minion.
  
 =back
 
