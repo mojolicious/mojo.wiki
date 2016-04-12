@@ -13,7 +13,7 @@ request object.
    # Mojolicious::Lite example - :
    post '/form/:test' => sub {
     my $c = shift; # our first parameter is a Mojolicious::Controller
-     foreach my $field ('param1', 'param2', 'param3') {
+     foreach my $field ('test', 'param1', 'param2', 'param3') { # gets the placeholder value first
           my $last_value = $c->param($field);
           my @all_values = @{$c->every_param($field)};
           ....
