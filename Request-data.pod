@@ -3,12 +3,12 @@
 =head1 Request Data
 
 Request data (GET or POST parameters) can be accessed using the C<param>
-and C<every_param> methods of a L<Mojolicious::Controller> object, and the
-C<params> method of a L<Mojo::Message::Request> object.  Unlike the param
-method in L<CGI>, param will only return a single value of the named
+and C<every_param> methods of a L<Mojolicious::Controller> object.  Unlike
+the param method in L<CGI>, param will only return a single value of the named
 parameter, and every_param will return an array reference of all values of
-the named parameter. To get the names of all request parameters, use the
-C<params> method of the request object.
+the named parameter, to avoid subtle mistakes caused by context sensitivity.
+To get the names of all request parameters, use the C<params> method of the
+request object.
 
    # Mojolicious::Lite example - :
    post '/form/:test' => sub {
