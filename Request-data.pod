@@ -2,23 +2,26 @@
 
 =head1 Request Data
 
-Request data (GET or POST parameters) can be accessed using the C<param> method
-of a L<Mojolicious::Controller> object.  Similarly to the param method in
-L<CGI>, you can call param without any arguments to get a list of the parameter
-names, or with an argument to get the value(s) of the parameter with that name:
+Request data (GET or POST parameters) can be accessed using the C<param>
+and C<every_param> methods of a L<Mojolicious::Controller> object, and the
+C<params> method of a L<Mojo::Message::Request> object.  Unlike the param
+method in L<CGI>, param will only return a single value of the named
+parameter, and every_param will return an array reference of all values of
+the named parameter. To get the names of all request parameters, use the
+C<params> method of the request object.
 
    # Mojolicious::Lite example - :
    post '/form/:test' => sub {
-    my $self = shift; # our first parameter is a Mojolicious::Controller
-    my @params = $self->param; # anything in the query string, any form fields, and the "test" part of the route
-     foreach my $field (@params) {
-          my @values = $self->param($field);
+    my $c = shift; # our first parameter is a Mojolicious::Controller
+     foreach my $field ('param1', 'param2', 'param3') {
+          my $last_value = $c->param($field);
+          my @all_values = @{$c->every_param($field)};
           ....
      }
    };
 
-Note that the C<param> method of L<Mojolicious::Controller> lets you access
-parameters from 3 sources:
+Note that the C<param> and C<every_param> methods of L<Mojolicious::Controller>
+let you access parameters from 4 sources:
 
 1 - GET parameters (from the query string part of the url)
 
@@ -26,17 +29,19 @@ parameters from 3 sources:
 
 3 - Route placeholders - capture expressions from the matching route
 
+4 - File uploads (as Mojo::Upload objects)
+
 =head2 Request Object
 
 To get access to request data of the current transaction, you can call the req
 method on the controller object via
 
-    my $request_object = $self->req;
+    my $request_object = $c->req;
 
 The request object is an instance of L<Mojo::Message::Request> which inherits
 from L<Mojo::Message>. You might look there for more in depth documentation.
 
-The request object (C<$self-E<gt>req>) provides a C<param> method that works
+The request object (C<$c-E<gt>req>) provides a C<param> method that works
 just like the controller's method, I<except> that it only exposes POST and GET
 parameters.
 
@@ -44,38 +49,43 @@ If you want only the POST or the GET parameters, you can get at them by calling
 C<$req-E<gt>body_params> (defined in L<Mojo::Message>) or
 C<$req-E<gt>query_params> (defined in Mojo::Message::Request) respectively. Both
 methods  provides an instance of L<Mojo::Parameters>, which has a C<param>
-method that works as described above.
+method that works as described above, and a C<names> method which can be used
+to retrieve the names of all parameters, similar to calling L<CGI>'s param method
+with no arguments. You can also retrieve a L<Mojo::Parameters> object for the
+combined GET and POST parameters by calling C<$req-E<gt>params>.
+
+    my @all_param_names = @{$c->req->params->names};
 
 =head2 POST Data
 
 To get a specific value that has been submitted via POST, call
 
-    my $name = $self->req->body_params->param('name');
+    my $name = $c->req->body_params->param('name');
 
 As there might be more than one value for each parameter key, you can also get
-all parameter values for a specific key, not only the first one, as in the
-previous example. Just use the array context:
+all parameter values for a specific key, not only the last one, as in the
+previous example. Just use every_param:
 
-    my @names = $self->req->body_params->param('name');
+    my @names = @{$c->req->body_params->every_param('name')};
 
-Calling C<$self-E<gt>req-E<gt>body_params> provides an instance of
+Calling C<$c-E<gt>req-E<gt>body_params> provides an instance of
 L<Mojo::Parameters>. You might look there for more in depth documentation.
 
-It's also worth pointing out that you can get a hashref of POSTed JSON data with:
+It's also worth pointing out that you can decode a hashref of POSTed JSON data with:
 
-    my $json = $self->req->json;
+    my $data = $c->req->json;
 
 =head2 GET Data
 
 For GET data, use the query_params method of the request:
 
-    my $name = $self->req->query_params->param('name');
+    my $name = $c->req->query_params->param('name');
 
 Or, for multiple values:
 
-       my @named = $self->req->query_params->param('name');
+       my @named = @{$c->req->query_params->every_param('name')};
 
-Calling C<$self-E<gt>req-E<gt>query_params> provides an instance of
+Calling C<$c-E<gt>req-E<gt>query_params> provides an instance of
 L<Mojo::Parameters>.
 
 =head2 Convert Parameters To A Hash Reference
@@ -83,12 +93,12 @@ L<Mojo::Parameters>.
 You can convert parameters to a hash reference by calling C<to_hash()> of
 L<Mojo::Parameters>:
 
-    my $param = $self->req->params->to_hash;
+    my $param = $c->req->params->to_hash;
 
 This also works on the GET and POST specific methods:
  
-    my $param = $self->req->query_params->to_hash;
-    my $param = $self->req->body_params->to_hash;
+    my $param = $c->req->query_params->to_hash;
+    my $param = $c->req->body_params->to_hash;
 
 To create nested data structures from request parameters use one of the
 following plugins: L<Mojolicious::Plugin::GroupedParams>,
@@ -98,7 +108,7 @@ L<Mojolicious::Plugin::ParamExpand>
 
 You can get L<Mojo::Headers> object by C<headers()> of L<Mojo::Message>.
 
-    my $headers = $self->req->headers;
+    my $headers = $c->req->headers;
     my $content_type = $headers->content_type;
 
 There are many methods to get header value.
@@ -121,7 +131,7 @@ There are many methods to get header value.
 
 You can also get any header by C<header()> of L<Mojo::Headers>
 
-    my $x_forwarded_host = $self->req->headers->header('X-Forwarded-Host');
+    my $x_forwarded_host = $c->req->headers->header('X-Forwarded-Host');
 
 =head2 Further Reading
 
