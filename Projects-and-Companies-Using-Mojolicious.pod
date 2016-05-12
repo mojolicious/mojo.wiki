@@ -149,6 +149,14 @@
 
 =item * L<InfoSiftr|http://infosiftr.com>
 
+=item * L<it-jobbank|https://www.it-jobbank.dk>
+
+=item * L<Jobindex|http://www.jobindex.dk>
+
+=item * L<Jobbsafari Norway|http://www.jobbsafari.no>
+
+=item * L<Jobbsafari Sweden|http://www.jobbsafari.se>
+
 =item * L<Keukens.NL|http://www.keukens.nl>
 
 =item * L<KulturIT|http://www.kulturit.no> - uses Mojolicious for several applications including their L<Digital Museum|http://www.digitaltmuseum.no/> search engine
@@ -190,6 +198,8 @@
 =item * L<Scalable Informatics Inc.|http://scalableinformatics.com/>
 
 =item * L<Shutterstock|http://www.shutterstock.com/>
+
+=item * L<StepStone Denmark|https://www.stepstone.dk>
 
 =item * L<Stix Utvikling AS|http://www.stix.no/> - Software developer in Norway
 
