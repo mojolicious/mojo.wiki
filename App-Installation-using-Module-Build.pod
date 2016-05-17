@@ -3,9 +3,9 @@
 There is an official recipe inside the Mojolicious documentation how to deploy
 your application using L<ExtUtils::MakeMaker>. 
 
-L<http://mojolicio.us/perldoc/Mojolicious/Guides/Cookbook#Making_your_application_installable>
+L<http://mojolicio.us/perldoc/Mojolicious/Guides/Cookbook#Making-your-application-installable>
 
-If you are more familar with L<Module::Build> the following recipe will be useful. 
+If you are more familiar with L<Module::Build> the following recipe will be useful. 
 Additionally, I have now generalized this procedure into the module 
 L<Mojolicious::Plugin::InstallablePaths> which is useful both for Module::Build and EUMM deployments.
  
