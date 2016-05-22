@@ -121,3 +121,11 @@ And [[here is a tiny project|https://github.com/kberov/ctags]] for extending Exu
 
 ### Contribution
 If you are interested in helping out with the Mojolicious project, please take some time to review the [[contribution guidelines|http://mojolicio.us/perldoc/Mojolicious/Guides/Contributing]]. You can submit bug reports, patches, and feature requests through the project's [[GitHub repository|Fork on github]]. If you are planning to contribute a new feature, it's a good idea to discuss it in the [IRC channel](irc://irc.perl.org/#mojo) before you start coding!
+
+### Sponsorship
+
+Become a [sponsor](http://mojolicious.org/perldoc/Mojolicious/Guides/Contributing#SPONSORSHIP) and support the ongoing development of Mojolicious.
+
+### Swag
+
+We have many different [T-Shirts](https://shop.spreadshirt.com/kraih/) and [Stickers](https://www.stickermule.com/user/1070707933/stickers) for you to choose from.
