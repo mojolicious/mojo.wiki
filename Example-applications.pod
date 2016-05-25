@@ -72,7 +72,11 @@ OctalFutures: An information service providing reports based on latest daily tra
 =item * L<https://bitbucket.org/BorisBaldassari/alambic/>
 
 L<Alambic|http://castalia.camp/alambic> is an open-source platform and service for the management and visualisation of software engineering data. See the L<Eclipse forge demonstration instance|http://eclipse.castalia.camp>. Published website and REST API built on Mojolicious + Minion.
- 
+
+=item * L<https://github.com/vikin91/BibSpace>
+
+L<BibSpace|https://blog.hex64.com/bibspace-online-bibtex-publications-management-software-for-authors-and-research-groups/> is an open-source system for online management of bibtex publications for authors and research groups. It is built on Mojolicious <3.
+
 =back
 
 
