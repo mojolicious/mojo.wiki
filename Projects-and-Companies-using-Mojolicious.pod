@@ -93,6 +93,8 @@
 
 =item * L<XTaTIK|http://xtatik.org/> - Rapid-Deployment, Multi-Website eCommerce System
 
+=item * L<AlertaSubastas|http://alertasubastas.com/> - Aggregator of public spanish auctions
+
 =back
 
 =head2 Companies
