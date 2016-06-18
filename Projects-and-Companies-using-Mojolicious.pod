@@ -65,7 +65,7 @@
 
 =item * L<Perl Tweet Time Line News(Japanese)|http://perltweetjp.info/> - The web site to see Perl news posted to twitter
 
-=item * L<PerlModules.net|https://www.perlmodules.net/> - Track changes in your favorite Perl modules
+=item * L<PerlModules.net|https://www.perlmodules.net/> - Track changes to your favorite Perl modules
 
 =item * L<Qiqitori|http://qiqitori.com/> - Crowdsourced transcription for language learners
 
