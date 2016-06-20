@@ -229,4 +229,6 @@
 
 =item * L<Zappos.com|http://zappos.com> - Shoes, Clothing, and More
 
+=item * L<soysuper.com|https://soysuper.com> - Online supermarket aggregator and supermarket analytics tools
+
 =back
