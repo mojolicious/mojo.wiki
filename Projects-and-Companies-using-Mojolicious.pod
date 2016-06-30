@@ -143,6 +143,8 @@
 
 =item * L<DJMania.es|http://djmania.es> - Online shop
 
+=item * L<Endurance|http://endurance.com/> - Micro Services
+
 =item * L<Etnogenez|http://www.etnogenez.ru/> - Russian Literary Series
 
 =item * L<Foture|http://www.foture.net> - Social Media solutions and consulting
