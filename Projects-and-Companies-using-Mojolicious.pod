@@ -151,6 +151,8 @@
 
 =item * L<Frodio|http://frodio.com> - Social Radio System
 
+=item * L<Heise|http://www.heise.de>
+
 =item * L<IBM|http://ibm.com>
 
 =item * L<InfoSiftr|http://infosiftr.com>
