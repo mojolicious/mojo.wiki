@@ -1,3 +1,47 @@
+# Upgrading to Mojolicious 6.63
+
+## multi_accept removal
+The `multi_accept` attribute was removed from Mojo::IOLoop, Mojo::IOLoop::Server, and Mojo::Server::Daemon, along with the `multi_accept` setting for Hypnotoad and the `-M` option for the daemon and prefork commands. Instead there is a new `single_accept` option for the `listen` methods in Mojo::IOLoop::Server and Mojo::Server::Daemon. If `single_accept` is not enabled, servers will accept as many connections as are available.
+
+## Template methods
+The `build` and `compile` methods were removed from Mojo::Template, and the `interpret` method was removed in favor of the new `process` method which compiles the template if needed.
+
+## Morbo check method
+The `check` method was removed from Mojo::Server::Morbo in favor of a new `modified_files` method which returns all files that have been modified instead of just one at a time.
+
+# Upgrading to Mojolicious 6.62
+
+## Log level methods
+The methods `is_debug`, `is_error`, `is_info`, and `is_warn` methods of Mojo::Log were removed, use `is_level` instead.
+
+# Upgrading to Mojolicious 6.59
+
+## Removed xss_escape from Mojo::Util
+The `xss_escape` function was removed from Mojo::Util, since it is now equivalent to `xml_escape`.
+
+# Upgrading to Mojolicious 6.58
+
+## WebSocket frame methods
+The methods `build_frame` and `parse_frame` were removed from Mojo::Transaction::WebSocket in favor of the equivalent methods in Mojo::WebSocket.
+
+# Upgrading to Mojolicious 6.44
+
+## Removed format_regex from Mojolicious::Routes::Pattern
+
+# Upgrading to Mojolicious 6.43
+
+## Removed client_close and server_close from Mojo::Transaction
+The methods `client_close` and `server_close` were removed from Mojo::Transaction and replaced by the method `closed`.
+
+# Upgrading to Mojolicious 6.40
+
+## Refactor of WebSocket transactions
+The following methods were removed in a refactor of WebSocket transactions, replaced by the new module Mojo::WebSocket to handle the WebSocket protocol.
+* Mojo::Transaction::WebSocket: `client_challenge`, `client_handshake`, `server_handshake`, `server_open`
+* Mojo::Transaction: `is_writing`
+
+Also, the `upgrade` event of Mojo::Transaction::HTTP was removed.
+
 # Upgrading to Mojolicious 6.35
 
 ## Removed collecting from Mojo::UserAgent::CookieJar
