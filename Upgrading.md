@@ -1,3 +1,14 @@
+# Upgrading to Mojolicious 7.0
+
+## Mojo::URL authority and userinfo
+The `authority` method has been removed from Mojo::URL. When stringifying a URL, the userinfo is no longer included, so instead use `host_port` to retrieve the remaining portion of the authority, or the `userinfo` attribute directly if needed.
+
+## Whitespace trimming in Mojo::DOM and squish functions
+The `all_text` and `text` methods of Mojo::DOM no longer perform whitespace trimming, as the behavior was inconsistent and it is difficult to determine what a correct implementation would be. As such, the `squish` method of Mojo::ByteStream and the `squish` function from Mojo::Util have also been removed.
+
+## Mojolicious::Plugin::Charset removed
+The Charset plugin has been removed as its functionality is simple to implement. See the [charset lite app test](https://github.com/kraih/mojo/blob/master/t/mojolicious/charset_lite_app.t) for an example.
+
 # Upgrading to Mojolicious 6.63
 
 ## multi_accept removal
