@@ -3,11 +3,11 @@
 Keeping code well formatted is not vital, however, it reduces the cost of
 maintenance and it raises acceptance among co-workers. Whenever someone looks
 into code snippets which vary all over the place the results are unpredictable.
-There are reasonable tools on the market which tests your code and formats it.
+There are reasonable tools on the market which test your code and format it.
 
-A common one is the Perl module L<Perl::Tidy>. Perl::Tidy let's you specify the
+A common one is the Perl module L<Perl::Tidy>. It lets you specify the
 way your code is being formatted by using a configuration file named
-C<~/.perltidyrc>. The Mojolicious github repository has a nice perltidyrc
+C<~/.perltidyrc>. The Mojolicious GitHub repository has a nice L<perltidyrc|http://github.com/kraih/mojo/raw/master/.perltidyrc>
 included. Why not use the way the Mojolicious project formats the code?
 
 =over 2
@@ -28,10 +28,10 @@ your home directory.
 
 C<perltidy> will use the default configuration file named C<~/.perltidyrc> if no
 further options are given. You can use a different C<perltidyrc> file using the
-command option C<-pro=<perltidyrc>>.
+command option C<< -pro=<perltidyrc> >>.
 
 =item *
 
-Format your sources (C<perltidy E<lt>sourcefileE<gt>>)
+Format your sources (C<< perltidy <sourcefile> >>)
 
 =back
