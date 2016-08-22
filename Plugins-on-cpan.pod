@@ -91,6 +91,9 @@ L<Mojolicious::Plugin::ParamsAuth> - Parameter authorization helper
 =item *
 L<Mojolicious::Plugin::SslAuth> - SSL Client Certificate authorization helper
 
+=item *
+L<Mojolicious::Plugin::SPNEGO> - Provides SSO by forwarding NTLM requests to an Active Directory Server
+
 =back
 
 =head2 Authentication
