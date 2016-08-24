@@ -173,6 +173,8 @@
 
 =item * L<Logitech|http://www.logitech.com>
 
+=item * L<Mail.Ru|http://mail.ru>
+
 =item * L<Manikaran Power|http://www.manikaranpowerltd.in> - uses a Mojolicious-based bid management system
 
 =item * L<MeeTV|http://meetv.no/> - A scandinavian TV Guide
