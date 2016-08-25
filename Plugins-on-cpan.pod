@@ -8,67 +8,26 @@ and some plugins within this namespace are not up to date. Always check the rece
 plugins you want to use before installation: They may not work as proclaimed
 with recent versions of Mojolicious.
 
-=head2 Database
+=head2 Analysis
 
 =over 2
 
 =item *
-L<Mojolicious::Plugin::MySQLViewerLite> - Mojolicious plugin to display C<MySQL> database information on browser
+L<Mojolicious::Plugin::BlogSpam> - Check your comments using BlogSpam
 
 =item *
-L<Mojolicious::Plugin::SQLiteViewerLite> -  Mojolicious plugin to display C<SQLite> database information on browser
-
-=item *
-L<Mojolicious::Plugin::DBViewer> - Mojolicious plugin to display database infromation(C<MySQL> and C<SQLite>).
-
-=item * 
-L<Mojolicious::Plugin::DSC> - use DBIx::Simple::Class in your application.
+L<Mojolicious::Plugin::Piwik> - Use Piwik in Mojolicious
 
 =back
 
-=head2 Router
+
+=head2 Authentication
 
 =over 2
 
 =item *
-L<Mojolicious::Plugin::AutoRoute> - Create routes automatically like C<PHP>
 
-=back
-
-=head2 Renderer
-
-=over 2
-
-=item *
-L<Mojolicious::Plugin::Mason1Renderer> - Renderer for Mason 1.x templates
-
-=item *
-L<Mojolicious::Plugin::Mason2Renderer> - Renderer for Mason 2.x templates
-
-=item *
-L<Mojolicious::Plugin::TtRenderer> - Renderer for Template Toolkit templates
-
-=item *
-L<Mojolicious::Plugin::WriteExcel> - Renderer for Excel spreadsheets
-
-=item *
-L<Mojolicious::Plugin::XML::Loy> - XML generation with Mojolicious
-
-=item *
-L<Mojolicious::Plugin::XRD> - Render XRD documents with Mojolicious
-
-=item *
-L<Mojolicious::Plugin::Xslate> - Renderer for Xslate templates
-
-
-=back
-
-=head2 Email
-
-=over 2
-
-=item *
-L<Mojolicious::Plugin::Mail> - Mojolicious Plugin for send mail
+L<Mojolicious::Plugin::Authentication> - A plugin to make authentication a bit easier 
 
 =back
 
@@ -99,13 +58,39 @@ L<Mojolicious::Plugin::SPNEGO> - Provides SSO by forwarding NTLM requests to an 
 
 =back
 
-=head2 Authentication
+=head2 Content
 
 =over 2
 
 =item *
+L<Mojolicious::Plugin::Blog> - Integrate a blog in Mojolicious.
 
-L<Mojolicious::Plugin::Authentication> - A plugin to make authentication a bit easier 
+=back
+
+=head2 Database
+
+=over 2
+
+=item *
+L<Mojolicious::Plugin::MySQLViewerLite> - Mojolicious plugin to display C<MySQL> database information on browser
+
+=item *
+L<Mojolicious::Plugin::SQLiteViewerLite> -  Mojolicious plugin to display C<SQLite> database information on browser
+
+=item *
+L<Mojolicious::Plugin::DBViewer> - Mojolicious plugin to display database infromation(C<MySQL> and C<SQLite>).
+
+=item * 
+L<Mojolicious::Plugin::DSC> - use DBIx::Simple::Class in your application.
+
+=back
+
+=head2 Email
+
+=over 2
+
+=item *
+L<Mojolicious::Plugin::Mail> - Mojolicious Plugin for send mail
 
 =back
 
@@ -116,6 +101,55 @@ L<Mojolicious::Plugin::Authentication> - A plugin to make authentication a bit e
 =item * L<Mojolicious::Plugin::FormFields> - Lightweight form builder with validation and filtering	
 
 =item * L<Mojolicious::Plugin::ParamExpand> - Use objects and data structures in your forms	
+
+=back
+
+
+=head2 Protocols
+
+=over 2
+
+=item *
+L<Mojolicious::Plugin::EventSource> - Use EventSource with Mojolicious
+
+=item *
+L<Mojolicious::Plugin::PubSubHubbub> - Publish and Subscribe with PubSubHubbub
+
+=back
+
+=head2 Renderer
+
+=over 2
+
+=item *
+L<Mojolicious::Plugin::Mason1Renderer> - Renderer for Mason 1.x templates
+
+=item *
+L<Mojolicious::Plugin::Mason2Renderer> - Renderer for Mason 2.x templates
+
+=item *
+L<Mojolicious::Plugin::TtRenderer> - Renderer for Template Toolkit templates
+
+=item *
+L<Mojolicious::Plugin::WriteExcel> - Renderer for Excel spreadsheets
+
+=item *
+L<Mojolicious::Plugin::XML::Loy> - XML generation with Mojolicious
+
+=item *
+L<Mojolicious::Plugin::XRD> - Render XRD documents with Mojolicious
+
+=item *
+L<Mojolicious::Plugin::Xslate> - Renderer for Xslate templates
+
+=back
+
+=head2 Router
+
+=over 2
+
+=item *
+L<Mojolicious::Plugin::AutoRoute> - Create routes automatically like C<PHP>
 
 =back
 
@@ -174,34 +208,3 @@ L<Mojolicious::Plugin::ValidateMoose> - Validate Moose objects
 L<Mojolicious::Plugin::ValidateTiny> - Form validation
 
 =back
-
-=head2 Protocols
-
-=over 2
-
-=item *
-L<Mojolicious::Plugin::EventSource> - Use EventSource with Mojolicious
-
-=item *
-L<Mojolicious::Plugin::PubSubHubbub> - Publish and Subscribe with PubSubHubbub
-
-=back
-
-=head2 Analysis
-
-=over 2
-
-=item *
-L<Mojolicious::Plugin::BlogSpam> - Check your comments using BlogSpam
-
-=item *
-L<Mojolicious::Plugin::Piwik> - Use Piwik in Mojolicious
-
-=back
-
-=head2 Content
-
-=over 2
-
-=item *
-L<Mojolicious::Plugin::Blog> - Integrate a blog in Mojolicious.
