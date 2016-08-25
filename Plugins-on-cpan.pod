@@ -85,6 +85,9 @@ L<Mojolicious::Plugin::BasicAuth> - Basic authorization helper
 =item *
 L<Mojolicious::Plugin::Bcrypt> - Bcrypt helper
 
+=item * 
+L<Mojolicious::Plugin::DigestAuth> - HTTP digest authentication
+
 =item *
 L<Mojolicious::Plugin::ParamsAuth> - Parameter authorization helper
 
@@ -106,9 +109,22 @@ L<Mojolicious::Plugin::Authentication> - A plugin to make authentication a bit e
 
 =back
 
+=head2 Forms
+
+=over 2
+
+=item * L<Mojolicious::Plugin::FormFields> - Lightweight form builder with validation and filtering	
+
+=item * L<Mojolicious::Plugin::ParamExpand> - Use objects and data structures in your forms	
+
+=back
+
 =head2 Utilities
 
 =over 2
+
+=item *
+L<Mojolicious::Command::secret> - Create application C<secrets()> consisting of random bytes
 
 =item *
 L<Mojolicious::Plugin::Cache> - Cache responses of Mojolicious apps
@@ -119,11 +135,16 @@ L<Mojolicious::Plugin::CHI> - Use CHI caches within Mojolicious
 =item *
 L<Mojolicious::Plugin::ConsoleLogger> - Mojolicious Log messages in the browser console
 
-=item *
-L<Mojolicious::Plugin::Pedro> - Editor for your browser window
+=item * 
+L<Mojolicious::Plugin::DomIdHelper> - Generate DOM IDs and CSS class names from your ORM objects
+
+=item * L<Mojolicious::Plugin::ParamLogger> - Log request parameters	
 
 =item *
 L<Mojolicious::Plugin::Parallol> - Helper for parallel requests
+
+=item *
+L<Mojolicious::Plugin::Pedro> - Editor for your browser window
 
 =item *
 L<Mojolicious::Plugin::Recaptcha> - Render ReCaptchas 
@@ -142,6 +163,9 @@ L<Mojolicious::Plugin::Util::Callback> - Reverse helpers for Mojolicious
 
 =item *
 L<Mojolicious::Plugin::Util::Endpoint> - Use template URIs in Mojolicious
+
+=item * 
+L<Mojolicious::Plugin::MoreUtilHelpers> - Methods to format, count, sanitize, etc..
 
 =item *
 L<Mojolicious::Plugin::ValidateMoose> - Validate Moose objects
