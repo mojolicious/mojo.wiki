@@ -1,4 +1,3 @@
-(TODO add mojo lite application)
 
 Dockerfile
 ***
@@ -18,9 +17,9 @@ Dockerfile
 	# USER daemon
 	# WORKDIR /
 	# VOLUME ["/data"]
-	# EXPOSE 3000
+	EXPOSE 3000
 
-	CMD ["perl", "-v"]
+	CMD ["perl", "-MMojolicious::Lite" "-E" 'get "/" => sub { shift->render(text =>"OK!") }; app->start' "daemon"]
 
 cpanfile
 
