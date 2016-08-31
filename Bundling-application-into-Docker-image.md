@@ -19,8 +19,7 @@ Dockerfile
 	# VOLUME ["/data"]
 	EXPOSE 3000
 
-	CMD ["perl", "-MMojolicious::Lite" "-E" 'get "/" => sub { shift->render(text =>"OK!") }; app->start' "daemon"]
-
+	CMD ["perl", "-MMojolicious::Lite", "-E", "get '/' =>sub { shift->render(text =>'OK!') }; app->start", "daemon"]
 cpanfile
 
 ***
