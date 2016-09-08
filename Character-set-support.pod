@@ -27,3 +27,16 @@ You remember to write "http-equiv" in HTML file and save it as specified charact
         コンテンツ
       </body>
     </html>
+
+=head1 Mojolicious version 7 onwards
+
+From Mojolicious version 6 onwards, the L<Mojolicious::Plugin::Charset> plugin has been removed.
+Instead of the plugin, you can setup charset manually, in a Mojolicious Lite application:
+
+    app->types->type(html => 'text/html;charset=Shift_JIS');
+    app->renderer->encoding('Shift_JIS');
+    app->hook(
+      before_dispatch => sub {
+        shift->req->default_charset('Shift_JIS')->url->query->charset('Shift_JIS');
+      }
+    );
