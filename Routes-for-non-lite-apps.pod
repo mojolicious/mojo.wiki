@@ -113,10 +113,6 @@ So create a file
 which should look like this:
 
     package Hello::Test;
-    
-    use strict;
-    use warnings;
-    
     use base 'Mojolicious::Controller';
     
     sub me {
@@ -241,10 +237,6 @@ as we start with a fresh new example!
 Now add a controller that can handle the route (at /hello/lib/Hello/Cities.pm):
 
     package Hello::Cities;
-    
-    use strict;
-    use warnings;
-
     use base 'Mojolicious::Controller';
     
     sub show {
@@ -337,10 +329,6 @@ real databases like MySQL at this point, we save all data in a Perl hash. Our
 controller should look like this now:
 
     package Hello::Cities;
-    
-    use strict;
-    use warnings;
-    
     use base 'Mojolicious::Controller';
 
     my %cities = (
@@ -390,10 +378,6 @@ before we learn more about routes.
 We will modify our "Cities" controller file once again, now it looks like this:
 
     package Hello::Cities;
-    
-    use strict;
-    use warnings;
-    
     use base 'Mojolicious::Controller';
 
     my %cities = (
