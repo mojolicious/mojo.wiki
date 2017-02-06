@@ -18,7 +18,7 @@ Systemd service config sample `/lib/systemd/system/my-app.service`:
     
     [Service]
     Type=simple
-    RemainAfterExit=yes
+    Restart=always
     SyslogIdentifier=my-app
     PIDFile=/path/to/app/pid/file/my-app.pid
     ExecStart=/usr/bin/hypnotoad /path/to/app/script/my-app -f
