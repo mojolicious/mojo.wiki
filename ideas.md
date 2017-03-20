@@ -1,3 +1,7 @@
+## Project ideas
+
+### Caching proxy
+
 Random thoughts which should not be lost:
 - Timestamp - Mini description - Timeframe for Completion - Proposed by - Link to IRC
 
