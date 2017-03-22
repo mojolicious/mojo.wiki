@@ -1,25 +1,22 @@
-=head1 Apache deployment
+# Apache deployment
 
-=head2 Apache/mod_proxy Preamble
+## Apache/mod_proxy Preamble
 
-It is important for you to note that the Apache2 modules mod_proxy and
-mod_proxy_http must be enabled.
+It is important for you to note that the Apache2 modules mod_proxy and mod_proxy_http must be enabled.
 
      LoadModule proxy_module lib/httpd/mod_proxy.so
      LoadModule proxy_http_module lib/httpd/mod_proxy_http.so
 
-It is also important to set permissions for proxying for security purposes,
-below is an example.
+It is also important to set permissions for proxying for security purposes, below is an example.
 
      <Proxy *>
        Order allow,deny
        Allow from all
      </Proxy>
 
-=head2 Apache/mod_proxy (Host name)
+## Apache/mod_proxy (Host name)
 
-If you want to deploy multiple applications, it is easy to use virtual-host and
-mod_proxy in Apache.
+If you want to deploy multiple applications, it is easy to use virtual-host and mod_proxy in Apache.
 
      <VirtualHost *:80>
 
@@ -37,9 +34,7 @@ mod_proxy in Apache.
 
     </VirtualHost>
 
-Note that you must create subdomains for each applications in above way.  and
-set MOJO_REVERSE_PROXY environment variable to C<1>, redirect_to method can
-write absolute URL right.
+Note that you must create subdomains for each applications in above way.  and set MOJO_REVERSE_PROXY environment variable to ``1``, redirect_to method can write absolute URL right.
 
     # Application Class
     sub startup {
@@ -47,17 +42,13 @@ write absolute URL right.
         $ENV{MOJO_REVERSE_PROXY} = 1;
     }
 
-If you see apache "Service Temporarily Unavailable" error, SELinux mode is maybe
-set to "enforcing".  This usually happens on Red Hat based Linux distributions.
-SELinux forbids the Apache webserver to connect to the network. There is a
-certain boolean variable which be set. Please run the following command to allow
-the Apache webserver to connect to network (even it's on the localhost).
+If you see apache "Service Temporarily Unavailable" error, SELinux mode is maybe set to "enforcing".  This usually happens on Red Hat based Linux distributions. SELinux forbids the Apache webserver to connect to the network. There is a certain boolean variable which be set. Please run the following command to allow the Apache webserver to connect to network (even it's on the localhost).
     
     $ sudo setsebool -P httpd_can_network_connect=1
 
 Please note: There is no need to turn off SELinux completely.
 
-=head2 Apache/mod_proxy (Path)
+## Apache/mod_proxy (Path)
 
 you can also do the following way using path.
 
@@ -79,9 +70,7 @@ you can also do the following way using path.
     RequestHeader set X-Forwarded-HTTPS "0"
   </VirtualHost>
 
-If C<X-Forwarded-Host> exists, C<url_for> and C<redirect_to> method can
-write absolute URL right. In this case not like using host name, you must set request base URL path by
-yourself.
+If ``X-Forwarded-Host`` exists, ``url_for`` and ``redirect_to`` method can write absolute URL right. In this case not like using host name, you must set request base URL path by yourself.
 
   $app->hook('before_dispatch' => sub {
     my $self = shift;
@@ -92,7 +81,7 @@ yourself.
     }
   });
 
-=head2 Apache/mod_proxy (Serving static files)
+## Apache/mod_proxy (Serving static files)
 
      <VirtualHost *:80>
 
@@ -117,10 +106,9 @@ yourself.
 
      </VirtualHost>
 
-=head2 Apache/CGI
+## Apache/CGI
 
-To make Mojolicious application run in CGI mode under Apache make sure your
-httpd.conf or .htaccess file looks like following:
+To make Mojolicious application run in CGI mode under Apache make sure your httpd.conf or .htaccess file looks like following:
 
      AddHandler cgi-script .cgi
      Options +ExecCGI
@@ -137,13 +125,10 @@ httpd.conf or .htaccess file looks like following:
 
 In this way you make Apache render static files from /public folder for you.
 
-=head3 Pretty "Web 2.0" URLs
+### Pretty "Web 2.0" URLs
 
-Nobody really likes URLs like C<www.mycompany.com/myapp.cgi/foo/bar>. Instead we
-want prefer seeing: C<www.mycompany.com/foo/bar>, they are much nicer to use.
-The following configuration will hide the fact that the application is running
-from a cgi. Particularly useful if your hosting environment forbids the use of
-C<ScriptAlias>.
+Nobody really likes URLs like ``www.mycompany.com/myapp.cgi/foo/bar``. Instead we want prefer seeing: ``www.mycompany.com/foo/bar``, they are much nicer to use.
+The following configuration will hide the fact that the application is running from a cgi. Particularly useful if your hosting environment forbids the use of ``ScriptAlias``.
 
      ## .htaccess
      RewriteEngine on
@@ -164,13 +149,11 @@ C<ScriptAlias>.
           });
      }
 
-=head2 Apache/mod_perl (PSGI/Plack)
+## Apache/mod_perl (PSGI/Plack)
 
-C<mod_perl> is a good example for a L<PSGI> adapter that is used without
-C<plackup>, note that setting the C<PLACK_ENV> environment variable is
-required for L<Mojolicious> L<PSGI> detection.
+``mod_perl`` is a good example for a [[PSGI]] adapter that is used without ``plackup``, note that setting the ``PLACK_ENV`` environment variable is required for [[Mojolicious]] [[PSGI]] detection.
 
-In shared environments with more than one VirtualHost using C<mod_perl> C<PerlOptions +Parent> is recommended. Otherwise there can be namespace conflicts.
+In shared environments with more than one VirtualHost using ``mod_perl`` ``PerlOptions +Parent`` is recommended. Otherwise there can be namespace conflicts.
 
   <VirtualHost *:80>
     ServerName myapp.local
@@ -191,12 +174,11 @@ In shared environments with more than one VirtualHost using C<mod_perl> C<PerlOp
     </Location>
   </VirtualHost>
 
-=head2 Apache/Shared Hosting
+## Apache/Shared Hosting
 
-We have a discussion on the mailinglist about setting up mojo in shared
-environments.
+We have a discussion on the mailinglist about setting up mojo in shared environments.
 
-L<https://groups.google.com/group/mojolicious/browse_thread/thread/6f17653fe30ab884>
+[https://groups.google.com/group/mojolicious/browse_thread/thread/6f17653fe30ab884](https://groups.google.com/group/mojolicious/browse_thread/thread/6f17653fe30ab884)
 
 And here is the actual example working equally well with mod_fastcgi and
-mod_cgi: L<http://github.com/kberov/MYDLjE/blob/master/.htaccess>
+mod_cgi: [http://github.com/kberov/MYDLjE/blob/master/.htaccess](http://github.com/kberov/MYDLjE/blob/master/.htaccess)
