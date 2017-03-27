@@ -1,17 +1,19 @@
-=head1 Execute Non-blocking query in MySQL
 
-=head2 Using Mojo::mysql
+# Execute Non-blocking query in MySQL
 
-L<See also Mojo::mysql|mojolicio.us/perldoc/Mojo/mysql>
+## Using Mojo::mysql
 
-=head2 Using DBIx::Custom
+See also[Mojo::mysql|mojolicio.us/perldoc/Mojo/mysql](https://metacpan.org/pod/Mojo::mysql)
+
+## Using DBIx::Custom
 
 Mojolicious have non-blocking IO loop. but MySQL is blocked when query is
 executed, so whole application is blocked.
 
-L<DBIx::Custom> have simple solution using L<Any::Event> and L<EV>.  This is
-L<Mojolicious::Lite> applicaton example.
+[DBIx::Custom](https://metacpan.org/pod/DBIx::Custom) have simple solution using [Any::Event](https://metacpan.org/pod/AnyEvent) and [EV](https://metacpan.org/pod/EV).  This is
+[Mojolicious::Lite](https://metacpan.org/pod/Mojolicious::Lite) application example.
 
+````perl
   use Mojolicious::Lite;
   use EV;
   use DBIx::Custom;
@@ -38,6 +40,6 @@ L<Mojolicious::Lite> applicaton example.
   };
 
   app->start;
+````
 
-
-Access C<'/'> sleep 5 second on database server, but application is not blocked.
+sleep 5 second on database server, but application is not blocked.
