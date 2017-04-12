@@ -1,3 +1,5 @@
+=pod
+
 =head1 Mojolicious Quick Starter
 
 This is what helped me to get started with mojo, perhaps it helps you, too. ;-)
