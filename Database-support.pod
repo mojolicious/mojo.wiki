@@ -1,3 +1,5 @@
+=pod
+
 =encoding utf8
 
 =head1 Database support for Mojolicious
