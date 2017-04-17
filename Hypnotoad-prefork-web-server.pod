@@ -101,14 +101,14 @@ server.  The following is apache/mod_proxy config file example using virtual
 host.
 
      <VirtualHost *:80>
-
         ServerName app1.somehost.com
         ProxyPass / http://localhost:8080/
         ProxyPassReverse / http://localhost:8080/
+     </VirtualHost>
 
-    </VirtualHost>
-
-See [[Apache deployment]] in detail.
+See the various webserver sections under L<Mojolicious::Guides::Cookbook/DEPLOYMENT>
+for details on reverse-proxying to your app, and for pointers on getting
+C<X-Forwarded-For> headers set and honoured by Mojo.
 
 =head1 Tips
 
@@ -230,7 +230,7 @@ B<Mojolicious::Lite>
 
 Best way to to solve database connection problem in preforking is using
 L<DBIx::Connector>. L<DBIx::Connector> is database connection manager. Even if
-database connection is closed, the connection is automatically reconnected.
+database connection is closed, the connection is automatically re-established.
 
     my $connector = DBIx::Connector->new(
         "dbi:mysql:database=$database",
