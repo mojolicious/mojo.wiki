@@ -1,0 +1,120 @@
+# Projects and companies using Mojolicious
+
+## Projects
+
+- [Ado](https://github.com/kberov/Ado) - a rapid active commotion (framework for web projects on Mojolicious)
+- [Alambic](http://castalia.camp/alambic) - an open-source platform for software engineering data management.
+- [ASKA BBS(Mojolicious version)](https://github.com/yuki-kimoto/kent-aska-mojo) - BBS application which can be run by CGI and embdded web server.
+- [Bootylite](https://github.com/memowe/bootylite) - A simple file based blog
+- [Contenticious](http://memowe.github.com/contenticious) - a very simple but user-friendly file based "CMS"
+- [Convos](http://convos.by) - Convos is the simplest way to use IRC
+- [D2P2](http://d2p2.pro) - A bioinformatics database resource providing disordered protein predictions. ([source](https://github.com/MattOates/d2p2.pro))
+- [dbToria](http://www.dbtoria.org) - A Generic Enduser Database Frontend ([source](https://github.com/oetiker/dbtoria))
+- [Delta Reporting](https://github.com/evolvethinking/delta_reporting) -   A central logging and reporting service for CFEngine.
+- [EatFab.com](http://www.eatfab.com) - Food Ordering and Delivery for Groups of Employees application
+- [Extopus](http:/www.extopus.org) - The Monitoring Aggregator [source](https://github.com/oetiker/extopus)
+- [FakeCall.net](http://www.fakecall.net) - Helping polite introverts get their productivity back
+- [Galileo](https://metacpan.org/pod/Galileo) - A simple modern CMS using websockets
+- [GCIS](http://data.globalchange.gov/) - Global Change Information System - an open-source, web-based resource for traceable, sound global change data, information, and products ([source](https://github.com/USGCRP/gcis)).
+- [Gitweb Lite](https://github.com/yuki-kimoto/gitweblite) - Git repository viewer gitweb.cgi clone using Mojolicious
+- [GitPrep](http://perlcodesample.sakura.ne.jp/gitprep-site/) - Github clone. you can install portable github system into unix/linux([Repository](https://github.com/yuki-kimoto/gitprep)).
+- [Google at Home](http://intellihome.github.io/Google-at-Home) -  a "complete", easy and affordable solution for your home control ([Repository](https://github.com/IntelliHome/Google-at-Home)).
+- [Hearthstone-news](http://www.hearthstone-news.com/) - Hearthstone news aggregator and more  
+- [InfoServant](https://github.com/brianmed/InfoServant-Feeds) - RSS/Atom Reader ([Repository](https://github.com/brianmed/InfoServant-Feeds))
+- [JAGC](http://jagc.org) - Just Another Golf Coding
+- [KHM.li](http://khm.li/) - German website about fairy tales by the Brothers Grimm, build with Mojolicious and Lucy
+- [Konzertgeek](http://konzertgeek.de/) - (German) location search for concerts, with Atom feeds.([Repository](https://github.com/moritz/soonish-p5/))
+- [Lstu](http://lstu.fr) - URL shortener ([Repository](https://github.com/ldidry/lstu/))
+- [Lutim](https://lut.im/) - Free, fast and simple image service ([Repository](https://github.com/ldidry/lutim/))
+- [Mojocasts](http://mojocasts.com) - Screencasts about Mojolicious, served with Mojolicious
+- [MojoExample](https://github.com/tempire/MojoExample) - Mojolicious example with DBIx::Class schema load, deploy, fixtures and tests
+- [Mojolicio.us](http://mojolicio.us) - Mojolicious Framework Website
+- [MYDLjE](https://github.com/kberov/MYDLjE) - Lightweight Content Management Framework
+- [Perlybook](http://perlybook.org) - CPAN module documentation as ebooks
+- [Perl Tweet Time Line News(Japanese)](http://perltweetjp.info/) - The web site to see Perl news posted to twitter
+- [PerlModules.net](https://www.perlmodules.net/) - Track changes to your favorite Perl modules
+- [Qiqitori](http://qiqitori.com/) - Crowdsourced transcription for language learners
+- [Razdalje.si](http://razdalje.si) - Slovenian distance calculator
+- [remOcular](http://www.remocular.org) - Your Eyes in the cloud  ([Repository](https://github.com/oetiker/remocular))
+- [sudokugarden.de](https://sudokugarden.de/en/online/today) - Bilingual Sudoku website (de/en), including online play and hiscores (ported from CGI.pm + HTML::Template + SSI to Mojolicious)
+- [TaskDeal](https://github.com/yuki-kimoto/taskdeal) - Setup or deploy multiple environments from web browser
+- [Tubdio](http://tubdio.com) - Online music player based on YouTube videos
+- [TVS](https://github.com/thoughtpivot/tvs) - An auto-syndicated news portal created by Thoughtpivot, and the code behind televisionsuicide.com
+- [Tweetylicious](https://github.com/garu/tweetylicious) - a Twitter-like microblogging app in just one file
+- [Twittie](http://twittie.com) - a full-featured relationship manager for Twitter with focus on location
+- [World of Tanks Replays](http://www.wot-replays.org) - A World of Tanks replay hosting site powered entirely by Mojolicious
+- [WebDBViewer](http://perlcodesample.sakura.ne.jp/webdbviewer-site) - Database viewer to see database information on web browser, MySQL and SQLite([Repository](https://github.com/yuki-kimoto/webdbviewer))
+- [mojolicious stream upload](https://github.com/iakuf/mojolicious-stream-upload) - Large files all platforms "breakpoint resume" upload project
+- [XTaTIK](http://xtatik.org/) - Rapid-Deployment, Multi-Website eCommerce System
+- [AlertaSubastas](http://alertasubastas.com/) - Aggregator of public spanish auctions
+
+## Companies
+
+- [ABBYY Language Services](http://abbyy-ls.com/)
+- [ABC Nyheter](http://abcnyheter.no) - top 10 news site in Norway
+- [ActiveState](http://www.activestate.com)
+- [After 5](http://www.after5detroit.com) - The After 5 company hired Thoughtpivot to create after5detroit.com, which was written exclusively using Mojolicious::Lite.
+- [Alibaba Group](http://alibabagroup.com)
+- [app.nho.no](http://app.nho.no/) - Norwegian Employer's association Year conference app
+- [Bank of America](https://www.bankofamerica.com/)
+- [Bayerischer Rundfunk](http://www.br.de)
+- [BendTel](http://www.bendtel.com/) - Phone, Internet, and phone systems provider in Central Oregon. Various internal tools written with Mojolicious and DBIx::Class.
+- [BetOnMarkets](https://www.betonmarkets.com) - Profit from your Predictions!
+- [Betsy](http://www.getbetsy.com) - Bet with friends!
+- [BetterServers](http://www.betterservers.com)
+- [Bitk.in](https://bitk.in) - Shop at Amazon with Bitcoin
+- [Bivee](http://bivee.com.br)
+- [Bokete](http://bokete.jp)
+- [Boot52 Poker](https://boot52.nl) - Bitcoin Poker
+- [Brown Bear Software](http://www.brownbearsw.com) - Internal tools
+- [Check-Host](http://check-host.net) - Website Monitoring and DNS Tools
+- [Companies House](http://www.companieshouse.gov.uk/)
+- [Craigslist](http://craigslist.com) - Internal tools
+- [DJMania.es](http://djmania.es) - Online shop
+- [Endurance](http://endurance.com/) - Micro Services
+- [Etnogenez](http://www.etnogenez.ru/) - Russian Literary Series
+- [Foture](http://www.foture.net) - Social Media solutions and consulting
+- [Frodio](http://frodio.com) - Social Radio System
+- [Heise](http://www.heise.de)
+- [IBM](http://ibm.com)
+- [InfoSiftr](http://infosiftr.com)
+- [it-jobbank](https://www.it-jobbank.dk)
+- [Jobindex](http://www.jobindex.dk)
+- [Jobbsafari Norway](http://www.jobbsafari.no)
+- [Jobbsafari Sweden](http://www.jobbsafari.se)
+- [Keukens.NL](http://www.keukens.nl)
+- [KulturIT](http://www.kulturit.no) - uses Mojolicious for several applications including their [Digital Museum](http://www.digitaltmuseum.no/) search engine
+- [Linode](http://www.linode.com) - Virtual Server provider that uses Mojolicious internally
+- [Logitech](http://www.logitech.com)
+- [Mail.Ru](http://mail.ru)
+- [Manikaran Power](http://www.manikaranpowerltd.in) - uses a Mojolicious-based bid management system
+- [MeeTV](http://meetv.no/) - A scandinavian TV Guide
+- [Mitel Networks](http://mitel.com/) - Administrative UIs
+- [Mobile NTB news](http://m.ntb.no) - Mobile news reader for norwegian journalists.
+- [Nasa](http://www.nasa.gov) - Goddard Space Flight Center
+- [Nordaaker](http://nordaaker.com)
+- [NTT/Verio](http://verio.com/) - API/Product deployment
+- [OETIKER+PARTNER AG](http://www.oetiker.ch/home-en) - Custom and Open Source Software
+- [On This Platform](https://onthisplatform.com) - A petitioning site for software ports
+- [Opera](http://opera.com/)
+- [Oracle](http://oracle.com) - Internal applications
+- [Perl-Services.de](http://perl-services.de) - Internal applications, Web based applications for Customers, Perlybook
+- [Real Unreal](http://www.real-unreal.info) - Social Game, Social Apps
+- [REG.RU](http://www.reg.ru/) -- Russian domain registrar and hoster. Mojolicious used in some subprojects
+- [RT](http://rt.com) - Russia Today
+- [Scalable Informatics Inc.](http://scalableinformatics.com/)
+- [ServerCentral](http://www.servercentral.com/)
+- [Shutterstock](http://www.shutterstock.com/)
+- [StepStone Denmark](https://www.stepstone.dk)
+- [Stix Utvikling AS](http://www.stix.no/) - Software developer in Norway
+- [SUSE Linux GmbH](https://www.suse.com/) - OpenQA
+- [taz.de](https://taz.de/)
+- [Telenor](http://telenor.com)
+- [The Tyee](http://thetyee.ca)
+- [Thoughtpivot](http://www.thoughtpivot.com) - A software design and services company that uses Mojolicious for many applications.
+- [USGCRP](http://www.globalchange.gov/about) - The U.S. Global Change Research Program
+- [West Corporation](https://www.west.com)
+- [Wherevent](http://www.wherevent.com) - Wherevent - Events, parties near you 
+- [YellowBot](http://yellowbot.com) - Yellow Pages
+- [Zappos.com](http://zappos.com) - Shoes, Clothing, and More
+- [soysuper.com](https://soysuper.com) - Online supermarket aggregator and supermarket analytics tools
