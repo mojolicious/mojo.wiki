@@ -1,3 +1,5 @@
+=pod
+
 =encoding utf8
 
 =head1 A word about the templating system (or two)
