@@ -3,7 +3,7 @@
 ## File utility functions moved to Mojo::File
 Several functions have had their functionality moved to the new Mojo::File class, a generic file/directory helper object.
 * Mojo::Util `files` function removed. Use Mojo::File `list_tree` method instead.
-* Mojo::Util and Mojo::ByteStream `slurp` and `spurt` functions/methods removed. Use Mojo::File methods of the same name instead.
+* Mojo::Util and Mojo::ByteStream `slurp` and `spurt` functions/methods removed in favor of Mojo::File. Instead of `use Mojo::Util 'slurp'; my $contents = slurp $filename;`, do `use Mojo::File 'path'; my $contents = path($filename)->slurp;`
 * Mojolicious::Command `rel_dir` method removed. Use `rel_file` method instead.
 
 ## Mojo::Home is now a Mojo::File subclass
