@@ -14,7 +14,7 @@ Several functions have had their functionality moved to the new Mojo::File class
 
 ## Mojo::Message::Response is_status_class replaced by more specific methods
 
-* Mojo::Message::Response `is_status_class` method removed. Use `is_error`, `is_client_error`, `is_server_error`, `is_info`, `is_redirect`, or `is_success` as appropriate.
+Mojo::Message::Response `is_status_class` method has been removed. Use `is_error`, `is_client_error`, `is_server_error`, `is_info`, `is_redirect`, or `is_success` as appropriate.
 
 # Upgrading to Mojolicious 7.0
 
