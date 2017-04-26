@@ -1,3 +1,18 @@
+# Upgrading to Mojolicious 7.31
+
+## File utility functions moved to Mojo::File
+The following functions have had their functionality moved to the new Mojo::File class, a generic file/directory helper object.
+* Mojo::Home is now a Mojo::File subclass.
+** `lib_dir` method removed. Use `->child('lib')` to get a Mojo::File object representing the lib dir.
+** `list_files` method removed. Use inherited `list_tree` method instead.
+** `parse` method removed. As a Mojo::File subclass, a new Mojo::Home object can be constructed for any path.
+** `parts` method removed. As a Mojo::File subclass, Mojo::Home objects can be dereferenced as an array (or with `to_array`) to read the path components, or a new Mojo::Home object can be created to change the path components.
+** `rel_dir` method removed. Use `rel_file` method instead.
+* Mojo::Message::Response `is_status_class` method removed. Use `is_error`, `is_client_error`, `is_server_error`, `is_info`, `is_redirect`, or `is_success` as appropriate.
+* Mojo::Util and Mojo::ByteStream `slurp` and `spurt` functions/methods removed. Use Mojo::File methods of the same name instead.
+* Mojo::Util `files` function removed. Use Mojo::File `list_tree` method instead.
+* Mojolicious::Command `rel_dir` method removed. Use `rel_file` method instead.
+
 # Upgrading to Mojolicious 7.0
 
 ## Mojo::URL authority and userinfo
