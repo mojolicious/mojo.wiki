@@ -45,6 +45,7 @@
 - [World of Tanks Replays](http://www.wot-replays.org) - A World of Tanks replay hosting site powered entirely by Mojolicious
 - [WebDBViewer](http://perlcodesample.sakura.ne.jp/webdbviewer-site) - Database viewer to see database information on web browser, MySQL and SQLite([Repository](https://github.com/yuki-kimoto/webdbviewer))
 - [mojolicious stream upload](https://github.com/iakuf/mojolicious-stream-upload) - Large files all platforms "breakpoint resume" upload project
+- [XGR](http://galahad.well.ox.ac.uk/XGR) - eXploring Genomic Relations for enhanced interpretation
 - [XTaTIK](http://xtatik.org/) - Rapid-Deployment, Multi-Website eCommerce System
 - [AlertaSubastas](http://alertasubastas.com/) - Aggregator of public spanish auctions
 
