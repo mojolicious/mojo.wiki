@@ -83,7 +83,7 @@ There are two text box, "name" and "age". "name" must have length. "age" must be
     <body>
       <h1>BBS</h1>
       % if (flash('success')) {
-          <div style="color:blue">OK</div>
+          <div style="color:blue"> OK </div>
       % }
       <form method="post" action="<%= url_for '/register' %>" >
         <div>
