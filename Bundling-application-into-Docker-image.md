@@ -38,8 +38,36 @@ Examples of using docker-compose:
 When you need to quicky delpoy your current source code (assuming that appropriate docker image contains all needed perl modules):
 
 
+```yml
+version: '2'
 
+services:
+  web:
+    image: pavelsr/kayako-dashboard-dev
+    container_name: kayako-dashboard
+    environment:
+      VIRTUAL_HOST: pavelsr.host
+      VIRTUAL_PORT: 8080
+      # LETSENCRYPT_HOST: pavelsr.host
+    volumes:
+      - ${PWD}:/root/web/
+    working_dir: /root/web
+    # command: [perl, server.pl, daemon]
+    command: [hypnotoad, -f, server.pl]
+    expose:
+      - "8080"
+    restart: always
 
+  nginx-proxy:
+    image: jwilder/nginx-proxy
+    container_name: nginx-proxy
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - /var/run/docker.sock:/tmp/docker.sock:ro
+    restart: always
+```
 
-
-
+It's important to use `-f` option of hypnotoad because docker containers require their processes to be 
+foreground processes
