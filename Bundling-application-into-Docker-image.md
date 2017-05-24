@@ -30,3 +30,16 @@ cpanfile
 	requires "Protocol::Redis::XS";
 	requires "Mojolicious::Plugin::JSON::XS";
 	requires "Mojo::IOLoop::ReadWriteFork";
+
+
+
+Examples of using docker-compose:
+
+When you need to quicky delpoy your current source code (assuming that appropriate docker image contains all needed perl modules):
+
+
+
+
+
+
+
