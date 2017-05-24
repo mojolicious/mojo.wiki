@@ -71,3 +71,5 @@ services:
 
 It's important to use `-f` option of hypnotoad because docker containers require their processes to be 
 foreground processes
+
+If you want to test results locally don't forget to add domain at `/etc/hosts/`
