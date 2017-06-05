@@ -72,14 +72,14 @@ you can also do the following way using path.
 
 If ``X-Forwarded-Host`` exists, ``url_for`` and ``redirect_to`` method can write absolute URL right. In this case not like using host name, you must set request base URL path by yourself.
 
-  $app->hook('before_dispatch' => sub {
-    my $self = shift;
-    if ($self->req->headers->header('X-Forwarded-Host')) {
-      #Proxy Path setting
-      my $path = shift @{$self->req->url->path->parts};
-      push @{$self->req->url->base->path->parts}, $path;
-    }
-  });
+    $app->hook('before_dispatch' => sub {
+      my $self = shift;
+      if ($self->req->headers->header('X-Forwarded-Host')) {
+        # Proxy Path setting
+        my $path = shift @{$self->req->url->path->parts};
+        push @{$self->req->url->base->path->parts}, $path;
+      }
+    });
 
 ## Apache/mod_proxy (Serving static files)
 
