@@ -1,6 +1,6 @@
 =head1 Using Redis in Mojolicious 
 
-=head2 Asynchronous using Mojo::Redi2
+=head2 Asynchronous using Mojo::Redis2
 
 L<See also Mojo::Redis2|mojolicio.us/perldoc/Mojo/Redis2>
 
