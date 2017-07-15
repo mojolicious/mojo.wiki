@@ -13,7 +13,6 @@
 - [Delta Reporting](https://github.com/evolvethinking/delta_reporting) -   A central logging and reporting service for CFEngine.
 - [EatFab.com](http://www.eatfab.com) - Food Ordering and Delivery for Groups of Employees application
 - [Extopus](http:/www.extopus.org) - The Monitoring Aggregator [source](https://github.com/oetiker/extopus)
-- [FakeCall.net](http://www.fakecall.net) - Helping polite introverts get their productivity back
 - [Galileo](https://metacpan.org/pod/Galileo) - A simple modern CMS using websockets
 - [GCIS](http://data.globalchange.gov/) - Global Change Information System - an open-source, web-based resource for traceable, sound global change data, information, and products ([source](https://github.com/USGCRP/gcis)).
 - [Gitweb Lite](https://github.com/yuki-kimoto/gitweblite) - Git repository viewer gitweb.cgi clone using Mojolicious
