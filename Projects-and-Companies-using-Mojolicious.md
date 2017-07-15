@@ -62,7 +62,6 @@
 - [BetOnMarkets](https://www.betonmarkets.com) - Profit from your Predictions!
 - [Betsy](http://www.getbetsy.com) - Bet with friends!
 - [BetterServers](http://www.betterservers.com)
-- [Bitk.in](https://bitk.in) - Shop at Amazon with Bitcoin
 - [Bivee](http://bivee.com.br)
 - [Bokete](http://bokete.jp)
 - [Boot52 Poker](https://boot52.nl) - Bitcoin Poker
