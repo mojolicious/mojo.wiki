@@ -64,7 +64,6 @@
 - [BetterServers](http://www.betterservers.com)
 - [Bivee](http://bivee.com.br)
 - [Bokete](http://bokete.jp)
-- [Boot52 Poker](https://boot52.nl) - Bitcoin Poker
 - [Brown Bear Software](http://www.brownbearsw.com) - Internal tools
 - [Check-Host](http://check-host.net) - Website Monitoring and DNS Tools
 - [Companies House](http://www.companieshouse.gov.uk/)
