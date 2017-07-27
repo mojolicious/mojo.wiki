@@ -87,6 +87,7 @@
 - [Mail.Ru](http://mail.ru)
 - [Manikaran Power](http://www.manikaranpowerltd.in) - uses a Mojolicious-based bid management system
 - [MeeTV](http://meetv.no/) - A scandinavian TV Guide
+- [MET Norway](https://external.api.met.no/) - Weather API for the Norwegian Meteorological Institute
 - [Mitel Networks](http://mitel.com/) - Administrative UIs
 - [Mobile NTB news](http://m.ntb.no) - Mobile news reader for norwegian journalists.
 - [Nasa](http://www.nasa.gov) - Goddard Space Flight Center
