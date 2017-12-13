@@ -47,6 +47,9 @@
 - [XGR](http://galahad.well.ox.ac.uk/XGR) - eXploring Genomic Relations for enhanced interpretation
 - [XTaTIK](http://xtatik.org/) - Rapid-Deployment, Multi-Website eCommerce System
 - [AlertaSubastas](http://alertasubastas.com/) - Aggregator of public spanish auctions
+- [MiniCA](http://minica.unix7.org) - X.509 certificate manager with full life cycle of certificates
+- [VPNsw](http://wiki.unix7.org/vpnsw) - OpenVPN start-stop and detail network information tool
+- [Maacom](http://wiki.unix7.org/perl/maacom) - Web mail account manager, for integration with Exim, Postfix, Dovecot and others
 
 ## Companies
 
