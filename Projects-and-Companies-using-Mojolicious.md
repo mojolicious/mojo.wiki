@@ -26,8 +26,8 @@
 - [Konzertgeek](http://konzertgeek.de/) - (German) location search for concerts, with Atom feeds.([Repository](https://github.com/moritz/soonish-p5/))
 - [Lstu](http://lstu.fr) - URL shortener ([Repository](https://github.com/ldidry/lstu/))
 - [Lutim](https://lut.im/) - Free, fast and simple image service ([Repository](https://github.com/ldidry/lutim/))
-- [Maacom](http://wiki.unix7.org/perl/maacom) - Web mail account manager, for integration with Exim, Postfix, Dovecot and others
-- [MiniCA](http://minica.unix7.org) - X.509 certificate manager with certificate authority and full life cycle of certificates
+- [Maacom](http://wiki.unix7.org/perl/maacom) - Web mail account manager, for integration with Exim, Postfix, Dovecot and other
+- [MiniCA](http://minica.unix7.org) - X.509 certificate manager with certificate authority and full life cycle of certificates, ready for use
 - [Mojocasts](http://mojocasts.com) - Screencasts about Mojolicious, served with Mojolicious
 - [MojoExample](https://github.com/tempire/MojoExample) - Mojolicious example with DBIx::Class schema load, deploy, fixtures and tests
 - [Mojolicio.us](http://mojolicio.us) - Mojolicious Framework Website
