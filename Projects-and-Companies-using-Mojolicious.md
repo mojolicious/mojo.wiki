@@ -11,7 +11,7 @@
 - [Convos](http://convos.by) - Convos is the simplest way to use IRC
 - [D2P2](http://d2p2.pro) - A bioinformatics database resource providing disordered protein predictions. ([source](https://github.com/MattOates/d2p2.pro))
 - [dbToria](http://www.dbtoria.org) - A Generic Enduser Database Frontend ([source](https://github.com/oetiker/dbtoria))
-- [DBdumper](http://wiki.unix7.org/dbdumper/start) - Network distributed system for backup, archiving and restoring PostgreSQL databases
+- [DBdumper](http://wiki.unix7.org/dbdumper/start) - Network distributed system for backup, archiving and restoring SQL databases
 - [Delta Reporting](https://github.com/evolvethinking/delta_reporting) -   A central logging and reporting service for CFEngine.
 - [EatFab.com](http://www.eatfab.com) - Food Ordering and Delivery for Groups of Employees application
 - [Extopus](http:/www.extopus.org) - The Monitoring Aggregator [source](https://github.com/oetiker/extopus)
