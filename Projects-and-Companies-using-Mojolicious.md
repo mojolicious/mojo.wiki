@@ -105,7 +105,6 @@
 - [Perl-Services.de](http://perl-services.de) - Internal applications, Web based applications for Customers, Perlybook
 - [Real Unreal](http://www.real-unreal.info) - Social Game, Social Apps
 - [REG.RU](http://www.reg.ru/) -- Russian domain registrar and hoster. Mojolicious used in some subprojects
-- [RT](http://rt.com) - Russia Today
 - [Scalable Informatics Inc.](http://scalableinformatics.com/)
 - [ServerCentral](http://www.servercentral.com/)
 - [Shutterstock](http://www.shutterstock.com/)
