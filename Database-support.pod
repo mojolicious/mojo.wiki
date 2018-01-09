@@ -14,12 +14,6 @@ decent number of modules it depends on. If that's not an issue for you that's
 totally fine, go ahead. If you need to keep an eye on your dependencies and your
 environment (like shared webspaces) you should choose a different option.
 
-=head2 L<DBIx::Class>
-
-An example of DBIx::Class usage in both full and lite apps:
-
-L<http://mojoexample.herokuapp.com/>
-
 =head2 L<ORLite>
 
 L<ORLite> is a small OR mapper based on SQLite, see the short introduction in this
@@ -102,3 +96,14 @@ L<DBIx::Custom> is light-weight DBI wrapper like L<DBIx::Simple>, but more flexi
 
 See L<DBIx::Custom> on CPAN and
 L<DBIx::Custom Documents|https://github.com/yuki-kimoto/DBIx-Custom/wiki>
+
+
+=head2 Prior Examples
+
+These examples were previously used but have either fallen behind the state of the art or have become unreliable or non-functional.
+
+=head3 L<DBIx::Class>
+
+An example of DBIx::Class usage in both full and lite apps:
+
+L<http://mojoexample.herokuapp.com/>
