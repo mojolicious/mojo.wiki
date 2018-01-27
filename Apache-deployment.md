@@ -155,24 +155,24 @@ The following configuration will hide the fact that the application is running f
 
 In shared environments with more than one VirtualHost using ``mod_perl`` ``PerlOptions +Parent`` is recommended. Otherwise there can be namespace conflicts.
 
-  <VirtualHost *:80>
-    ServerName myapp.local
-    DocumentRoot /home/sri/myapp
+    <VirtualHost *:80>
+      ServerName myapp.local
+      DocumentRoot /home/sri/myapp
 
-    PerlOptions +Parent
+      PerlOptions +Parent
 
-    <Perl>
-      $ENV{PLACK_ENV} = 'production';
-      $ENV{MOJO_HOME} = '/home/sri/myapp';
-      $ENV{MOJO_MODE} = 'deployment';
-    </Perl>
+      <Perl>
+        $ENV{PLACK_ENV} = 'production';
+        $ENV{MOJO_HOME} = '/home/sri/myapp';
+        $ENV{MOJO_MODE} = 'deployment';
+      </Perl>
 
-    <Location />
-      SetHandler perl-script
-      PerlResponseHandler Plack::Handler::Apache2
-      PerlSetVar psgi_app /home/sri/myapp/script/myapp
-    </Location>
-  </VirtualHost>
+      <Location />
+        SetHandler perl-script
+        PerlResponseHandler Plack::Handler::Apache2
+        PerlSetVar psgi_app /home/sri/myapp/script/myapp
+      </Location>
+    </VirtualHost>
 
 ## Apache/Shared Hosting
 
