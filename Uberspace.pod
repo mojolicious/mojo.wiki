@@ -7,6 +7,10 @@ Germany, giving you huge flexibility in administration.
 You can also install Mojolicious running hypnotoad with just a
 few steps.
 
+B<This tutorial describes running Mojolicious on Uberspace 5, which is now deprecated.>
+For Uberspace >= 6 it is recommended to use perlbrew + cpanm to install.
+Uberspace 7 uses supervisord instead of demontools to run services.
+
 =head1 Check for your Perl version
 
 First you should log in to your uberspace via ssh from your local console, e.g.
