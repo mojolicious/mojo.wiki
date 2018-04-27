@@ -23,6 +23,8 @@
 - [Hearthstone-news](http://www.hearthstone-news.com/) - Hearthstone news aggregator and more  
 - [InfoServant](https://github.com/brianmed/InfoServant-Feeds) - RSS/Atom Reader ([Repository](https://github.com/brianmed/InfoServant-Feeds))
 - [JAGC](http://jagc.org) - Just Another Golf Coding
+- [JavaScript-benchmark.info](http://javascript-benchmark.info) - Online JavaScript
+benchmark tool
 - [KHM.li](http://khm.li/) - German website about fairy tales by the Brothers Grimm, build with Mojolicious and Lucy
 - [Konzertgeek](http://konzertgeek.de/) - (German) location search for concerts, with Atom feeds.([Repository](https://github.com/moritz/soonish-p5/))
 - [Lstu](http://lstu.fr) - URL shortener ([Repository](https://github.com/ldidry/lstu/))
