@@ -1,4 +1,4 @@
-**NOTE:** This list is very often out-of-date and cannot be relied upon for completeness. According to the module's creators, a way to get the complete list of breaking changes done to Mojolicious is to search [Mojolicious's Changelog](https://metacpan.org/changes/distribution/Mojolicious) for these words: `deprecated` and/or `security`, and of course also to assume that an increase in the major version of the module (eg from v6.55 to v7.0) will also contain breaking changes.
+**NOTE:** This community-maintained page may be out-of-date and should not be solely relied upon for completeness. According to the module's creators, a way to get the complete list of breaking changes done to Mojolicious is to search [Mojolicious's Changelog](https://metacpan.org/changes/distribution/Mojolicious) for these words: `deprecated` and/or `security`, and of course also to assume that an increase in the major version of the module (eg from v6.55 to v7.0) will also contain breaking changes.
 
 # Upgrading to Mojolicious 7.31
 
