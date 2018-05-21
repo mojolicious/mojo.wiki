@@ -1,3 +1,5 @@
+**NOTE:** This community-maintained page may be out-of-date and should not be solely relied upon for completeness. If you find missing information or discrepancies you are welcome to edit this document or [discuss it with us](https://mojolicious.org/perldoc#SUPPORT).
+
 # Upgrading to Mojolicious 7.31
 
 ## File utility functions moved to Mojo::File
