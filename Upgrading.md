@@ -1,3 +1,5 @@
+**NOTE:** This list is very often out-of-date and cannot be relied upon for completeness. According to the module's creators, a way to get the complete list of breaking changes done to Mojolicious is to search [Mojolicious's Changelog](https://metacpan.org/changes/distribution/Mojolicious) for these words: `deprecated` and/or `security`, and of course also to assume that an increase in the major version of the module (eg from v6.55 to v7.0) will be packed with breaking changes.
+
 # Upgrading to Mojolicious 7.31
 
 ## File utility functions moved to Mojo::File
