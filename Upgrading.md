@@ -1,5 +1,33 @@
 **NOTE:** This community-maintained page may be out-of-date and should not be solely relied upon for completeness. If you find missing information or discrepancies you are welcome to edit this document or [discuss it with us](https://mojolicious.org/perldoc#SUPPORT).
 
+# Upgrading to Mojolicious 7.83
+
+## Client and server debug environment variables changed
+The MOJO_USERAGENT_DEBUG and MOJO_DAEMON_DEBUG environment variables, used for temporary debugging of the user-agent and daemon communication, have been replaced by MOJO_CLIENT_DEBUG and MOJO_SERVER_DEBUG.
+
+# Upgrading to Mojolicious 7.80
+
+## Mojo::IOLoop based SSL client connections now verify server certificates by default
+Previously, Mojo::IOLoop::TLS (used by TCP clients such as Mojo::IOLoop->client and Mojo::UserAgent to initiate a SSL connection) would disable server certificate verification in IO::Socket::SSL. This has been changed to defer to IO::Socket::SSL's defaults, which results in enforcing verification by default. If you are connecting to servers with invalid certificates, and are aware of the risk of MITM attacks, you must now pass `tls_verify => 0x00` to Mojo::IOLoop->client, or set the `insecure` attribute to true on the Mojo::UserAgent object, to allow insecure connections to such servers.
+
+# Upgrading to Mojolicious 7.73
+
+## all and race methods of Mojo::Promise are no longer instance methods
+The `all` and `race` convergent promise constructors can now only be called as class methods. Instead of `my $all = $p1->all($p2, $p3)`, do `my $all = Mojo::Promise->all($p1, $p2, $p3)`.
+
+# Upgrading to Mojolicious 7.66
+
+## data and remaining methods removed from Mojo::IOLoop::Delay
+The `data` and `remaining` methods have been removed. Data can be passed between delay steps by closing over variables in the callback subroutines. Delay objects are now promises, so flow can be controlled using standard promise chaining with Mojo::Promise.
+
+## origin attribute of Mojo::Cookie::Response replaced with host_only attribute
+Response cookies without a valid domain set, when received by Mojo::UserAgent, used to set the `origin` attribute to indicate the original request host. To better comply with the spec, it now sets the `host_only` attribute of the cookie to true, and sets the `domain` attribute to the original request host. This prevents multiple identical cookies from being stored and submitted per domain.
+
+# Upgrading to Mojolicious 7.35
+
+## Morbo watch attribute moved to backend class
+The `watch` attribute of Mojo::Server::Morbo was moved to the new Morbo backend classes. Instead of `$morbo->watch`, use `$morbo->backend->watch`.
+
 # Upgrading to Mojolicious 7.31
 
 ## File utility functions moved to Mojo::File
