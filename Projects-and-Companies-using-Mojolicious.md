@@ -113,7 +113,7 @@ benchmark tool
 - [Shutterstock](http://www.shutterstock.com/)
 - [StepStone Denmark](https://www.stepstone.dk)
 - [Stix Utvikling AS](http://www.stix.no/) - Software developer in Norway
-- [SUSE Linux GmbH](https://www.suse.com/) - OpenQA
+- [SUSE](https://www.suse.com/) - OpenQA and other internal services
 - [taz.de](https://taz.de/)
 - [Telenor](http://telenor.com)
 - [The Tyee](http://thetyee.ca)
