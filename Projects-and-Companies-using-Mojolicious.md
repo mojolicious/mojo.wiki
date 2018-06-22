@@ -97,6 +97,7 @@ benchmark tool
 - [MET Norway](https://external.api.met.no/) - Weather API for the Norwegian Meteorological Institute
 - [Mitel Networks](http://mitel.com/) - Administrative UIs
 - [Mobile NTB news](http://m.ntb.no) - Mobile news reader for norwegian journalists.
+- [Mozilla](https://mozilla.org) - Bugzilla
 - [Nasa](http://www.nasa.gov) - Goddard Space Flight Center
 - [Nordaaker](http://nordaaker.com)
 - [NTT/Verio](http://verio.com/) - API/Product deployment
