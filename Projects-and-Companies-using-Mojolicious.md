@@ -39,7 +39,7 @@ benchmark tool
 - [Perlybook](http://perlybook.org) - CPAN module documentation as ebooks
 - [Perl Tweet Time Line News(Japanese)](http://perltweetjp.info/) - The web site to see Perl news posted to twitter
 - [PerlModules.net](https://www.perlmodules.net/) - Track changes to your favorite Perl modules
-- [Process Of Things](http://processofthings.io/) - Decentalised Application Platform written using Mojolicious 
+- [Process Of Things](http://processofthings.io/) - Decentralized Application Platform written using Mojolicious 
 - [Qiqitori](http://qiqitori.com/) - Crowdsourced transcription for language learners
 - [Razdalje.si](http://razdalje.si) - Slovenian distance calculator
 - [remOcular](http://www.remocular.org) - Your Eyes in the cloud  ([Repository](https://github.com/oetiker/remocular))
