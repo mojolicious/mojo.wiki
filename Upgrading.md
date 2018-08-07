@@ -25,10 +25,10 @@ Response cookies without a valid domain set, when received by Mojo::UserAgent, u
 
 # Upgrading to Mojolicious 7.49
 
-## Mojo::IOLoop::Delay:catch API change
-The `$delay->catch` method is now the Mojo::Promise method that returns a fresh promise object rather than the Mojo::EventEmitter method that returns the original `$delay` object, so chained calls like `$delay->catch($handler)->on(some_event => ...)` will most likely no longer do what you want.  
-Secondly, the catch handler now receives the error message as its _first_ argument and the `$delay` itself is no longer available unless you closed over it, i.e., `$delay->catch(sub { my ($delay, $error) = @_; ... })` changes to `$delay->catch(sub { my ($error) = @_; ... })`.
-Thirdly, since the `error` and `finish` events are being deprecated, you'll want to change to using `catch` and `finally` to establish those handlers instead.  (Even if this doesn't actually break until 8.0, you'll want to do this now while you're thinking about it.)
+## Mojo::IOLoop::Delay::catch API changes
+* The `$delay->catch` method is now the Mojo::Promise method that returns a fresh promise object rather than the Mojo::EventEmitter method that returns the original `$delay` object, so chained calls like `$delay->catch($handler)->on(some_event => ...)` will most likely no longer do what you want.  
+* The catch handler now receives the error message as its _first_ argument and the `$delay` itself is no longer available unless you closed over it, i.e., `$delay->catch(sub { my ($delay, $error) = @_; ... })` changes to `$delay->catch(sub { my ($error) = @_; ... })`. 
+* Since Delay's `error` and `finish` events are being deprecated, you'll want to change to using `catch` and `finally` to establish those handlers instead.  (Even if this doesn't actually break until 8.0, you'll want to do this now while you're thinking about it.)
 
 # Upgrading to Mojolicious 7.35
 
