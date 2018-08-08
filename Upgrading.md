@@ -20,8 +20,8 @@ $c->delay(sub {
 
 might be translated to this code using promises:
 ```
-use Syntax::Keyword::Try;
 use Mojo::Promise;
+use Syntax::Keyword::Try;
 my $tx = $c->render_later->tx;
 my $p1 = Mojo::Promise->new;
 my $p2 = Mojo::Promise->new;
@@ -47,6 +47,7 @@ Mojo::Promise->all($p1, $p2)->then(sub {
 
 It's even simpler when using APIs that already return promises:
 ```
+use Mojo::Promise;
 use Syntax::Keyword::Try;
 my $tx = $c->render_later->tx;
 my ($p1, $p2);
