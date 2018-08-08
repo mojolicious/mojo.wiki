@@ -36,7 +36,7 @@ do {
 
 Mojo::Promise->all($p1, $p2)->then(sub {
   my ($result1, $result2) = @_;
-  $c->render(json => [$result1, $result2]);
+  $c->render(json => [$result1->[0], $result2->[0]]);
 })->catch(sub { $c->reply->exception(shift); undef $tx });
 ```
 
@@ -49,7 +49,7 @@ my $p2 = returns_promise;
 
 Mojo::Promise->all($p1, $p2)->then(sub {
   my ($result1, $result2) = @_;
-  $c->render(json => [$result1, $result2]);
+  $c->render(json => [$result1->[0], $result2->[0]]);
 })->catch(sub { $c->reply->exception(shift); undef $tx });
 ```
 
