@@ -1,5 +1,22 @@
 **NOTE:** This community-maintained page may be out-of-date and should not be solely relied upon for completeness. If you find missing information or discrepancies you are welcome to edit this document or [discuss it with us](https://mojolicious.org/perldoc#SUPPORT).
 
+# Upgrading to Mojolicious 7.90
+## Delay helper removed
+The delay helper has been removed from Mojolicious::Plugin::DefaultHelpers. This was a wrapper for Mojo::IOLoop::Delay that was useful within a Mojolicious action. It is recommended to migrate to using Mojo::Promise for asynchronous sequencing logic, though you still may need to set render_later, hold a reference to the transaction, and add an exception handler, as the delay helper did.
+
+# Upgrading to Mojolicious 7.87
+## Cpanel::JSON::XS now used automatically by Mojo::JSON
+Mojo::JSON will now automatically use Cpanel::JSON::XS for better performance when available. It also changed some of its behavior to avoid differences in behavior when Cpanel::JSON::XS is used. The unicode characters U+2028 and U+2029 are no longer escaped, and unblessed references other than scalar/array/hash references will be encoded to null rather than stringified.
+
+# Upgrading to Mojolicious 7.86
+## Subprocesses are not forked until the event loop runs
+Subprocesses via Mojo::IOLoop->subprocess will now wait until the next tick of the event loop to fork, rather than forking the subprocess immediately when called. Among other things, this means that using it in a Mojolicious action may expose a scoping bug when you don't hold on to a reference to the transaction. See https://mojolicious.org/perldoc/Mojolicious/Guides/FAQ#What-does-Transaction-already-destroyed-mean and Mojolicious::Plugin::Subprocess, which can handle this automatically if your needs are simple.
+
+# Upgrading to Mojolicious 7.85
+
+## Mojo is no longer a Mojolicious application base class
+The `build_tx`, `config`, `handler`, and `log` methods have been removed from Mojo, leaving it as an empty class. This functionality is now wholly provided by using Mojolicious as a base class for your application.
+
 # Upgrading to Mojolicious 7.83
 
 ## Client and server debug environment variables changed
