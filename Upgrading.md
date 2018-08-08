@@ -4,6 +4,65 @@
 ## Delay helper removed
 The delay helper has been removed from Mojolicious::Plugin::DefaultHelpers. This was a wrapper for Mojo::IOLoop::Delay to automatically set it up for use within a Mojolicious action. It is recommended to migrate to using Mojo::Promise for asynchronous sequencing logic, though you still may need to set render_later, hold a reference to the transaction, and add exception handling code, as the delay helper did.
 
+As an example, this code using the delay helper:
+```
+$c->delay(sub {
+  my $delay = shift;
+  nonblocking_call($delay->begin);
+  nonblocking_call($delay->begin);
+}, sub {
+  my ($delay, $err1, $result1, $err2, $result2) = @_;
+  return $c->reply->exception($err1) if $err1;
+  return $c->reply->exception($err2) if $err2;
+  $c->render(json => [$result1, $result2]);
+});
+```
+
+might be translated to this code using promises:
+```
+use Syntax::Keyword::Try;
+use Mojo::Promise;
+my $tx = $c->render_later->tx;
+my $p1 = Mojo::Promise->new;
+my $p2 = Mojo::Promise->new;
+
+try {
+  do {
+    my $p = $_;
+    nonblocking_call(sub {
+      my ($invocant, $err, $result) = @_;
+      return $p->reject($err) if $err;
+      $p->resolve($result);
+    });
+  } for $p1, $p2;
+} catch {
+  return $c->reply->exception($@);
+}
+
+Mojo::Promise->all($p1, $p2)->then(sub {
+  my ($result1, $result2) = @_;
+  $c->render(json => [$result1, $result2]);
+})->catch(sub { $c->reply->exception(shift); undef $tx });
+```
+
+It's even simpler when using APIs that already return promises:
+```
+use Syntax::Keyword::Try;
+my $tx = $c->render_later->tx;
+try {
+  my $p1 = returns_promise;
+  my $p2 = returns_promise;
+} catch {
+  return $c->reply->exception($@);
+}
+
+Mojo::Promise->all($p1, $p2)->then(sub {
+  my ($result1, $result2) = @_;
+  $c->render(json => [$result1, $result2]);
+})->catch(sub { $c->reply->exception(shift); undef $tx });
+```
+
+
 # Upgrading to Mojolicious 7.87
 ## Cpanel::JSON::XS now used automatically by Mojo::JSON
 Mojo::JSON will now automatically use Cpanel::JSON::XS for better performance when available. It also changed some of its behavior to avoid differences in behavior when Cpanel::JSON::XS is used. The unicode characters U+2028 and U+2029 are no longer escaped, and unblessed references other than scalar/array/hash references will be encoded to null rather than stringified.
