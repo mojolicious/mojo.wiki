@@ -21,23 +21,18 @@ $c->delay(sub {
 might be translated to this code using promises:
 ```
 use Mojo::Promise;
-use Syntax::Keyword::Try;
 my $tx = $c->render_later->tx;
 my $p1 = Mojo::Promise->new;
 my $p2 = Mojo::Promise->new;
 
-try {
-  do {
-    my $p = $_;
-    nonblocking_call(sub {
-      my ($invocant, $err, $result) = @_;
-      return $p->reject($err) if $err;
-      $p->resolve($result);
-    });
-  } for $p1, $p2;
-} catch {
-  return $c->reply->exception($@);
-}
+do {
+  my $p = $_;
+  nonblocking_call(sub {
+    my ($invocant, $err, $result) = @_;
+    return $p->reject($err) if $err;
+    $p->resolve($result);
+  });
+} for $p1, $p2;
 
 Mojo::Promise->all($p1, $p2)->then(sub {
   my ($result1, $result2) = @_;
@@ -48,15 +43,9 @@ Mojo::Promise->all($p1, $p2)->then(sub {
 It's even simpler when using APIs that already return promises:
 ```
 use Mojo::Promise;
-use Syntax::Keyword::Try;
 my $tx = $c->render_later->tx;
-my ($p1, $p2);
-try {
-  $p1 = returns_promise;
-  $p2 = returns_promise;
-} catch {
-  return $c->reply->exception($@);
-}
+my $p1 = returns_promise;
+my $p2 = returns_promise;
 
 Mojo::Promise->all($p1, $p2)->then(sub {
   my ($result1, $result2) = @_;
