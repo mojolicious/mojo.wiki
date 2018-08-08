@@ -2,7 +2,7 @@
 
 # Upgrading to Mojolicious 7.90
 ## Delay helper removed
-The delay helper has been removed from Mojolicious::Plugin::DefaultHelpers. This was a wrapper for Mojo::IOLoop::Delay that was useful within a Mojolicious action. It is recommended to migrate to using Mojo::Promise for asynchronous sequencing logic, though you still may need to set render_later, hold a reference to the transaction, and add an exception handler, as the delay helper did.
+The delay helper has been removed from Mojolicious::Plugin::DefaultHelpers. This was a wrapper for Mojo::IOLoop::Delay that was useful within a Mojolicious action. It is recommended to migrate to using Mojo::Promise for asynchronous sequencing logic, though you still may need to set render_later, hold a reference to the transaction, and add exception handling code, as the delay helper did.
 
 # Upgrading to Mojolicious 7.87
 ## Cpanel::JSON::XS now used automatically by Mojo::JSON
