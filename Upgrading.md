@@ -49,9 +49,10 @@ It's even simpler when using APIs that already return promises:
 ```
 use Syntax::Keyword::Try;
 my $tx = $c->render_later->tx;
+my ($p1, $p2);
 try {
-  my $p1 = returns_promise;
-  my $p2 = returns_promise;
+  $p1 = returns_promise;
+  $p2 = returns_promise;
 } catch {
   return $c->reply->exception($@);
 }
