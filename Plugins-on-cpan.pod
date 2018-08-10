@@ -172,7 +172,11 @@ L<Mojolicious::Plugin::ConsoleLogger> - Mojolicious Log messages in the browser 
 =item * 
 L<Mojolicious::Plugin::DomIdHelper> - Generate DOM IDs and CSS class names from your ORM objects
 
-=item * L<Mojolicious::Plugin::ParamLogger> - Log request parameters	
+=item *
+L<Mojolicious::Plugin::Loco> - Automatically launch a local browser; create easy desktop apps
+
+=item * 
+L<Mojolicious::Plugin::ParamLogger> - Log request parameters	
 
 =item *
 L<Mojolicious::Plugin::Parallol> - Helper for parallel requests
