@@ -107,6 +107,7 @@ benchmark tool
 - [On This Platform](https://onthisplatform.com) - A petitioning site for software ports
 - [Opera](http://opera.com/)
 - [Oracle](http://oracle.com) - Internal applications
+- [Red Hat](https://www.redhat.com)
 - [Perl-Services.de](http://perl-services.de) - Internal applications, Web based applications for Customers, Perlybook
 - [Real Unreal](http://www.real-unreal.info) - Social Game, Social Apps
 - [REG.RU](http://www.reg.ru/) -- Russian domain registrar and hoster. Mojolicious used in some subprojects
