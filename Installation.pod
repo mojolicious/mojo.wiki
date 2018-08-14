@@ -25,9 +25,10 @@ and the Mojolicious framework will be installed.
 
 If you are running Mojolicious on a Red Hat/CentOS based server you might want
 to look for RPM packages. It is available as perl-Mojolicious from EPEL on RHEL 7.
-Please note - only RHEL 6 and 7 have a decent enough Perl to install Mojolicious.
 Make sure to also install the RPM package
 perl-core so that you have a full set of core modules for your Perl installation.
+Please note - only RHEL 6 and 7 come with a decent enough Perl to install Mojolicious.
+You may also consider installing a separate Perl using Perl::Build, perlbrew, or plenv.
 
 
 =head3 PPM repositories for Windows
