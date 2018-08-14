@@ -35,6 +35,10 @@ Galileo: A simple CMS, designed for ease of deployment.
 
 See a live demo at: L<http://galileo-cms.herokuapp.com>
 
+=item * L<https://github.com/yuki-kimoto/gitprep>
+
+A GitHub clone.
+
 =item * L<http://github.com/mbethke/Ashafix>
 
 A Postfixadmin clone.
