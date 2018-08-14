@@ -13,6 +13,10 @@ free to add them.
 
 The Mojo::Pg distribution contains a few very clean and minimalistic example applications.
 
+=item * L<https://github.com/Nordaaker/convos>
+
+Convos is a multiuser chat application that runs in your web browser.
+
 =item * L<https://github.com/os-autoinst/openQA>
 
 A highly sophisticated testing framework used to create SUSE and Red Hat Linux distributions.
