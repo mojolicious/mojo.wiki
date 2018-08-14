@@ -24,9 +24,9 @@ and the Mojolicious framework will be installed.
 =head3 RPM for RHEL/CentOS 6/7
 
 If you are running Mojolicious on a Red Hat/CentOS based server you might want
-to look for RPM packages. The pkgbox repository provides RPM packages for RHEL
-based installations. Please note - only RHEL 6 and 7 will be supported as RHEL 5 is
-lacking a decent version of Perl. Make sure to install the RPM package
+to look for RPM packages. It is available as perl-Mojolicious from EPEL on RHEL 7.
+Please note - only RHEL 6 and 7 have a decent enough Perl to install Mojolicious.
+Make sure to also install the RPM package
 perl-core so that you have a full set of core modules for your Perl installation.
 
 
