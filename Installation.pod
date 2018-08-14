@@ -13,7 +13,7 @@ You can also install specified version of Mojolicious
 
 =head2 CPAN client
 
-If you want to install Mojolicious from the shell you can run the command
+If you want to install Mojolicious from the CPAN shell you can run the command
 
   $ cpan Mojolicious
 
@@ -21,14 +21,13 @@ and the Mojolicious framework will be installed.
 
 =head2 Repositories
 
-=head3 RPM for RHEL/CentOS 6
+=head3 RPM for RHEL/CentOS 6/7
 
 If you are running Mojolicious on a Red Hat/CentOS based server you might want
 to look for RPM packages. The pkgbox repository provides RPM packages for RHEL
-based installations. Please note - only RHEL 6 will be supported as RHEL 5 is
-lacking a decent version of Perl. Make sure to install the RPM packages
-perl-Digest-SHA and perl-Time-HiRes as they are not included inside the Perl
-package in RedHat 6.
+based installations. Please note - only RHEL 6 and 7 will be supported as RHEL 5 is
+lacking a decent version of Perl. Make sure to install the RPM package
+perl-core so that you have a full set of core modules for your Perl installation.
 
 
 =head3 PPM repositories for Windows
