@@ -128,4 +128,4 @@ If you are interested in helping out with the Mojolicious project, please take s
 
 ### Swag
 
-We have many different [T-Shirts](https://shop.spreadshirt.com/kraih/) and [Stickers](https://www.stickermule.com/user/1070707933/stickers) for you to choose from.
+We have different [T-Shirts and other merchandise](https://shop.spreadshirt.com/kraih/) for you to choose from.
