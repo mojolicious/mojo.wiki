@@ -111,7 +111,7 @@ And [[here is a tiny project|https://github.com/kberov/ctags]] for extending Exu
 ### Support
 * Official [[Homepage|http://mojolicio.us/]]
 * Official [[Mailing-List|http://groups.google.com/group/mojolicious?pli=1]]
-* IRC-Channel [#mojo on irc.perl.org](irc://irc.perl.org/#mojo)
+* IRC-Channel [#mojo on irc.freenode.net](irc://irc.freenode.net/#mojo)
 * [[Twitter|http://twitter.com/kraih]] account of the main developer
 * [[CPAN|http://search.cpan.org/dist/Mojo/]]
 
@@ -120,7 +120,7 @@ And [[here is a tiny project|https://github.com/kberov/ctags]] for extending Exu
 * [Chinese](http://mojo.php-oa.com/)
 
 ### Contribution
-If you are interested in helping out with the Mojolicious project, please take some time to review the [[contribution guidelines|http://mojolicio.us/perldoc/Mojolicious/Guides/Contributing]]. You can submit bug reports, patches, and feature requests through the project's [[GitHub repository|Fork on github]]. If you are planning to contribute a new feature, it's a good idea to discuss it in the [IRC channel](irc://irc.perl.org/#mojo) before you start coding!
+If you are interested in helping out with the Mojolicious project, please take some time to review the [[contribution guidelines|http://mojolicio.us/perldoc/Mojolicious/Guides/Contributing]]. You can submit bug reports, patches, and feature requests through the project's [[GitHub repository|Fork on github]]. If you are planning to contribute a new feature, it's a good idea to discuss it in the [IRC channel](irc://irc.freenode.net/#mojo) before you start coding!
 
 ### Donations
 
