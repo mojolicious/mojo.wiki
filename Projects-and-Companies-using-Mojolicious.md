@@ -7,6 +7,8 @@
 - [AlertaSubastas](http://alertasubastas.com/) - Aggregator of public spanish auctions
 - [ASKA BBS(Mojolicious version)](https://github.com/yuki-kimoto/kent-aska-mojo) - BBS application which can be run by CGI and embdded web server.
 - [Bootylite](https://github.com/memowe/bootylite) - A simple file based blog
+- [Bot Status](https://github.com/openSUSE/bot-status) - RabbitMQ Status Dashboard
+- [Build Check Statistics](https://github.com/openSUSE/build-check-statistics) - Build check statistics for OBS
 - [Contenticious](http://memowe.github.com/contenticious) - a very simple but user-friendly file based "CMS"
 - [Convos](http://convos.by) - Convos is the simplest way to use IRC
 - [D2P2](http://d2p2.pro) - A bioinformatics database resource providing disordered protein predictions. ([source](https://github.com/MattOates/d2p2.pro))
@@ -36,6 +38,7 @@ benchmark tool
 - [Mojolicio.us](http://mojolicio.us) - Mojolicious Framework Website
 - [mojolicious stream upload](https://github.com/iakuf/mojolicious-stream-upload) - Large files all platforms "breakpoint resume" upload project
 - [MYDLjE](https://github.com/kberov/MYDLjE) - Lightweight Content Management Framework
+- [openQA](https://github.com/os-autoinst/openQA) - Testing framework
 - [Perlybook](http://perlybook.org) - CPAN module documentation as ebooks
 - [Perl Tweet Time Line News(Japanese)](http://perltweetjp.info/) - The web site to see Perl news posted to twitter
 - [PerlModules.net](https://www.perlmodules.net/) - Track changes to your favorite Perl modules
