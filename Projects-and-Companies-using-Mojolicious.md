@@ -88,7 +88,7 @@ benchmark tool
 - [Jobindex](http://www.jobindex.dk)
 - [Jobbsafari Norway](http://www.jobbsafari.no)
 - [Jobbsafari Sweden](http://www.jobbsafari.se)
-- [Joyent](https://www.joyent.com)
+- [Joyent](https://www.joyent.com) - Datacenter build and management service
 - [Keukens.NL](http://www.keukens.nl)
 - [KulturIT](http://www.kulturit.no) - uses Mojolicious for several applications including their [Digital Museum](http://www.digitaltmuseum.no/) search engine
 - [Linode](http://www.linode.com) - Virtual Server provider that uses Mojolicious internally
