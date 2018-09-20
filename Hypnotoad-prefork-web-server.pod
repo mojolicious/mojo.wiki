@@ -1,6 +1,6 @@
 =head1 Hypnotoad Prefork Web Server
 
-L<Mojo::Server::Hypnotoad> is built-in prefork web server in production
+L<Mojo::Server::Hypnotoad> is a built-in prefork web server in production
 environment.  C<hypnotoad> is command line interface to run Mojolicious
 application by L<Mojo::Server::Hypnotoad>.
 
