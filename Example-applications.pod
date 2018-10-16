@@ -48,12 +48,6 @@ A Postfixadmin clone.
 A working protopype of a RESTful service for notes management
 
 
-=item * L<http://github.com/kberov/MYDLjE>
-
-Example monolithic still extensible Content Management System - abandonned, 
-see L<Ado|https://github.com/kberov/Ado>
-
-
 =item * L<https://github.com/plu/github-meets-cpan>
 
 Mashup between Github and MetaCPAN: L<http://www.github-meets-cpan.com>
@@ -69,11 +63,6 @@ Bkmrx: open source social bookmarking site based on Mojolicious & MongoDB
 =item * L<https://github.com/mugifly/mojo_template>
 
 mojo_template: Templates for quick web development, with perl + Mojolicious.
-
-=item * L<https://github.com/kberov/Ado>
-
-Ado: a framework for web projects that adds some expected features like
-Digest Login Form, SQLite database, MarkdownRenderer, Routes plugin, Semantic UI, minimal dependencies. Extending Ado is easy with Mojolicious and Ado-specific plugins. Available on CPAN.
 
 =item * L<https://git.framasoft.org/luc/lstu>
 
@@ -96,6 +85,12 @@ L<Alambic|http://castalia.camp/alambic> is an open-source platform and service f
 =item * L<https://github.com/vikin91/BibSpace>
 
 L<BibSpace|https://blog.hex64.com/bibspace-online-bibtex-publications-management-software-for-authors-and-research-groups/> is an open-source system for online management of bibtex publications for authors and research groups. It is built on Mojolicious <3.
+
+=item * L<https://github.com/kberov/Slovo>
+
+Slovo is a simple and extensible Mojolicious CMS.
+Available on L<CPAN|https://metacpan.org/pod/Slovo>.
+Requirements: Perl 5.20, Mojo::SQLite, Mojolicious 8.02 and others.
 
 =back
 
