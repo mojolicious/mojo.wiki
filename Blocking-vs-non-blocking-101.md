@@ -71,6 +71,6 @@ The above pattern is what you'd use to talk to a backend API over HTTP. You can 
 
 -- Courtesy of [[Ben van Staveren|https://github.com/benvanstaveren]]
 
-It's all about the underlying syscalls, [[here|http://www.sal.ksu.edu/faculty/tim/ossg/Device/blocking.html]] 's a pretty decent explanation i just found.
+It's all about the underlying syscalls, [[here|http://faculty.salina.k-state.edu/tim/ossg/Device/blocking.html]] 's a pretty decent explanation i just found.
 
 -- Courtesy of [[Sebastian Riedel|https://github.com/kraih]]
