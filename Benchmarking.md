@@ -36,7 +36,7 @@ And then run it like this: `$ perl /tmp/socket.pl prefork -w 10 -c 1`
 
 And then test it like this: `$ ab -n 3 -c 3 http://127.0.0.1:3000/connect | grep "Time taken for tests"`
 
-And you'll see that the total time for ab to complete the 3 requests was 3 seconds, even tho each request took itself 3 seconds -- that's because there were 10 processes available to handle the 3 connections, leaving plenty more processes for you to hit up the other non-blocking routes.
+And you'll see that the total time for ab to complete the 3 requests was 3 seconds, even though each request took itself 3 seconds -- that's because there were 10 processes available to handle the 3 connections, leaving plenty more processes for you to hit up the other non-blocking routes.
 
 Conversely, run it like this: `$ perl /tmp/socket.pl daemon`
 
