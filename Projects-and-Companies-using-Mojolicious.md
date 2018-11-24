@@ -9,6 +9,7 @@
 - [Bootylite](https://github.com/memowe/bootylite) - A simple file based blog
 - [Bot Status](https://github.com/openSUSE/bot-status) - RabbitMQ Status Dashboard
 - [Build Check Statistics](https://github.com/openSUSE/build-check-statistics) - Build check statistics for OBS
+- [Cavil](https://github.com/openSUSE/cavil) - Legal review system for Linux distributions
 - [Contenticious](http://memowe.github.com/contenticious) - a very simple but user-friendly file based "CMS"
 - [Convos](http://convos.by) - Convos is the simplest way to use IRC
 - [D2P2](http://d2p2.pro) - A bioinformatics database resource providing disordered protein predictions. ([source](https://github.com/MattOates/d2p2.pro))
