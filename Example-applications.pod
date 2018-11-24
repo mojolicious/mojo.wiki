@@ -21,6 +21,10 @@ Convos is a multiuser chat application that runs in your web browser.
 
 A highly sophisticated testing framework used to create SUSE and Red Hat Linux distributions.
 
+=item * L<https://github.com/openSUSE/cavil>
+
+A legal review system used to create SUSE Linux distributions
+
 =item * L<https://github.com/openSUSE/build-check-statistics>
 
 A web application collecting and displaying rpmlint statistics for SUSE Linux distributions.
