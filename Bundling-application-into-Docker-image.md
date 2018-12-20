@@ -35,7 +35,7 @@ cpanfile
 
 Examples of using docker-compose:
 
-When you need to quicky delpoy your current source code (assuming that appropriate docker image contains all needed perl modules):
+When you need to quickly deploy your current source code (assuming that appropriate docker image contains all needed perl modules):
 
 
 ```yml
