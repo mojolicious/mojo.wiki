@@ -68,15 +68,25 @@ Bkmrx: open source social bookmarking site based on Mojolicious & MongoDB
 
 mojo_template: Templates for quick web development, with perl + Mojolicious.
 
-=item * L<https://git.framasoft.org/luc/lstu>
+=item * L<https://framagit.org/fiat-tux/hat-softwares/lstu>
 
 Lstu: open source URL shortener service  
 see L<https://lstu.fr>
 
-=item * L<https://git.framasoft.org/luc/lutim>
+=item * L<https://framagit.org/fiat-tux/hat-softwares/lutim>
 
 Lutim: Image hosting service  
 see L<https://lut.im>
+
+=item * L<https://framagit.org/fiat-tux/hat-softwares/lufi>
+
+Lufi: End-to-end encrypted files sharing service.
+see L<https://demo.lufi.io>
+
+=item * L<https://framagit.org/fiat-tux/hat-softwares/dolomon>
+
+Dolomon: Simple statistics on links (can be used to have statistics of visits on a web site)
+see L<https://framaclic.org>
 
 =item * L<https://octalfutures.com>
 
