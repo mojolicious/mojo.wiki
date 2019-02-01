@@ -23,7 +23,7 @@ The built-in `test` command has been removed. Use the standard [prove](https://p
 The expect_close attribute was removed from Mojo::Content in order to support requesting from certain exotic websites. See [this GitHub issue](https://github.com/mojolicious/mojo/issues/1248) stemming from [this mailing list thread](https://groups.google.com/d/topic/mojolicious/l8h8BEM0lwA/discussion).
 
 ## error and finish events removed from Mojo::IOLoop::Delay
-In order to better integrate Delay objects as a Promises/A+ implementation, these events were removed. It's recommended to convert Delay-using code to use Mojo::Promise directly, which can attach success and error handlers using `then` and `catch`.
+In order to better integrate Delay objects as a Mojo::Promise subclass, these events were removed. It's recommended to convert Delay-using code to use Mojo::Promise directly, which can attach success and error handlers using `then` and `catch`.
 
 ## Author commands moved to Author:: namespace
 The built-in commands `cpanify`, `generate`, `inflate`, and the `generate` sub-commands were moved to the new `Mojolicious::Command::Author::` namespace from `Mojolicious::Command::`. This reflects their nature as commands useful for authors using Mojolicious, and not generally for applications developed in Mojolicious.
