@@ -1,5 +1,17 @@
 **NOTE:** This community-maintained page may be out-of-date and should not be solely relied upon for completeness. If you find missing information or discrepancies you are welcome to edit this document or [discuss it with us](https://mojolicious.org/perldoc#SUPPORT).
 
+# Upgrading to Mojolicious 8.12
+## Mojolicious::Plugin::PODRenderer removed
+This plugin was removed so that it could be maintained separately from Mojolicious for the [Mojolicious website](https://www.mojolicious.org). A stripped down fork is available from CPAN as [Mojolicious::Plugin::PODViewer](https://metacpan.org/pod/Mojolicious::Plugin::PODViewer).
+
+## mojo_lib_dir method removed from Mojo::Home
+The mojo_lib_dir method finds the directory which Mojolicious has been installed to, which all Mojolicious modules can find directly using Mojo::File, so it was unnecessary. If you need to find the directory where Mojolicious was installed for some reason, you can check `%INC` as follows:
+
+```
+use Mojo::File 'path';
+my $lib_dir = path($INC{'Mojolicious.pm'})->dirname;
+```
+
 # Upgrading to Mojolicious 8.0
 ## Mojo::URL query method hash and array references swapped
 The `query` method of Mojo::URL can take a hash or array reference to modify how it will update the URL's query component. Now, a hash reference will merge into the existing query, and an array reference will append to the end of the query, preserving order. The behavior was previously the reverse, so appending did not preserve order.
