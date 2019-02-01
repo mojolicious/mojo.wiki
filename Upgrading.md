@@ -9,7 +9,7 @@ The mojo_lib_dir method finds the directory which Mojolicious has been installed
 
 ```
 use Mojo::File 'path';
-my $lib_dir = path($INC{'Mojolicious.pm'})->dirname;
+my $lib_dir = path($INC{'Mojo/File.pm'})->dirname->dirname;
 ```
 
 # Upgrading to Mojolicious 8.0
