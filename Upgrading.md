@@ -1,5 +1,21 @@
 **NOTE:** This community-maintained page may be out-of-date and should not be solely relied upon for completeness. If you find missing information or discrepancies you are welcome to edit this document or [discuss it with us](https://mojolicious.org/perldoc#SUPPORT).
 
+# Upgrading to Mojolicious 8.0
+## Mojo::URL query method hash and array references swapped
+The `query` method of Mojo::URL can take a hash or array reference to modify how it will update the URL's query component. Now, a hash reference will merge into the existing query, and an array reference will append to the end of the query, preserving order. The behavior was previously the reverse, so appending did not preserve order.
+
+## test command removed
+The built-in `test` command has been removed. Use the standard [prove](https://perldoc.pl/prove) tool directly to test your application, the `-l` option will allow modules from the `lib` directory to be loaded and the `-r` option will run all `.t` files recursively: `prove -lr t/`
+
+## expect_close attribute removed from Mojo::Content
+The expect_close attribute was removed from Mojo::Content in order to support requesting from certain exotic websites. See [this GitHub issue](https://github.com/mojolicious/mojo/issues/1248) stemming from [this mailing list thread](https://groups.google.com/d/topic/mojolicious/l8h8BEM0lwA/discussion).
+
+## error and finish events removed from Mojo::IOLoop::Delay
+In order to better integrate Delay objects as a Promises/A+ implementation, these events were removed. It's recommended to convert Delay-using code to use Mojo::Promise directly, which can attach success and error handlers using `then` and `catch`.
+
+## Author commands moved to Author:: namespace
+The built-in commands `cpanify`, `generate`, `inflate`, and the `generate` sub-commands were moved to the new Mojolicious::Command::Author:: namespace from Mojolicious::Command::. This reflects their nature as commands useful for authors using Mojolicious, and not generally for applications developed in Mojolicious.
+
 # Upgrading to Mojolicious 7.90
 ## Delay helper removed
 The delay helper has been removed from Mojolicious::Plugin::DefaultHelpers. This was a wrapper for Mojo::IOLoop::Delay to automatically set it up for use within a Mojolicious action. It is recommended to migrate to using Mojo::Promise for asynchronous sequencing logic, though you still may need to set render_later, hold a reference to the transaction, and add exception handling code, as the delay helper did.
