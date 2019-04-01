@@ -52,7 +52,6 @@ benchmark tool
 - [Tubdio](http://tubdio.com) - Online music player based on YouTube videos
 - [TVS](https://github.com/thoughtpivot/tvs) - An auto-syndicated news portal created by Thoughtpivot, and the code behind televisionsuicide.com
 - [Tweetylicious](https://github.com/garu/tweetylicious) - a Twitter-like microblogging app in just one file
-- [Twittie](http://twittie.com) - a full-featured relationship manager for Twitter with focus on location
 - [VPNsw](http://wiki.unix7.org/vpnsw) - OpenVPN start-stop and detail network information tool
 - [VAM](http://wiki.unix7.org/perl/vam) - OpenVPN account manager and helper
 - [World of Tanks Replays](http://www.wot-replays.org) - A World of Tanks replay hosting site powered entirely by Mojolicious
