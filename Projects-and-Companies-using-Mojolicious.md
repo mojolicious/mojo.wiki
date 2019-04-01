@@ -56,6 +56,7 @@ benchmark tool
 - [VAM](http://wiki.unix7.org/perl/vam) - OpenVPN account manager and helper
 - [World of Tanks Replays](http://www.wot-replays.org) - A World of Tanks replay hosting site powered entirely by Mojolicious
 - [WebDBViewer](http://perlcodesample.sakura.ne.jp/webdbviewer-site) - Database viewer to see database information on web browser, MySQL and SQLite([Repository](https://github.com/yuki-kimoto/webdbviewer))
+- [Working Dreamers](https://www.workingdreamers.com) - Social Empowerment Platform
 - [XGR](http://galahad.well.ox.ac.uk/XGR) - eXploring Genomic Relations for enhanced interpretation
 - [XTaTIK](http://xtatik.org/) - Rapid-Deployment, Multi-Website eCommerce System
 
@@ -75,6 +76,7 @@ benchmark tool
 - [BetterServers](http://www.betterservers.com)
 - [Bivee](http://bivee.com.br)
 - [Bokete](http://bokete.jp)
+- [Bright Future](https://brightfuture.agency) - Digital Agency
 - [Brown Bear Software](http://www.brownbearsw.com) - Internal tools
 - [Check-Host](http://check-host.net) - Website Monitoring and DNS Tools
 - [Companies House](http://www.companieshouse.gov.uk/)
@@ -82,7 +84,6 @@ benchmark tool
 - [DJMania.es](http://djmania.es) - Online shop
 - [Endurance](http://endurance.com/) - Micro Services
 - [Etnogenez](http://www.etnogenez.ru/) - Russian Literary Series
-- [Foture](http://www.foture.net) - Social Media solutions and consulting
 - [Frodio](http://frodio.com) - Social Radio System
 - [Heise](http://www.heise.de)
 - [IBM](http://ibm.com)
