@@ -40,7 +40,7 @@ So you can write it like below.
 
 Then, starting the server,
 
-    % perl app.pl --daemon
+    % perl app.pl daemon
 
 C<ws://localhost:3000/echo> is the end point of websocket. The callback passed
 to C<receive_message()> will be kicked on every event from client-side. Other
