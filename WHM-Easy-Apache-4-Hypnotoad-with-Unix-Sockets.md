@@ -7,7 +7,7 @@ Configuring the customisation of the Virtual Host proxy can also be done through
 
 ## Configure the user-space mojo application to listen on a unix socket file.
 
-    $PATH_TO_UNIX_SOCKET_FILE = "/home/cpanel_username/my.sock";
+    $PATH_TO_UNIX_SOCKET_FILE = "%2Fhome%2Fcpanel_username%2Fmy.sock";
     app->config(
       hypnotoad => {
         listen => ["http+unix:$PATH_TO_UNIX_SOCKET_FILE"],
