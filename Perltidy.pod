@@ -33,14 +33,20 @@ different F<.perltidyrc> file using the option C<< -pro=<filepath> >>.
 
 =item *
 
-Tidy your sources to new files with the extension F<.tdy>: C<< perltidy <sourcefile(s)> >>
+Tidy your sources to new files with the extension F<.tdy>:
+
+  perltidy <sourcefile(s)>
 
 =item *
 
-Tidy your sources in place and back up changed files with the extension F<.bak>: C<< perltidy -b <sourcefile(s)> >>
+Tidy your sources in place and back up changed files with the extension F<.bak>:
+
+  perltidy -b <sourcefile(s)>
 
 =item *
 
-Tidy your sources in place and remove the backup files if successful: C<< perltidy -b -bext=/ <sourcefile(s)> >>
+Tidy your sources in place and remove the backup files if successful:
+
+  perltidy -b -bext=/ <sourcefile(s)>
 
 =back
