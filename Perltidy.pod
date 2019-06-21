@@ -1,0 +1,46 @@
+=head2 Perl::Tidy to the rescue
+
+Keeping code well formatted is not vital, however, it reduces the cost of
+maintenance and it raises acceptance among co-workers. Whenever someone looks
+into code snippets which vary all over the place the results are unpredictable.
+There are reasonable tools on the market which test your code and format it.
+
+A common one is the Perl module L<Perl::Tidy>. It lets you specify the
+way your code is being formatted by using a configuration file named
+F<.perltidyrc>. The Mojolicious GitHub repository has a nice L<.perltidyrc|http://github.com/mojolicious/mojo/raw/master/.perltidyrc>
+included, which should be used to format any
+L<contributions to Mojolicious projects|Mojolicious::Guides::Contributing>,
+and you can also use it for your own code.
+
+=over 2
+
+=item *
+
+Install Perl::Tidy (easiest way: C<cpanm Perl::Tidy>)
+
+=item *
+
+Download the F<.perltidyrc> file from the Mojolicious repo and install it inside
+your home directory.
+
+    wget -O ~/.perltidyrc http://github.com/mojolicious/mojo/raw/master/.perltidyrc
+
+=item *
+
+C<perltidy> will start with F<.perltidyrc> in the current directory if it exists, and otherwise
+F<~/.perltidyrc>, and append any further options given on the command line. You can use a
+different F<.perltidyrc> file using the option C<< -pro=<filepath> >>.
+
+=item *
+
+Tidy your sources to new files with the extension F<.tdy>: C<< perltidy <sourcefile(s)> >>
+
+=item *
+
+Tidy your sources in place and back up changed files with the extension F<.bak>: C<< perltidy -b <sourcefile(s)> >>
+
+=item *
+
+Tidy your sources in place and remove the backup files if successful: C<< perltidy -b -bext=/ <sourcefile(s)> >>
+
+=back
