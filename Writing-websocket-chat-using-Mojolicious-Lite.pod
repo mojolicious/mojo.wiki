@@ -50,8 +50,8 @@ offhandedness.
 =head2 The code of websocket chat sample
 
 The following is the chat I made as a sample. C</> returns HTML chat page.
-C</echo> is the websocket endpoint. When it recieves a message, it sends the time
-and the recieved message to all connected clients.
+C</echo> is the websocket endpoint. When it receives a message, it sends the time
+and the received message to all connected clients.
 
 
     #!/usr/bin/env perl
