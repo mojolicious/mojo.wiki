@@ -25,7 +25,7 @@ Previously, examples showed that you could control the Mojo::IOLoop using the EV
 
 # Upgrading to Mojolicious 8.14
 ## Mojo::Promise finally method no longer receives values
-The `finally` method appends a callback to be called when the promise is fulfilled or rejected, and used to receive the fulfillment result or rejection reason, which is not done in the JavaScript Promises API. It no longer receives these results, as the `then` or `catch` methods should be used to chain result-aware callbacks.
+The `finally` method appends a callback to be called when the promise is fulfilled or rejected, and used to receive the fulfillment result or rejection reason. It no longer receives these results as the corresponding function in the JavaScript Promises API does not, and the `then` or `catch` methods should be used to chain result-aware callbacks.
 
 # Upgrading to Mojolicious 8.12
 ## Mojolicious::Plugin::PODRenderer removed
