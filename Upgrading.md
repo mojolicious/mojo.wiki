@@ -5,7 +5,7 @@
 If a content type is not specified or implied for a response, such as when using `$c->render(data => $data)`, the default is now `application/octet-stream` instead of text. This avoids issues where a browser would attempt to render an unspecified binary file response as text. By manually setting the content type in such cases you can avoid relying on the default:
 
 ```
-$c->res->content_type('text/plain;charset=UTF-8');
+$c->res->headers->content_type('text/plain;charset=UTF-8');
 $c->render(data => $bytes);
 ```
 
