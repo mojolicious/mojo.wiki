@@ -1,5 +1,32 @@
 **NOTE:** This community-maintained page may be out-of-date and should not be solely relied upon for completeness. If you find missing information or discrepancies you are welcome to edit this document or [discuss it with us](https://mojolicious.org/perldoc#SUPPORT).
 
+# Upgrading to Mojolicious 8.27
+## The default content type is now application/octet-stream
+If a content type is not specified or implied for a response, such as when using `$c->render(data => $data)`, the default is now `application/octet-stream` instead of text. This avoids issues where a browser would attempt to render an unspecified binary file response as text. By manually setting the content type in such cases you can avoid relying on the default:
+
+```
+$c->res->content_type('text/plain;charset=UTF-8');
+$c->render(data => $bytes);
+```
+
+# Upgrading to Mojolicious 8.26
+## slice method removed from Mojo::Collection
+The `slice` method was removed from Mojo::Collection, for most cases it was used for the new `head` and `tail` methods are more useful, and in other cases you can use standard array slicing on the collection object.
+
+```
+use Mojo::Collection 'c';
+my $c = c(1..10);
+my $first_five = $c->head(5);
+my $odds = c(@$c[1,3,5,7,9]);
+```
+
+## Mojo::Reactor::EV should no longer be controlled externally
+It was previously shown that you could control the Mojo::IOLoop using the Mojo::Reactor::EV backend using the EV functions such as `EV::run`. This is no longer supported, as the Mojo::Reactor must control the running state of the loop in order to properly reset after forking, such as in `Mojo::IOLoop->subprocess`. The loop should always be started and stopped through Mojo::IOLoop, Mojo::Promise, Future::Mojo, or similar.
+
+# Upgrading to Mojolicious 8.14
+## Mojo::Promise finally method no longer receives values
+The `finally` method appends a callback to be called when the promise is fulfilled or rejected, and used to receive the fulfillment result or rejection reason, which is not done in the JavaScript Promises API. It no longer receives these results, as the `then` or `catch` methods should be used to chain result-aware callbacks.
+
 # Upgrading to Mojolicious 8.12
 ## Mojolicious::Plugin::PODRenderer removed
 This plugin was removed so that it could be maintained separately from Mojolicious for the [Mojolicious website](https://www.mojolicious.org). A stripped down fork is available from CPAN as [Mojolicious::Plugin::PODViewer](https://metacpan.org/pod/Mojolicious::Plugin::PODViewer).
