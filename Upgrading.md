@@ -11,7 +11,7 @@ $c->render(data => $bytes);
 
 # Upgrading to Mojolicious 8.26
 ## slice method removed from Mojo::Collection
-The `slice` method was removed from Mojo::Collection, for most cases it was used for the new `head` and `tail` methods are more useful, and in other cases you can use standard array slicing on the collection object.
+The `slice` method was removed from Mojo::Collection, for most cases the new `head` and `tail` methods are more useful, and in other cases you can use standard array slicing on the collection object.
 
 ```
 use Mojo::Collection 'c';
