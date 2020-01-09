@@ -108,6 +108,15 @@ Mojo::Promise->all($p1, $p2)->then(sub {
 })->catch(sub { $c->reply->exception(shift); undef $tx });
 ```
 
+# Upgrading to Mojolicious 7.88
+## Placeholder quoting changed from () to <>
+Route placeholders can be quoted to disambiguate them from surrounding text, make the colon prefix optional, and support [placeholder types](https://metacpan.org/pod/Mojolicious::Guides::Routing#Placeholder-types). The quote characters used to be parentheses and have been changed to chevrons.
+
+```
+get '/foo(bar)baz';
+# should now be
+get '/foo<bar>baz';
+```
 
 # Upgrading to Mojolicious 7.87
 ## Cpanel::JSON::XS now used automatically by Mojo::JSON
