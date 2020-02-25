@@ -5,6 +5,7 @@ Dockerfile
 	MAINTAINER Mojolicious
 
 	COPY cpanfile /
+        # What should go into this? What's its meaning?
 	ENV EV_EXTRA_DEFS -DEV_NO_ATFORK
 
 	RUN apk update && \
