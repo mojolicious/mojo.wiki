@@ -106,7 +106,7 @@ Slovo is a simple and extensible Mojolicious CMS.
 Available on L<CPAN|https://metacpan.org/pod/Slovo>.
 Requirements: Perl 5.20, Mojo::SQLite, Mojolicious 8.02 and others.
 
-=item * L<https://github.com/jhthorsen/app-mojopaste >
+=item * L<https://github.com/jhthorsen/app-mojopaste>
 
 C<App::mojopaste> is a pastebin application. 
 
