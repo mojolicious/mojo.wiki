@@ -168,7 +168,7 @@ In shared environments with more than one VirtualHost using ``mod_perl`` ``PerlO
       </Perl>
 
       <Location />
-        SetHandler perl-script
+        SetHandler modperl
         PerlResponseHandler Plack::Handler::Apache2
         PerlSetVar psgi_app /home/sri/myapp/script/myapp
       </Location>
