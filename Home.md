@@ -125,7 +125,7 @@ If you are interested in helping out with the Mojolicious project, please take s
 
 ### Donations
 
-[Support](http://mojolicious.org/perldoc/Mojolicious/Guides/Contributing#DONATIONS) the ongoing development of Mojolicious.
+Donations are no longer taken, but you are welcone to [support](http://mojolicious.org/perldoc/Mojolicious/Guides/Contributing#DONATIONS) the ongoing development of Mojolicious with your [[contributions|http://mojolicio.us/perldoc/Mojolicious/Guides/Contributing]].
 
 ### Swag
 
