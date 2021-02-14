@@ -30,7 +30,7 @@ Various cleanups have been made to the routing methods provided by `Mojolicious:
 ## Consolidated socket and TLS options
 Rather than individually handling different socket and TLS options, these have been consolidated into single options which are passed directly to the underlying `IO::Socket::IP` or `IO::Socket::SSL` object.
 
-* The `local_address` attribute for `Mojo::UserAgent` and option for `Mojo::IOLoop->client` has been replaced by a `socket_options` hashref attribute and option which takes arbitrary `IO::Socket::IP` arguments, including `LocalAddr` as previously set by `local_address`.
+* The `local_address` attribute for `Mojo::UserAgent` and option for `Mojo::IOLoop->client` has been replaced by a `socket_options` hashref attribute and option which takes arbitrary [IO::Socket::IP](https://perldoc.perl.org/IO::Socket::IP) arguments, including `LocalAddr` as previously set by `local_address`.
 
 ```
 # instead of $ua->local_address('127.0.0.1');
@@ -40,7 +40,7 @@ $ua->socket_options({LocalAddr => '127.0.0.1'});
 $loop->client(socket_options => {LocalAddr => '127.0.0.1'}, ...);
 ```
 
-* The `tls_ciphers`, `tls_protocols`, `tls_verify`, and `tls_version` options have been replaced by a `tls_options` hashref of arbitrary `IO::Socket::SSL` options in `Mojo::IOLoop->client` and `Mojo::IOLoop->server`, as well as in the underlying `Mojo::IOLoop::TLS->negotiate` method.
+* The `tls_ciphers`, `tls_protocols`, `tls_verify`, and `tls_version` options have been replaced by a `tls_options` hashref of arbitrary [IO::Socket::SSL](https://metacpan.org/pod/IO::Socket::SSL) options in `Mojo::IOLoop->client` and `Mojo::IOLoop->server`, as well as in the underlying `Mojo::IOLoop::TLS->negotiate` method.
 
 ```
 # instead of $loop->client(tls_protocols => $protocols, tls_verify => 0, ...);
