@@ -1,5 +1,94 @@
 **NOTE:** This community-maintained page may be out-of-date and should not be solely relied upon for completeness. If you find missing information or discrepancies you are welcome to edit this document or [discuss it with us](https://mojolicious.org/perldoc#SUPPORT).
 
+# Upgrading to Mojolicious 9.0
+## Reserved stash values disallowed as route parameters
+[Reserved stash values](https://metacpan.org/pod/Mojolicious::Controller#stash) previously could be set from route parameters directly. This either was used to set `controller` and `action` as a discouraged form of semi-dynamic routing (`/foo/:controller/:action`), or was done accidentally and led to strange behavior and errors (`/foo/:text`). Attempting to use reserved stash value names as parameters now results in an error.
+
+This also means that methods no longer need to be hidden from the router to prevent it from using them as actions, so the `hidden` attribute of `Mojolicious::Routes` has been removed.
+
+Instead of routing to controllers and actions dynamically through route parameters, consider iterating through your controllers and actions explicitly to add such routes, or using a routing schema such as with [Mojolicious::Plugin::OpenAPI](https://metacpan.org/pod/Mojolicious::Plugin::OpenAPI).
+
+## 'plugins' key now recognized by configuration plugins
+The 'plugins' key in a configuration file read by [Mojolicious::Plugin::Config](https://metacpan.org/pod/Mojolicious::Plugin::Config), or the other core config plugins, will now be used to load [deployment specific plugins](https://metacpan.org/pod/Mojolicious::Guides::Cookbook#Deployment-specific-plugins). This means this top-level key is now reserved in configuration and should not be used for other purposes.
+
+## Configuration plugins no longer set 'config' stash value
+[Mojolicious::Plugin::Config](https://metacpan.org/pod/Mojolicious::Plugin::Config) and the other core config plugins used to set the reserved stash value 'config' to the application config, for use in templates as `$config`. This is no longer done and the application config can be accessed via the [config](https://metacpan.org/pod/Mojolicious::Plugin::DefaultHelpers#config) default helper regardless of the use of config plugins. This also means 'config' is no longer a reserved stash value.
+
+## Mojo::IOLoop::Delay spun off to CPAN
+The deprecated [Mojo::IOLoop::Delay](https://metacpan.org/pod/Mojo::IOLoop::Delay) module has been spun off to its own CPAN distribution. This control flow mechanism was a predecessor to promises support in Mojolicious and is no longer necessary.
+
+## Mojo::Transaction->success removed
+The deprecated `success` method of `Mojo::Transaction` has been removed. The `error` and `result` methods should be used to determine whether a request was successful and retrieve its result respectively.
+
+## Routing methods cleanup
+Various cleanups have been made to the routing methods provided by `Mojolicious::Routes::Route`.
+* The `detour` method has been removed. Use `->partial(1)->to(...)` instead, passing the same arguments to `to`.
+* The `route` method has been removed. Use `any` instead.
+* The `over` method has been renamed to `requires`.
+* The `via` method has been renamed to `methods`.
+
+## Consolidated socket and TLS options
+Rather than individually handling different socket and TLS options, these have been consolidated into single options which are passed directly to the underlying `IO::Socket::IP` or `IO::Socket::SSL` object.
+
+* The `local_address` attribute for `Mojo::UserAgent` and option for `Mojo::IOLoop->client` has been replaced by a `socket_options` hashref attribute and option which takes arbitrary `IO::Socket::IP` arguments, including `LocalAddr` as previously set by `local_address`.
+
+```
+# instead of $ua->local_address('127.0.0.1');
+$ua->socket_options({LocalAddr => '127.0.0.1'});
+
+# instead of $loop->client(local_address => '127.0.0.1', ...);
+$loop->client(socket_options => {LocalAddr => '127.0.0.1'}, ...);
+```
+
+* The `tls_ciphers`, `tls_protocols`, `tls_verify`, and `tls_version` options have been replaced by a `tls_options` hashref of arbitrary `IO::Socket::SSL` options in `Mojo::IOLoop->client` and `Mojo::IOLoop->server`, as well as in the underlying `Mojo::IOLoop::TLS->negotiate` method.
+
+```
+# instead of $loop->client(tls_protocols => $protocols, tls_verify => 0, ...);
+$loop->client(tls_options => {SSL_alpn_protocols => $protocols, SSL_verify_mode => 0x00}, ...);
+
+# instead of $loop->server(tls_ciphers => $ciphers, tls_verify => 0, tls_version => $version, ...);
+$loop->server(tls_options => {SSL_cipher_list => $ciphers, SSL_verify_mode => 0x00, SSL_version => $version}, ...);
+```
+
+## Mojo::Log joins messages with a space instead of a newline
+`Mojo::Log` will now join multiple messages passed to a single logging method with a space character instead of a newline, so that contextual logging can pass context as a separate argument.
+
+## Mojo::DOM->all_text now excludes contents of `<script>` and `<style>` tags in HTML mode
+The HTML tags `<script>` and `<style>` contain data which is not intended as text to display. The contents of these tags will no longer be included in `all_text` in HTML mode (the default).
+
+# Upgrading to Mojolicious 8.66
+## Controller classes are now preloaded by default
+The application's controller classes, found within the default controller namespace of `${AppName}::Controller`, are now loaded just after startup of the application by default. This allows their memory to be shared among forked child processes, particularly prefork server workers. The namespaces to preload can be adjusted or cleared during startup via the [preload_namespaces](https://metacpan.org/pod/Mojolicious#preload_namespaces) attribute.
+
+```
+sub startup ($self) {
+  $self->preload_namespaces(['Some::Namespace']);
+}
+```
+
+# Upgrading to Mojolicious 8.50
+## Mojolicious now requires Perl 5.16+
+Mojolicious now requires Perl 5.16 or newer, in order to make use of important features like [unicode_strings](https://perldoc.perl.org/feature#The-'unicode_strings'-feature) and [current_sub](https://perldoc.perl.org/feature#The-'current_sub'-feature). The 5.16 [feature bundle](https://perldoc.perl.org/feature#FEATURE-BUNDLES) -- which includes both of these features as well as `fc`, `unicode_eval`, and `evalbytes` -- is now enabled for any code using `Mojo::Base`, `Mojolicious::Lite`, or `ojo`. It is expected that this requirement will be increased to Perl 5.20 in the future to facilitate usage of [subroutine signatures](https://perldoc.perl.org/perlsub#Signatures) across Mojolicious.
+
+# Upgrading to Mojolicious 8.43
+## Mojo::Promise constructor no longer accepts attribute values
+`Mojo::Promise->new` now only takes an optional coderef similarly to the JavaScript Promise object constructor. The previous behavior of accepting attribute values has been removed, and attributes can instead be set after construction with chained setters.
+
+```
+my $p = Mojo::Promise->new(sub ($resolve, $reject) { ... })->ioloop($loop);
+```
+
+## Mojo::Promise now warns on destruction if rejected without a handler
+Rejected promises disappearing usually indicates a failure to capture or handle error states. Mojo::Promise now warns if this occurs; you can resolve the warning by attaching a `->catch` rejection handler to your promise chain.
+
+# Upgrading to Mojolicious 8.42
+## _method form query parameters are no longer recognized in GET requests
+Since browsers can only submit HTML forms as GET or POST, the `_method` query parameter was previously recognized for GET requests to allow the request to match other route methods. This can be abused and is now only allowed for POST requests.
+
+# Upgrading to Mojolicious 8.34
+## Mojolicious::Validator now validates empty string values
+`Mojolicious::Validator` previously treated empty string form values as if they were not submitted. Now it validates it like any other value. The `not_empty` filter (available from Mojolicious 8.35) can be applied to a validation check for the previous behavior.
+
 # Upgrading to Mojolicious 8.27
 ## The default content type is now application/octet-stream
 If a content type is not specified or implied for a response, such as when using `$c->render(data => $data)`, the default is now `application/octet-stream` instead of text. This avoids issues where a browser would attempt to render an unspecified binary file response as text. By manually setting the content type in such cases you can avoid relying on the default:
