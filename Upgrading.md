@@ -36,18 +36,18 @@ Rather than individually handling different socket and TLS options, these have b
 # instead of $ua->local_address('127.0.0.1');
 $ua->socket_options({LocalAddr => '127.0.0.1'});
 
-# instead of $loop->client(local_address => '127.0.0.1', ...);
-$loop->client(socket_options => {LocalAddr => '127.0.0.1'}, ...);
+# instead of Mojo::IOLoop->client(local_address => '127.0.0.1', ...);
+Mojo::IOLoop->client(socket_options => {LocalAddr => '127.0.0.1'}, ...);
 ```
 
 * The `tls_ciphers`, `tls_protocols`, `tls_verify`, and `tls_version` options have been replaced by a `tls_options` hashref of arbitrary [IO::Socket::SSL](https://metacpan.org/pod/IO::Socket::SSL) options in `Mojo::IOLoop->client` and `Mojo::IOLoop->server`, as well as in the underlying `Mojo::IOLoop::TLS->negotiate` method.
 
 ```
-# instead of $loop->client(tls_protocols => $protocols, tls_verify => 0, ...);
-$loop->client(tls_options => {SSL_alpn_protocols => $protocols, SSL_verify_mode => 0x00}, ...);
+# instead of Mojo::IOLoop->client(tls_protocols => $protocols, tls_verify => 0, ...);
+Mojo::IOLoop->client(tls_options => {SSL_alpn_protocols => $protocols, SSL_verify_mode => 0x00}, ...);
 
-# instead of $loop->server(tls_ciphers => $ciphers, tls_verify => 0, tls_version => $version, ...);
-$loop->server(tls_options => {SSL_cipher_list => $ciphers, SSL_verify_mode => 0x00, SSL_version => $version}, ...);
+# instead of Mojo::IOLoop->server(tls_ciphers => $ciphers, tls_verify => 0, tls_version => $version, ...);
+Mojo::IOLoop->server(tls_options => {SSL_cipher_list => $ciphers, SSL_verify_mode => 0x00, SSL_version => $version}, ...);
 ```
 
 ## Mojo::Log joins messages with a space instead of a newline
