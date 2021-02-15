@@ -14,6 +14,11 @@ The 'plugins' key in a configuration file read by [Mojolicious::Plugin::Config](
 ## Configuration plugins no longer set 'config' stash value
 [Mojolicious::Plugin::Config](https://metacpan.org/pod/Mojolicious::Plugin::Config) and the other core config plugins used to set the reserved stash value 'config' to the application config, for use in templates as `$config`. This is no longer done and the application config can be accessed via the [config](https://metacpan.org/pod/Mojolicious::Plugin::DefaultHelpers#config) default helper regardless of the use of config plugins. This also means 'config' is no longer a reserved stash value.
 
+```
+# in templates, instead of $config->{foo}
+%= config->{foo}
+```
+
 ## Mojo::IOLoop::Delay spun off to CPAN
 The deprecated [Mojo::IOLoop::Delay](https://metacpan.org/pod/Mojo::IOLoop::Delay) module has been spun off to its own CPAN distribution. This control flow mechanism was a predecessor to promises support in Mojolicious and is no longer necessary.
 
