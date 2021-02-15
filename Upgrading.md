@@ -51,7 +51,7 @@ Mojo::IOLoop->server(tls_options => {SSL_cipher_list => $ciphers, SSL_verify_mod
 ```
 
 ## Application log no longer defaults to a log directory if present
-Rather than invisibly logging to files in the application home if a `log` directory happens to exist there, the application log now defaults only to logging to STDERR. A log path can be set explicitly during startup if desired. [Mojo::Log::Role::Clearable](https://metacpan.org/pod/Mojo::Log::Role::Clearable) may be applied to ensure the new path is used even if a filehandle has already been cached for logging.
+Rather than invisibly logging to files in the application home if a `log` directory happens to exist there, the application log now defaults only to logging to STDERR. A log path can be set explicitly during startup if desired. [Mojo::Log::Role::Clearable](https://metacpan.org/pod/Mojo::Log::Role::Clearable) may be applied first to ensure the new path is used even if a filehandle has already been cached for logging.
 
 ```
 # log to application home as before
