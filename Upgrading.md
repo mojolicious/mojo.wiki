@@ -50,6 +50,21 @@ Mojo::IOLoop->client(tls_options => {SSL_alpn_protocols => $protocols, SSL_verif
 Mojo::IOLoop->server(tls_options => {SSL_cipher_list => $ciphers, SSL_verify_mode => 0x00, SSL_version => $version}, ...);
 ```
 
+## Application log no longer defaults to a log directory if present
+Rather than invisibly logging to files in the application home if a `log` directory happens to exist there, the application log now defaults only to logging to STDERR. A log path can be set explicitly during startup if desired. [Mojo::Log::Role::Clearable](https://metacpan.org/pod/Mojo::Log::Role::Clearable) may be applied to ensure the new path is used even if a filehandle has already been cached for logging.
+
+```
+# log to application home as before
+my $mode = $app->mode;
+$app->log->path($app->home->child('log', "$mode.log"));
+
+# log to /var/log
+$app->log->path('/var/log/myapp/myapp.log');
+
+# with Mojo::Log::Role::Clearable installed
+$app->log->with_roles('+Clearable')->path($log_path);
+```
+
 ## Mojo::Log joins messages with a space instead of a newline
 `Mojo::Log` will now join multiple messages passed to a single logging method with a space character instead of a newline, so that contextual logging can pass context as a separate argument.
 
