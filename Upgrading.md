@@ -14,7 +14,7 @@ The 'plugins' key in a configuration file read by [Mojolicious::Plugin::Config](
 ## Configuration plugins no longer set 'config' stash value
 [Mojolicious::Plugin::Config](https://metacpan.org/pod/Mojolicious::Plugin::Config) and the other core config plugins used to set the reserved stash value 'config' to the application config, for use in templates as `$config`. This is no longer done and the application config can be accessed via the [config](https://metacpan.org/pod/Mojolicious::Plugin::DefaultHelpers#config) default helper regardless of the use of config plugins. This also means 'config' is no longer a reserved stash value.
 
-```
+```perl
 # in templates, instead of $config->{foo}
 %= config->{foo}
 ```
@@ -37,7 +37,7 @@ Rather than individually handling different socket and TLS options, these have b
 
 * The `local_address` attribute for `Mojo::UserAgent` and option for `Mojo::IOLoop->client` has been replaced by a `socket_options` hashref attribute and option which takes arbitrary [IO::Socket::IP](https://perldoc.perl.org/IO::Socket::IP) arguments, including `LocalAddr` as previously set by `local_address`.
 
-```
+```perl
 # instead of $ua->local_address('127.0.0.1');
 $ua->socket_options({LocalAddr => '127.0.0.1'});
 
@@ -47,7 +47,7 @@ Mojo::IOLoop->client(socket_options => {LocalAddr => '127.0.0.1'}, ...);
 
 * The `tls_ciphers`, `tls_protocols`, `tls_verify`, and `tls_version` options have been replaced by a `tls_options` hashref of arbitrary [IO::Socket::SSL](https://metacpan.org/pod/IO::Socket::SSL) options in `Mojo::IOLoop->client` and `Mojo::IOLoop->server`, as well as in the underlying `Mojo::IOLoop::TLS->negotiate` method.
 
-```
+```perl
 # instead of Mojo::IOLoop->client(tls_protocols => $protocols, tls_verify => 0, ...);
 Mojo::IOLoop->client(tls_options => {SSL_alpn_protocols => $protocols, SSL_verify_mode => 0x00}, ...);
 
@@ -58,7 +58,7 @@ Mojo::IOLoop->server(tls_options => {SSL_cipher_list => $ciphers, SSL_verify_mod
 ## Application log no longer defaults to a log directory if present
 Rather than invisibly logging to files in the application home if a `log` directory happens to exist there, the application log now defaults only to logging to STDERR. A log path can be set explicitly during startup if desired. [Mojo::Log::Role::Clearable](https://metacpan.org/pod/Mojo::Log::Role::Clearable) may be applied first to ensure the new path is used even if a filehandle has already been cached for logging.
 
-```
+```perl
 # log to application home as before
 my $mode = $app->mode;
 $app->log->path($app->home->child('log', "$mode.log"));
@@ -80,7 +80,7 @@ The HTML tags `<script>` and `<style>` contain data which is not intended as tex
 ## Controller classes are now preloaded by default
 The application's controller classes, found within the default controller namespace of `${AppName}::Controller`, are now loaded just after startup of the application by default. This allows their memory to be shared among forked child processes, particularly prefork server workers. The namespaces to preload can be adjusted or cleared during startup via the [preload_namespaces](https://metacpan.org/pod/Mojolicious#preload_namespaces) attribute.
 
-```
+```perl
 sub startup ($self) {
   $self->preload_namespaces(['Some::Namespace']);
 }
@@ -94,7 +94,7 @@ Mojolicious now requires Perl 5.16 or newer, in order to make use of important f
 ## Mojo::Promise constructor no longer accepts attribute values
 `Mojo::Promise->new` now only takes an optional coderef similarly to the JavaScript Promise object constructor. The previous behavior of accepting attribute values has been removed, and attributes can instead be set after construction with chained setters.
 
-```
+```perl
 my $p = Mojo::Promise->new(sub ($resolve, $reject) { ... })->ioloop($loop);
 ```
 
@@ -113,7 +113,7 @@ Since browsers can only submit HTML forms as GET or POST, the `_method` query pa
 ## The default content type is now application/octet-stream
 If a content type is not specified or implied for a response, such as when using `$c->render(data => $data)`, the default is now `application/octet-stream` instead of text. This avoids issues where a browser would attempt to render an unspecified binary file response as text. By manually setting the content type in such cases you can avoid relying on the default:
 
-```
+```perl
 $c->res->headers->content_type('text/plain;charset=UTF-8');
 $c->render(data => $bytes);
 ```
@@ -122,7 +122,7 @@ $c->render(data => $bytes);
 ## slice method removed from Mojo::Collection
 The `slice` method was removed from Mojo::Collection, for most cases the new `head` and `tail` methods are more useful, and in other cases you can use standard array slicing on the collection object.
 
-```
+```perl
 use Mojo::Collection 'c';
 my $c = c(1..10);
 my $first_five = $c->head(5);
@@ -143,7 +143,7 @@ This plugin was removed so that it could be maintained separately from Mojolicio
 ## mojo_lib_dir method removed from Mojo::Home
 The mojo_lib_dir method finds the directory which Mojolicious has been installed to, which all Mojolicious modules can find directly using Mojo::File, so it was unnecessary. If you need to find the directory where Mojolicious was installed for some reason, you can check `%INC` as follows:
 
-```
+```perl
 use Mojo::File 'path';
 my $lib_dir = path($INC{'Mojo/File.pm'})->dirname->dirname;
 ```
@@ -169,7 +169,7 @@ The built-in commands `cpanify`, `generate`, `inflate`, and the `generate` sub-c
 The delay helper has been removed from Mojolicious::Plugin::DefaultHelpers. This was a wrapper for Mojo::IOLoop::Delay to automatically set it up for use within a Mojolicious action. It is recommended to migrate to using Mojo::Promise for asynchronous sequencing logic, though you still may need to set render_later, hold a reference to the transaction, and add exception handling code, as the delay helper did.
 
 As an example, this code using the delay helper:
-```
+```perl
 $c->delay(sub {
   my $delay = shift;
   nonblocking_call($delay->begin);
@@ -183,7 +183,7 @@ $c->delay(sub {
 ```
 
 might be translated to this code using promises:
-```
+```perl
 use Mojo::Promise;
 my $tx = $c->render_later->tx;
 my $p1 = Mojo::Promise->new;
@@ -205,7 +205,7 @@ Mojo::Promise->all($p1, $p2)->then(sub {
 ```
 
 It's even simpler when using APIs that already return promises:
-```
+```perl
 use Mojo::Promise;
 my $tx = $c->render_later->tx;
 my $p1 = returns_promise;
@@ -221,7 +221,7 @@ Mojo::Promise->all($p1, $p2)->then(sub {
 ## Placeholder quoting changed from () to <>
 Route placeholders can be quoted to disambiguate them from surrounding text, make the colon prefix optional, and support [placeholder types](https://metacpan.org/pod/Mojolicious::Guides::Routing#Placeholder-types). The quote characters used to be parentheses and have been changed to chevrons.
 
-```
+```perl
 get '/foo(bar)baz';
 # should now be
 get '/foo<bar>baz';
