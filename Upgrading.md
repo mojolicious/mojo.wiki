@@ -31,6 +31,9 @@ my $tx = $ua->get('https://example.com');
 if (my $err = $tx->error) {
   die $err->{code} ? "HTTP error: $err->{code} $err->{message}"
     : "Connection error: $err->{message}";
+} else {
+  my $len = $tx->res->headers->content_length;
+  say "Content-Length: $len";
 }
 
 # throw exception on connection errors, custom handling for HTTP errors
@@ -42,7 +45,7 @@ if ($res->is_error) { # 4xx or 5xx
 } elsif ($res->code == 304) {
   say "Not modified";
 } else {
-  my $len = $req->headers->content_length;
+  my $len = $res->headers->content_length;
   say "Content-Length: $len";
 }
 ```
