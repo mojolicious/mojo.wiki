@@ -25,6 +25,28 @@ The deprecated [Mojo::IOLoop::Delay](https://metacpan.org/pod/Mojo::IOLoop::Dela
 ## Mojo::Transaction->success removed
 The deprecated `success` method of `Mojo::Transaction` has been removed. The `error` and `result` methods should be used to determine whether a request was successful and retrieve its result respectively.
 
+```perl
+# throw exception on connection and HTTP errors
+my $tx = $ua->get('https://example.com');
+if (my $err = $tx->error) {
+  die $err->{code} ? "HTTP error: $err->{code} $err->{message}"
+    : "Connection error: $err->{message}";
+}
+
+# throw exception on connection errors, custom handling for HTTP errors
+my $res = $ua->get('https://example.com')->result;
+if ($res->is_error) { # 4xx or 5xx
+  my $code = $res->code;
+  my $message = $res->message;
+  say "HTTP error: $code $message";
+} elsif ($res->code == 304) {
+  say "Not modified";
+} else {
+  my $len = $req->headers->content_length;
+  say "Content-Length: $len";
+}
+```
+
 ## Routing methods cleanup
 Various cleanups have been made to the routing methods provided by `Mojolicious::Routes::Route`.
 * The `detour` method has been removed. Use `->partial(1)->to(...)` instead, passing the same arguments to `to`.
