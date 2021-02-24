@@ -57,6 +57,8 @@ Various cleanups have been made to the routing methods provided by `Mojolicious:
 * The `over` method has been renamed to `requires`.
 * The `via` method has been renamed to `methods`.
 
+Note that if you were using argument passing in the `route` method of the non-reference form for restrictive placeholders like `$r->route('/foo/:id/', id => qr/\d+/);` you will need to update this to the form passing an arrayref when using `->any`: `$r->route('/foo/:id/', [id => qr/\d+/]);`
+
 ## Consolidated socket and TLS options
 Rather than individually handling different socket and TLS options, these have been consolidated into single options which are passed directly to the underlying `IO::Socket::IP` or `IO::Socket::SSL` object.
 
