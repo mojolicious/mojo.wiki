@@ -2,7 +2,7 @@
 
 # Upgrading to Mojolicious 9.11
 ## Format detection disabled by default
-[Formats](https://metacpan.org/pod/Mojolicious::Guides::Routing#Formats) would previously be detected and removed from any request with a file extension, unless disabled for a set of routes with `[format => 0]`. Since Mojolicious now considers failure to find a template for a requested format a server error, this can allow clients to cause excess logging in a production application.
+[Formats](https://metacpan.org/pod/Mojolicious::Guides::Routing#Formats) would previously be detected and removed from any request path with a file extension, unless disabled for a set of routes with `[format => 0]`. Since Mojolicious now considers failure to find a template for a requested format a server error, this can allow clients to cause excess logging in a production application.
 
 This default is now changed so automatic format detection is disabled by default, and can be enabled for a set of routes with `[format => 1]`. Like `[format => 0]`, this will be inherited by nested routes, but this feature is overly magical and may be removed completely in the future.
 
