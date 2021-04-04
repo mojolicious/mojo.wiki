@@ -1,5 +1,24 @@
 **NOTE:** This community-maintained page may be out-of-date and should not be solely relied upon for completeness. If you find missing information or discrepancies you are welcome to edit this document or [discuss it with us](https://mojolicious.org/perldoc#SUPPORT).
 
+# Upgrading to Mojolicious 9.11
+## Format detection disabled by default
+[Formats](https://metacpan.org/pod/Mojolicious::Guides::Routing#Formats) would previously be detected and removed from any request with a file extension, unless disabled for a set of routes with `[format => 0]`. Since Mojolicious now considers failure to find a template for a requested format a server error, this can allow clients to cause excess logging in a production application.
+
+This default is now changed so automatic format detection is disabled by default, and can be enabled for a set of routes with `[format => 1]`. Like `[format => 0]`, this will be inherited by nested routes, but this feature is overly magical and may be removed completely in the future.
+
+```perl
+my $active = $r->any([format => 1]); # automatic format detection enabled in this and nested routes
+$active->get('/foo')->to('Test#first');
+$active->put('/bar')->to('Test#second');
+```
+
+You are encouraged to explicitly declare allowed formats in each route that you want to detect formats from file extensions (these are not inherited). Use the normal mechanism for [optional placeholders](https://metacpan.org/pod/Mojolicious::Guides::Routing#Optional-placeholders) to make the format optional.
+
+```perl
+$r->get('/foo' => [format => ['html', 'json']])->to('bar#yada'); # /foo.html, /foo.json
+$r->get('/foo' => [format => ['html', 'json']])->to('bar#yada', format => undef); # /foo, /foo.html, /foo.json
+```
+
 # Upgrading to Mojolicious 9.0
 ## Reserved stash values disallowed as route parameters
 [Reserved stash values](https://metacpan.org/pod/Mojolicious::Controller#stash) previously could be set from route parameters directly. This either was used to set `controller` and `action` as a discouraged form of semi-dynamic routing (`/foo/:controller/:action`), or was done accidentally and led to strange behavior and errors (`/foo/:text`). Attempting to use reserved stash value names as parameters now results in an error.
