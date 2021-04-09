@@ -12,7 +12,7 @@ $active->get('/foo')->to('Test#first');
 $active->put('/bar')->to('Test#second');
 ```
 
-You are encouraged to explicitly declare allowed formats in each route if you want to use format detection without the magic (these are not inherited). Use the normal mechanism for [optional placeholders](https://metacpan.org/pod/Mojolicious::Guides::Routing#Optional-placeholders) to make the format optional.
+You are encouraged to explicitly declare allowed formats in each route if you want to use format detection without the magic (these are also inherited in Mojolicious 9.16+). Use the normal mechanism for [optional placeholders](https://metacpan.org/pod/Mojolicious::Guides::Routing#Optional-placeholders) to make the format optional.
 
 ```perl
 $r->get('/foo' => [format => ['html', 'json']])->to('bar#yada'); # /foo.html, /foo.json
