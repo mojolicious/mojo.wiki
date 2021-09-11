@@ -88,6 +88,7 @@ benchmark tool
 - [Grant Street Group](https://grantstreet.com) - Online government tax and payment services
 - [Heise](http://www.heise.de)
 - [IBM](http://ibm.com)
+- [IFOP](https://www.ifop.com) - French opinion company
 - [InfoSiftr](http://infosiftr.com)
 - [it-jobbank](https://www.it-jobbank.dk)
 - [Jobindex](http://www.jobindex.dk)
