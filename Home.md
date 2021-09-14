@@ -53,7 +53,7 @@ Mojolicious is database agnostic. You are free to choose the way you want to sto
 * Using [[Redis|Using Redis]] as a key/value store, both blocking and non-blocking.
 
 ### Performance
-Mojolicious has a built-in non-blocking I/O web server, supporting multiple event loops.  If it appears that your app isn't performing well, it's probably because it's blocking somewhere, and this doesn't scale well -- or at all.  For example, a single process daemon that blocks doesn't scale past supporting a single connection and a multi-process preforking server that blocks doesn't scale past _n_ connections.  But make your app not block, and a single process daemon will scale to thousands... imagine what a multi-process preforking server will scale to.  [[Are you ready to redesign your app to be scalable|https://github.com/kraih/mojo/wiki#designing-a-scalable-web-app]]?
+Mojolicious has a built-in non-blocking I/O web server, supporting multiple event loops.  If it appears that your app isn't performing well, it's probably because it's blocking somewhere, and this doesn't scale well -- or at all.  For example, a single process daemon that blocks doesn't scale past supporting a single connection and a multi-process preforking server that blocks doesn't scale past _n_ connections.  But make your app not block, and a single process daemon will scale to thousands... imagine what a multi-process preforking server will scale to.  [[Are you ready to redesign your app to be scalable|https://github.com/mojolicious/mojo/wiki#designing-a-scalable-web-app]]?
 
 ### Designing a scalable web app
 * [[Why? Why? Why??|http://tempi.re/a-mojolicious-non-blocking-web-service-why-]]
