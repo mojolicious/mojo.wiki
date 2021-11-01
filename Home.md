@@ -1,17 +1,17 @@
 # Welcome to the Mojolicious wiki!
 
 These pages contain documentation from users, for users. Become part of the project and contribute new documentation wherever you can.
-Don't forget to check out the [official tutorial and guides](http://mojolicio.us/perldoc) if you haven't already - they may answer most of your questions!
+Don't forget to check out the [official tutorial and guides](https://docs.mojolicious.org/) if you haven't already - they may answer most of your questions!
 
 ## Starting point
 The best point to start on working with Mojolicious is by reading the official [[Mojolicious::Lite tutorial|http://mojolicio.us/perldoc/Mojolicious/Guides/Tutorial]]. If you are new to Perl, see the introduction of the official [[Mojolicious documentation|http://mojolicio.us/perldoc#LEARNING_PERL]].
 
 ### Screencasts
-You should also take a look at the wonderful [[Mojocasts|http://mojocasts.com/e1]] (also [on Vimeo](https://vimeo.com/tempire/videos)), which, while dated, still contain a lot of valuable information. Just watch out for a few things that have changed since the screencasts have been produced.
+You should also take a look at the wonderful [[Mojocasts|https://vimeo.com/tempire/videos]], which, while dated, still contain a lot of valuable information. Just watch out for a few things that have changed since the screencasts have been produced.
 
 * `$self->render_text(...)` has become `$self->render(text => ...)`
 * the relaxed placeholder `/(.foo)` is now `/#foo`
-* the image `http://mojolicio.us/mojolicious-black.png` has been moved to `http://mojolicio.us/mojo/logo-black.png`
+* the image `http://mojolicio.us/mojolicious-black.png` has been replaced by `https://docs.mojolicious.org/mojo/logo-white.png`
 * Twitter changed their API
 * `$ua->post_form(...)` has been replaced with the form generator `$ua->post(... => form => ...)`
 * `app->secret(...)` has been replaced with `app->secrets([...])`
@@ -29,14 +29,14 @@ You should also take a look at the wonderful [[Mojocasts|http://mojocasts.com/e1
 * [[Plugins on CPAN]]
 
 ### Routes
-* Read the official [[Routing Guide|http://mojolicio.us/perldoc/Mojolicious/Guides/Routing]]!
+* Read the official [[Routing Guide|https://docs.mojolicious.org/Mojolicious/Guides/Routing]]!
 * [[Routes for non lite apps]]
 
 ### Controllers
 * [[Request data]] - accessing POST and GET parameters
 
 ### Templates
-* Read the official [[Rendering Guide|http://mojolicio.us/perldoc/Mojolicious/Guides/Rendering]]!
+* Read the official [[Rendering Guide|https://docs.mojolicious.org/Mojolicious/Guides/Rendering]]!
 * [[Working with the templating system]]
 * [[Recipes for templates]]
 * [[Working with helpers]]
@@ -57,7 +57,7 @@ Mojolicious has a built-in non-blocking I/O web server, supporting multiple even
 
 ### Designing a scalable web app
 * [[Why? Why? Why??|http://tempi.re/a-mojolicious-non-blocking-web-service-why-]]
-* Check the [[FAQ|http://mojolicio.us/perldoc/Mojolicious/Guides/FAQ#What-is-the-difference-between-blocking-and-non-blocking-operations]], [[FAQ|http://mojolicio.us/perldoc/Mojolicious/Guides/FAQ#Will-my-code-magically-become-non-blocking-with-Mojolicious]], [[FAQ|http://mojolicio.us/perldoc/Mojolicious/Guides/FAQ#What-is-an-event-loop]]
+* Check the [[FAQ|https://docs.mojolicious.org/Mojolicious/Guides/FAQ#What-is-the-difference-between-blocking-and-non-blocking-operations]], [[FAQ|https://docs.mojolicious.org/Mojolicious/Guides/FAQ#Will-my-code-magically-become-non-blocking-with-Mojolicious]], [[FAQ|https://docs.mojolicious.org/Mojolicious/Guides/FAQ#What-is-an-event-loop]]
 * A [[note about performance vs scalability]]
 * Get your non-block-fu with a primer in [[Blocking/Non-blocking 101|Blocking vs non blocking 101]]
 * Consider how to [[make your app not block]]
@@ -65,10 +65,10 @@ Mojolicious has a built-in non-blocking I/O web server, supporting multiple even
 
 
 ### Miscellaneous
-* How to work with [[UTF-8|UTF-8 Manipulation]]?
-* How to change the [[Character set|Character Set Support]] in Mojolicious?
-* How to use [[logrotation|logrotate]] with Mojolicious?
-* How to [[port CGI applications|Porting CGI-Application]] to Mojolicious?
+* How to work with [[UTF-8|UTF-8 Manipulation]]
+* How to change the [[Character set|Character Set Support]] in Mojolicious
+* How to use [[logrotation|logrotate]] with Mojolicious
+* How to [[port CGI applications|Porting CGI-Application]] to Mojolicious
 * How to [[use Mojolicious on Perl 5.8]]
 * How to [[upgrade|Upgrading]] Mojolicious
 * How to [[tidy|Perltidy]] your contributions to Mojolicious
@@ -78,7 +78,7 @@ There is documented support for Mojolicious for [[Atom|https://atom.io/packages/
 And [[here is a tiny project|https://github.com/kberov/ctags]] for extending Exuberant Ctags support for Mojolicious.
 
 ## Deployment
-* Read the official [[Cookbook|http://mojolicio.us/perldoc/Mojolicious/Guides/Cookbook#DEPLOYMENT]] on deployment!
+* Read the official [[Cookbook|https://docs.mojolicious.org/Mojolicious/Guides/Cookbook#DEPLOYMENT]] on deployment!
 * [[Tuning servers for high concurrency workloads]]
 
 ### Server environments
@@ -87,6 +87,7 @@ And [[here is a tiny project|https://github.com/kberov/ctags]] for extending Exu
 * Using the [[Hypnotoad Prefork Web Server]]
 
 ### Auto-start at system boot up
+* [[With systemd|https://docs.mojolicious.org/Mojolicious/Guides/Cookbook#Built-in-web-server]] (in the Mojolicious Cookbook)
 * Using [[upstart|Upstart]] (standard on Ubuntu)
 
 ### Cloud-based Services
@@ -110,7 +111,7 @@ And [[here is a tiny project|https://github.com/kberov/ctags]] for extending Exu
 ## Support and Contribution
 
 ### Support
-* Official [[Homepage|http://mojolicio.us/]]
+* Official [[Homepage|https://mojolicious.org/]]
 * Official [[Mailing-List|http://groups.google.com/group/mojolicious?pli=1]]
 * IRC-Channel [#mojo on irc.freenode.net](irc://irc.freenode.net/#mojo)
 * [[Twitter|http://twitter.com/kraih]] account of the main developer
@@ -121,11 +122,11 @@ And [[here is a tiny project|https://github.com/kberov/ctags]] for extending Exu
 * [Chinese](http://mojo.php-oa.com/)
 
 ### Contribution
-If you are interested in helping out with the Mojolicious project, please take some time to review the [[contribution guidelines|http://mojolicio.us/perldoc/Mojolicious/Guides/Contributing]]. You can submit bug reports, patches, and feature requests through the project's [[GitHub repository|Fork on github]]. If you are planning to contribute a new feature, it's a good idea to discuss it in the [IRC channel](irc://irc.freenode.net/#mojo) before you start coding!
+If you are interested in helping out with the Mojolicious project, please take some time to review the [[contribution guidelines|https://docs.mojolicious.org/Mojolicious/Guides/Contributing]]. You can submit bug reports, patches, and feature requests through the project's [[GitHub repository|Fork on github]]. If you are planning to contribute a new feature, it's a good idea to discuss it in the [IRC channel](irc://irc.freenode.net/#mojo) before you start coding!
 
 ### Donations
 
-Donations are no longer taken, but you are welcome to [support](http://mojolicious.org/perldoc/Mojolicious/Guides/Contributing#DONATIONS) the ongoing development of Mojolicious with your [[contributions|http://mojolicio.us/perldoc/Mojolicious/Guides/Contributing]].
+Donations are no longer taken, but you are welcome to [support](http://mojolicious.org/perldoc/Mojolicious/Guides/Contributing#DONATIONS) the ongoing development of Mojolicious with your [[contributions|https://docs.mojolicious.org/Mojolicious/Guides/Contributing]].
 
 ### Swag
 
