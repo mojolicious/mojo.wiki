@@ -88,7 +88,7 @@ And [[here is a tiny project|https://github.com/kberov/ctags]] for extending Exu
 
 ### Auto-start at system boot up
 * [[With systemd|https://docs.mojolicious.org/Mojolicious/Guides/Cookbook#Built-in-web-server]] (in the Mojolicious Cookbook)
-* Using [[upstart|Upstart]] (standard on Ubuntu)
+* Using [[upstart|Upstart]] (standard on Ubuntu prior to version 15.04)
 
 ### Cloud-based Services
 * Mojolicious on [[Heroku|http://heroku.com]] (free service) in one easy step - [[mojo deploy heroku|http://tempire.github.com/mojolicious-command-deploy-heroku/]]
