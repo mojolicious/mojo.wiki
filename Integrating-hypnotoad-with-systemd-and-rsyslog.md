@@ -1,5 +1,7 @@
 # Integrating hypnotoad with systemd and rsyslog
 
+See also the [[Cookbook > Hypnotoad|https://docs.mojolicious.org/Mojolicious/Guides/Cookbook#Hypnotoad]]
+
 Hypnotoad config sample:
 
     hypnotoad => {
