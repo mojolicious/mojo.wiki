@@ -2,6 +2,10 @@
 
 =encoding utf8
 
+=head1 Help Needed!!
+
+Mojo::Pg, Mojo::SQLite, perhaps others...  Not using an ORM...  There's so many things that are better than what's below now, IMHO.
+
 =head1 Database support for Mojolicious
 
 Mojolicious is a fast, lightweight framework without any dependencies to further
