@@ -1,3 +1,4 @@
+```
 $ INC="$(perl -MMojo -e 'print map { $INC{$_} =~ s/Mojo.pm//; $INC{$_} } grep /Mojo.pm/, keys %INC')"; grep VERSION $INC/Mojolicious.pm ; for f in $(find $INC -name '*.pm' -path '*ojo*'); do grep -o -P "MOJO_\w+" $f; done | sort -u | while read env; do echo $env:; grep -r -l $env $INC | xargs realpath --relative-to=$INC | sed 's/^/    /;s!/!::!g;s/\.pm$//'; done
 our $VERSION  = '9.38';
 MOJO_APP_LOADER:
@@ -178,3 +179,4 @@ MOJO_TRUSTED_PROXIES:
     Mojo::Server
 MOJO_WEBSOCKET_DEBUG:
     Mojo::WebSocket
+```
