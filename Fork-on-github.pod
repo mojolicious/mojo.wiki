@@ -8,7 +8,7 @@ original repository on github.
 
 =head2 Working with github
 
-As Mojolicious is a young framework things are changing rapidly. Here is a small
+~~As Mojolicious is a young framework things are changing rapidly.~~ (Damn it!  This isn't markdown!)  Here is a small
 workflow which will help you to follow the development of mojo.
 
 =over 4
