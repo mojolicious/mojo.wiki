@@ -1,3 +1,7 @@
+=head1 Help Needed!!
+
+There's a lot of very old apps here, many of which probably won't even start under the latest Mojolicious.  We don't want to dump those broken apps -- reference and ideas are always good...  But let's get some fresh apps in this list!!
+
 =head1 Example applications
 
 There are a number of applications which are powered by Mojolicious. This list
