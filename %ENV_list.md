@@ -1,48 +1,180 @@
-    $ for f in $(find $(perl -MMojo -e 'print map { $INC{$_} =~ s/Mojo.pm//; $INC{$_} } grep /Mojo.pm/, keys %INC') -name '*.pm' -path '*ojo*'); do grep -o -P "MOJO_\w+" $f; done | sort -u | sed 's/^/    /'
-
-    MOJO_APP_LOADER
-    MOJO_CA_FILE
-    MOJO_CERT_FILE
-    MOJO_CLIENT_DEBUG
-    MOJO_CONFIG
-    MOJO_CONNECT_TIMEOUT
-    MOJO_EVENTEMITTER_DEBUG
-    MOJO_EXCEPTION_VERBOSE
-    MOJO_EXE
-    MOJO_FATAL_DEPRECATIONS
-    MOJO_GZIP
-    MOJO_HELP
-    MOJO_HOME
-    MOJO_INACTIVITY_TIMEOUT
-    MOJO_INSECURE
-    MOJO_IOLOOP_DEBUG
-    MOJO_KEY_FILE
-    MOJO_LISTEN
-    MOJO_LOG_LEVEL
-    MOJO_LOG_SHORT
-    MOJO_MAX_BUFFER_SIZE
-    MOJO_MAX_LEFTOVER_SIZE
-    MOJO_MAX_LINES
-    MOJO_MAX_LINE_SIZE
-    MOJO_MAX_MEMORY_SIZE
-    MOJO_MAX_MESSAGE_SIZE
-    MOJO_MAX_REDIRECTS
-    MOJO_MAX_WEBSOCKET_SIZE
-    MOJO_MIGRATIONS_DEBUG
-    MOJO_MODE
-    MOJO_MORBO_BACKEND
-    MOJO_MORBO_TIMEOUT
-    MOJO_NO_DETECT
-    MOJO_NO_JSON_XS
-    MOJO_NO_NNR
-    MOJO_NO_SOCKS
-    MOJO_NO_TLS
-    MOJO_PROXY
-    MOJO_REACTOR
-    MOJO_REQUEST_TIMEOUT
-    MOJO_REUSE
-    MOJO_REVERSE_PROXY
-    MOJO_SERVER_DEBUG
-    MOJO_TEMPLATE_DEBUG
-    MOJO_TMPDIR
-    MOJO_WEBSOCKET_DEBUG
+$ INC="$(perl -MMojo -e 'print map { $INC{$_} =~ s/Mojo.pm//; $INC{$_} } grep /Mojo.pm/, keys %INC')"; grep VERSION $INC/Mojolicious.pm ; for f in $(find $INC -name '*.pm' -path '*ojo*'); do grep -o -P "MOJO_\w+" $f; done | sort -u | while read env; do echo $env:; grep -r -l $env $INC | xargs realpath --relative-to=$INC | sed 's/^/    /;s!/!::!g;s/\.pm$//'; done
+our $VERSION  = '9.38';
+MOJO_APP_LOADER:
+    Mojolicious::Commands
+    Mojo::Server
+MOJO_CA_FILE:
+    Mojo::UserAgent
+MOJO_CERT_FILE:
+    Mojo::UserAgent
+MOJO_CLIENT_DEBUG:
+    Mojo::UserAgent
+MOJO_CONFIG:
+    Mojolicious::Plugin::Config
+MOJO_CONNECT_TIMEOUT:
+    Mojolicious::Command::get
+    Mojo::UserAgent
+MOJO_DOM_CSS_DEBUG:
+    Mojo::DOM::CSS
+MOJO_EVENTEMITTER_DEBUG:
+    Mojo::EventEmitter
+MOJO_EXCEPTION_VERBOSE:
+    Mojo::Exception
+MOJO_EXE:
+    Mojolicious::Command::Author::generate::dockerfile
+    Mojolicious::Lite
+    Mojo::Server
+MOJO_FATAL_DEPRECATIONS:
+    Mojo::Util
+MOJO_GZIP:
+    Mojo::UserAgent::Transactor
+MOJO_HELP:
+    Mojolicious::Commands
+MOJO_HOME:
+    Minion::Command::minion::job
+    Minion::Command::minion::worker
+    Mojolicious::Command::eval
+    Mojolicious::Command::daemon
+    Mojolicious::Command::get
+    Mojolicious::Command::Author::inflate
+    Mojolicious::Command::prefork
+    Mojolicious::Command::psgi
+    Mojolicious::Command::cgi
+    Mojolicious::Command::routes
+    Mojolicious::Guides::Cookbook.pod
+    Mojolicious::Commands
+    Mojolicious::Lite
+    Mojo::Home
+MOJO_INACTIVITY_TIMEOUT:
+    Mojolicious::Command::daemon
+    Mojolicious::Command::get
+    Mojolicious::Command::prefork
+    Mojolicious::Guides::FAQ.pod
+    Mojo::Server::Daemon
+    Mojo::UserAgent
+MOJO_INSECURE:
+    Mojolicious::Guides::FAQ.pod
+    ojo
+    Mojo::UserAgent
+MOJO_IOLOOP_DEBUG:
+    Mojo::IOLoop
+MOJO_KEEP_ALIVE_TIMEOUT:
+    Mojolicious::Command::daemon
+    Mojolicious::Command::prefork
+    Mojo::Server::Daemon
+MOJO_KEY_FILE:
+    Mojo::UserAgent
+MOJO_LISTEN:
+    Mojolicious::Command::daemon
+    Mojolicious::Command::prefork
+    Mojo::Server::Daemon
+MOJO_LOG_COLOR:
+    Mojo::Log
+MOJO_LOG_LEVEL:
+    Mojolicious
+    ojo
+    Test::Mojo
+MOJO_LOG_SHORT:
+    Mojo::Log
+MOJO_MAX_BUFFER_SIZE:
+    Mojolicious::Guides::FAQ.pod
+    Mojo::Content
+MOJO_MAX_LEFTOVER_SIZE:
+    Mojo::Content
+MOJO_MAX_LINES:
+    Mojolicious::Guides::FAQ.pod
+    Mojo::Headers
+MOJO_MAX_LINE_SIZE:
+    Mojolicious::Guides::FAQ.pod
+    Mojo::Message
+    Mojo::Headers
+MOJO_MAX_MEMORY_SIZE:
+    Mojo::Asset::Memory
+MOJO_MAX_MESSAGE_SIZE:
+    Mojo::Message::Response
+    Mojo::Message
+MOJO_MAX_REDIRECTS:
+    ojo
+    Mojo::UserAgent
+MOJO_MAX_WEBSOCKET_SIZE:
+    Mojo::Transaction::WebSocket
+MOJO_MIGRATIONS_DEBUG:
+    Mojo::SQLite::Migrations
+MOJO_MODE:
+    Minion::Command::minion::job
+    Minion::Command::minion::worker
+    Mojolicious::Command::eval
+    Mojolicious::Command::daemon
+    Mojolicious::Command::get
+    Mojolicious::Command::Author::inflate
+    Mojolicious::Command::prefork
+    Mojolicious::Command::psgi
+    Mojolicious::Command::cgi
+    Mojolicious::Command::routes
+    Mojolicious::Guides::Rendering.pod
+    Mojolicious::Guides::Tutorial.pod
+    Mojolicious::Guides::Testing.pod
+    Mojolicious::Commands
+    Mojolicious
+    Mojo::Server::Hypnotoad
+MOJO_MORBO_BACKEND:
+    Mojo::Server::Morbo
+MOJO_MORBO_TIMEOUT:
+    Mojo::Server::Morbo::Backend
+MOJO_NO_ASYNC:
+    Mojo::Base
+MOJO_NO_DETECT:
+    Mojolicious::Commands
+MOJO_NO_JSON_XS:
+    Mojo::JSON
+MOJO_NO_NNR:
+    Mojo::IOLoop::Client
+    Mojo::Server::Prefork
+    Mojo::Server::Daemon
+    Mojo::Server::Morbo
+    Mojo::Server::Hypnotoad
+    Mojo::IOLoop
+    Mojo::UserAgent
+MOJO_NO_SOCKS:
+    Mojo::IOLoop::Client
+    Mojo::Server::Prefork
+    Mojo::Server::Daemon
+    Mojo::Server::Morbo
+    Mojo::Server::Hypnotoad
+    Mojo::IOLoop
+    Mojo::UserAgent
+MOJO_NO_TLS:
+    Mojo::IOLoop::TLS
+    Mojo::Server::Prefork
+    Mojo::Server::Daemon
+    Mojo::Server::Morbo
+    Mojo::Server::Hypnotoad
+    Mojo::IOLoop
+    Mojo::UserAgent
+MOJO_PROMISE_DEBUG:
+    Mojo::Promise
+MOJO_PROXY:
+    ojo
+    Mojo::UserAgent::Proxy
+MOJO_REACTOR:
+    Mojo::Reactor
+MOJO_REQUEST_TIMEOUT:
+    Mojo::UserAgent
+MOJO_REUSE:
+    Mojo::IOLoop::Server
+MOJO_REVERSE_PROXY:
+    Mojolicious::Command::daemon
+    Mojolicious::Command::prefork
+    Mojolicious::Guides::Cookbook.pod
+    Mojo::Server
+MOJO_SERVER_DEBUG:
+    Mojo::Server::Daemon
+MOJO_TEMPLATE_DEBUG:
+    Mojo::Template
+MOJO_TMPDIR:
+    Mojo::Asset::File
+MOJO_TRUSTED_PROXIES:
+    Mojolicious::Guides::Cookbook.pod
+    Mojo::Server
+MOJO_WEBSOCKET_DEBUG:
+    Mojo::WebSocket
