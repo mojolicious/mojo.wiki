@@ -3,7 +3,7 @@
 ## List of the environment
 ! ! ! **Warn** ! ! ! There is no guarantee on the list is always complete ! ! ! Dont worry ! ! ! Happy new 2014 year ! ! !
 
-[[Full, unsorted, unexplained list as of 5.79|%ENV_list]]
+[[Full, unexplained list as of 9.38 with all module references listed per environment variable|%ENV_list]]
 
 * [**MOJO_HOME**](https://docs.mojolicious.org/Mojo/Home#detect) [Mojo::Home, Mojolicious::Commands (command line opt), Mojolicious::Lite] - Home dir for your work.
 * [**MOJO_LOG_LEVEL**](https://docs.mojolicious.org/Mojo/Log#level) _/debug|info|warn|error|fatal/_ [Mojo::Log, Test::Mojo] - Active log level.
