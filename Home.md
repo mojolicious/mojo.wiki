@@ -56,8 +56,9 @@ Mojolicious is database agnostic. You are free to choose the way you want to sto
 Mojolicious has a built-in non-blocking I/O web server, supporting multiple event loops.  If it appears that your app isn't performing well, it's probably because it's blocking somewhere, and this doesn't scale well -- or at all.  For example, a single process daemon that blocks doesn't scale past supporting a single connection and a multi-process preforking server that blocks doesn't scale past _n_ connections.  But make your app not block, and a single process daemon will scale to thousands... imagine what a multi-process preforking server will scale to.  [[Are you ready to redesign your app to be scalable|https://github.com/mojolicious/mojo/wiki#designing-a-scalable-web-app]]?
 
 ### Designing a scalable web app
-* [[Why? Why? Why??|http://tempi.re/a-mojolicious-non-blocking-web-service-why-]]
-* Check the [[FAQ|https://docs.mojolicious.org/Mojolicious/Guides/FAQ#What-is-the-difference-between-blocking-and-non-blocking-operations]], [[FAQ|https://docs.mojolicious.org/Mojolicious/Guides/FAQ#Will-my-code-magically-become-non-blocking-with-Mojolicious]], [[FAQ|https://docs.mojolicious.org/Mojolicious/Guides/FAQ#What-is-an-event-loop]]
+* [[Why? Why? Why??|https://web.archive.org/web/20171203222339/https://tempi.re/a-mojolicious-non-blocking-web-service-why-]]
+* Check the [[FAQ|https://github.com/mojolicious/mojo/blob/c3ae16e86dda0e70150da853db28322ecc704d77/lib/Mojolicious/Guides/FAQ.pod?plain=1#L72]], [[FAQ|https://github.com/mojolicious/mojo/blob/c3ae16e86dda0e70150da853db28322ecc704d77/lib/Mojolicious/Guides/FAQ.pod?plain=1#L91]], [[FAQ|https://github.com/mojolicious/mojo/blob/c3ae16e86dda0e70150da853db28322ecc704d77/lib/Mojolicious/Guides/FAQ.pod?plain=1#L100]]
+  * These questions were moved to the [Cookbook Concepts](https://docs.mojolicious.org/Mojolicious/Guides/Cookbook#CONCEPTS) in 7.26 ([2e62848](https://github.com/mojolicious/mojo/commit/2e628484f0705618c726999e54db8a385eb1111d))
 * A [[note about performance vs scalability]]
 * Get your non-block-fu with a primer in [[Blocking/Non-blocking 101|Blocking vs non blocking 101]]
 * Consider how to [[make your app not block]]
@@ -74,7 +75,7 @@ Mojolicious has a built-in non-blocking I/O web server, supporting multiple even
 * How to [[tidy|Perltidy]] your contributions to Mojolicious
 
 ### IDE/Editor support
-There is documented support for Mojolicious for [[Atom|https://atom.io/packages/language-mojolicious]], [[TextMate|http://github.com/kraih/mojo-tmbundle]], [[Vim|http://www.vim.org/scripts/script.php?script_id=3168]], [[Sublime Text 2|https://github.com/SublimeText/Mojolicious]], [[jEdit|https://github.com/kberov/scratches/tree/master/tools/jedit/modes]], [[Padre|http://search.cpan.org/perldoc?Padre::Plugin::Mojolicious]] (The Perl IDE), [[Emacs Web Mode|http://web-mode.org/]], [[Camelcade|https://plugins.jetbrains.com/plugin/7796]] (IntelliJ IDEA plugin) and [[Perl::Tidy|Perltidy]].
+There is documented support for Mojolicious for [[VSCode|https://github.com/mojolicious/vscode-mojo]], [[Atom|https://atom.io/packages/language-mojolicious]], [[TextMate|http://github.com/kraih/mojo-tmbundle]], [[Vim|http://www.vim.org/scripts/script.php?script_id=3168]], [[Sublime Text 2|https://github.com/SublimeText/Mojolicious]], [[jEdit|https://github.com/kberov/scratches/tree/master/tools/jedit/modes]], [[Padre|http://search.cpan.org/perldoc?Padre::Plugin::Mojolicious]] (The Perl IDE), [[Emacs Web Mode|http://web-mode.org/]], [[Camelcade|https://plugins.jetbrains.com/plugin/7796]] (IntelliJ IDEA plugin) and [[Perl::Tidy|Perltidy]].
 And [[here is a tiny project|https://github.com/kberov/ctags]] for extending Exuberant Ctags support for Mojolicious.
 
 ## Deployment
