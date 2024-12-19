@@ -4,7 +4,7 @@ These pages contain documentation from users, for users. Become part of the proj
 Don't forget to check out the [official tutorial and guides](https://docs.mojolicious.org/) if you haven't already - they may answer most of your questions!
 
 ## Starting point
-The best point to start on working with Mojolicious is by reading the official [[Mojolicious::Lite tutorial|http://mojolicio.us/perldoc/Mojolicious/Guides/Tutorial]]. If you are new to Perl, see the introduction of the official [[Mojolicious documentation|http://mojolicio.us/perldoc#LEARNING_PERL]].
+The best point to start on working with Mojolicious is by reading the official [Mojolicious::Lite tutorial](https://docs.mojolicious.org/Mojolicious/Guides/Tutorial#TUTORIAL). If you are new to Perl, see the introduction of the official [Mojolicious documentation](https://docs.mojolicious.org/Mojolicious/Guides#LEARNING_PERL).
 
 ### Screencasts
 You should also take a look at the wonderful [[Mojocasts|https://vimeo.com/tempire/videos]], which, while dated, still contain a lot of valuable information. Just watch out for a few things that have changed since the screencasts have been produced.
