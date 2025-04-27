@@ -1,5 +1,9 @@
 **NOTE:** This community-maintained page may be out-of-date and should not be solely relied upon for completeness. If you find missing information or discrepancies you are welcome to edit this document or [discuss it with us](https://mojolicious.org/perldoc#SUPPORT).
 
+# Upgrading to Mojolicious 9.19
+## Session cookie format and signing algorithm change
+[Signed cookies](https://metacpan.org/pod/Mojolicious::Controller#signed_cookie), including the [session](https://metacpan.org/pod/Mojolicious::Controller#session) cookie by default, changed signature format from HMAC-SHA1 to HMAC-SHA256. In addition, session cookie contents are padded as a defense against brute-forcing the session secret. These changes don't require any action, but will invalidate all session cookies set by a previous version of Mojolicious.
+
 # Upgrading to Mojolicious 9.11
 ## Format detection disabled by default
 [Formats](https://metacpan.org/pod/Mojolicious::Guides::Routing#Formats) would previously be detected and removed from any request path with a file extension, unless disabled for a set of routes with `[format => 0]`, or unless formats are explicitly listed. Since Mojolicious now considers failure to find a template for a requested format a server error, this can allow clients to cause excess error logging in a production application.
